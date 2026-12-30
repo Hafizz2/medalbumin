@@ -31,7 +31,7 @@ class SearchController extends Controller
         $type = $data['type'] ?? 'all';
 
         $queries = [
-            'q' => fn () => Question::query()->published()->with(['department', 'subcategory', 'paper'])
+            'q' => fn () => $this->access->scopeQuestions(Question::query()->published(), $user)->with(['department', 'subcategory', 'paper'])
                 ->where(fn (Builder $w) => $w->where('stem', 'like', $term)->orWhere('explanation', 'like', $term)),
             'n' => fn () => Note::query()->published()->with(['department', 'subcategory'])
                 ->where(fn (Builder $w) => $w->where('title', 'like', $term)->orWhere('body', 'like', $term)),
@@ -43,7 +43,7 @@ class SearchController extends Controller
         ];
 
         $counts = collect($queries)->map(fn ($q) => $q()->count());
-        $counts['img'] = Question::query()->published()->whereNotNull('image_path')->where(fn ($w) => $w->where('image_caption', 'like', $term)->orWhere('stem', 'like', $term))->count();
+        $counts['img'] = $this->access->scopeQuestions(Question::query()->published(), $user)->whereNotNull('image_path')->where(fn ($w) => $w->where('image_caption', 'like', $term)->orWhere('stem', 'like', $term))->count();
 
         $results = collect();
         foreach ($queries as $key => $q) {
@@ -94,7 +94,7 @@ class SearchController extends Controller
         ]);
         $user = $request->user();
 
-        $base = Question::query()->published()->whereNotNull('image_path');
+        $base = $this->access->scopeQuestions(Question::query()->published(), $user)->whereNotNull('image_path');
         $page = (clone $base)
             ->when($data['type'] ?? null, fn ($q, $t) => $q->where('image_type', $t))
             ->when($data['q'] ?? null, fn ($q, $s) => $q->where(fn ($w) => $w->where('image_caption', 'like', "%{$s}%")->orWhere('stem', 'like', "%{$s}%")))

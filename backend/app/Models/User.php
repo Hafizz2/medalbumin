@@ -100,6 +100,11 @@ class User extends Authenticatable
         return $this->hasMany(Payment::class);
     }
 
+    public function orders(): HasMany
+    {
+        return $this->hasMany(Order::class);
+    }
+
     public function quizSessions(): HasMany
     {
         return $this->hasMany(QuizSession::class);
@@ -140,7 +145,10 @@ class User extends Authenticatable
     /** Whether the student wants this notification category (account notices are always on). */
     public function wantsNotifications(string $category): bool
     {
-        return $category === 'account' || ($this->notification_prefs[$category] ?? true) !== false;
+        // Promotional push is opt-in (Apple 4.5.4); every other category is on until switched off.
+        $default = $category !== 'promos';
+
+        return $category === 'account' || (bool) ($this->notification_prefs[$category] ?? $default);
     }
 
     public function isPremium(): bool
@@ -154,7 +162,12 @@ class User extends Authenticatable
         $token = $this->currentAccessToken();
         $name = $token instanceof \Laravel\Sanctum\PersonalAccessToken ? $token->name : null;
 
-        return $name && str_starts_with($name, 'device:') ? (int) substr($name, 7) : null;
+        if ($name && str_starts_with($name, 'device:')) {
+            return (int) substr($name, 7);
+        }
+
+        // The web app signs in with a session; its browser is stored as a `web` device.
+        return app()->bound('session') && session()->has('web_device_id') ? (int) session('web_device_id') : null;
     }
 
     public function isSuspended(): bool

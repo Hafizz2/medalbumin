@@ -5,6 +5,8 @@ namespace App\Http\Controllers;
 use App\Models\OtpCode;
 use App\Services\AuthService;
 use App\Services\Otp\TelegramGatewayChannel;
+use App\Services\Payments\PayLink;
+use App\Services\Payments\PaymentEmails;
 use App\Services\Telegram\TelegramLogin;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\RedirectResponse;
@@ -19,6 +21,8 @@ use Symfony\Component\HttpFoundation\Response;
  *  App:     opens /auth/telegram/redirect?intent=app&return_to=<app url>
  *           → Telegram → /auth/telegram/callback → <app url>?ticket=… → POST /api/v1/auth/telegram
  *  Website: /auth/telegram/redirect?intent=web → Telegram → callback → signed in → /account
+ *  Web app: intent=webapp → signed in to /app (a guest trying the free questions becomes the account)
+ *  Payment: intent=pay → opens that student's payment page only (like the emailed link), no full sign-in
  */
 class TelegramAuthController extends Controller
 {
@@ -41,23 +45,38 @@ class TelegramAuthController extends Controller
 
     public function redirect(Request $request): RedirectResponse|Response
     {
-        $intent = $request->query('intent') === 'app' ? 'app' : 'web';
+        $intent = match ($request->query('intent')) { 'app' => 'app', 'webapp' => 'webapp', 'pay' => 'pay', default => 'web' };
         $returnTo = $intent === 'app' ? ($this->safeReturnTo($request->query('return_to')) ?? config('services.telegram.app_return_default')) : null;
 
         if (! $this->telegram->isConfigured()) {
             return $this->fail($intent, $returnTo, 'Telegram login is not set up yet.');
         }
 
-        return redirect()->away($this->telegram->authorizationUrl([
+        $context = [
             'intent' => $intent,
             'return_to' => $returnTo,
             'referral_code' => substr((string) $request->query('ref'), 0, 12) ?: null,
-        ]));
+        ];
+
+        if ($this->telegram->mode() === 'widget') {
+            // The Telegram Login Widget (bot + /setdomain). It returns to the callback with signed fields.
+            $state = $this->telegram->startWidget($context);
+
+            return response()->view('auth.telegram-widget', [
+                'bot' => $this->telegram->botUsername(),
+                'authUrl' => route('auth.telegram.callback', ['state' => $state]),
+                'cancelUrl' => route('auth.telegram.callback', ['state' => $state, 'cancel' => 1]),
+                'intent' => $intent,
+            ])->header('Cross-Origin-Opener-Policy', 'same-origin-allow-popups');
+        }
+
+        return redirect()->away($this->telegram->authorizationUrl($context));
     }
 
     public function callback(Request $request, AuthService $auth): RedirectResponse|Response
     {
-        if (! $request->filled('code') || ! $request->filled('state')) {
+        $widget = $request->filled('hash') && $request->filled('id');
+        if (! $widget && (! $request->filled('code') || ! $request->filled('state'))) {
             // The student cancelled on Telegram's page — send them back where they came from.
             $context = $this->telegram->abandon((string) $request->query('state'));
 
@@ -65,10 +84,13 @@ class TelegramAuthController extends Controller
         }
 
         try {
-            [$identity, $context] = $this->telegram->complete($request->query('code'), $request->query('state'));
+            [$identity, $context] = $widget
+                ? $this->telegram->completeWidget($request->query())
+                : $this->telegram->complete($request->query('code'), $request->query('state'));
         } catch (ValidationException $e) {
             return $this->fail('web', null, collect($e->errors())->flatten()->first());
         }
+        $intent = $context['intent'] ?? 'web';
 
         if (($context['intent'] ?? 'web') === 'app') {
             $ticket = $this->telegram->issueTicket($identity, $context);
@@ -78,13 +100,39 @@ class TelegramAuthController extends Controller
             return response()->view('auth.telegram-return', ['url' => $url]);
         }
 
+        // A web-app guest who was trying the free questions keeps their answers and score.
+        $guest = $intent === 'webapp' && $request->user()?->is_guest ? $request->user() : null;
         try {
-            $user = $auth->userForTelegram($identity, referralCode: $context['referral_code'] ?? null);
+            $user = $auth->userForTelegram($identity, $guest, $context['referral_code'] ?? null);
         } catch (ValidationException $e) {
-            return $this->fail('web', null, collect($e->errors())->flatten()->first());
+            return $this->fail($intent, null, collect($e->errors())->flatten()->first());
         }
         if ($user->isSuspended()) {
-            return $this->fail('web', null, 'This account is suspended. Contact support on Telegram.');
+            return $this->fail($intent, null, 'This account is suspended. Contact support on Telegram.');
+        }
+        if ($user->wasRecentlyCreated || ($guest && $user->is($guest))) {
+            app(PaymentEmails::class)->afterSignup($user);
+        }
+
+        if ($intent === 'pay') {
+            if ($user->is_staff) {
+                return $this->fail('pay', null, 'Staff accounts have no payment page.');
+            }
+            $request->session()->regenerate();
+            $request->session()->put(PayLink::SESSION_KEY, $user->id);
+
+            return redirect()->route('pay.show');
+        }
+
+        if ($intent === 'webapp') {
+            // The web app: this browser takes the account's computer slot.
+            try {
+                app(\App\Web\WebSession::class)->signIn($user, $request);
+            } catch (\App\Exceptions\DeviceLimitException) {
+                return redirect()->route('webapp.login')->with('status', 'This account is open on another computer. Sign in with your email and password to sign that one out.');
+            }
+
+            return redirect()->route($user->audience ? 'webapp.home' : 'webapp.hub');
         }
 
         Auth::login($user, remember: true);
@@ -99,7 +147,11 @@ class TelegramAuthController extends Controller
             return response()->view('auth.telegram-return', ['url' => $returnTo.(str_contains($returnTo, '?') ? '&' : '?').'error='.urlencode($message)]);
         }
 
-        return redirect()->route('account.login')->withErrors(['telegram' => $message]);
+        return match ($intent) {
+            'pay' => redirect()->route('pay.new-link')->withErrors(['telegram' => $message]),
+            'webapp' => redirect()->route('webapp.login')->with('status', $message),
+            default => redirect()->route('account.login')->withErrors(['telegram' => $message]),
+        };
     }
 
     /** Telegram Gateway delivery reports (sent / delivered / read / expired). */

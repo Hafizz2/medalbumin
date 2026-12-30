@@ -25,9 +25,10 @@ class QuizTest extends TestCase
 
         $questions = $start->json('questions');
         $this->assertNotEmpty($questions);
-        // Free students only get free questions, and no answer key before answering.
+        // Free students only get their free set, and no answer key before answering.
+        $free = app(\App\Services\ContentAccess::class)->freeSet('medical');
         foreach ($questions as $q) {
-            $this->assertTrue(Question::find($q['question']['id'])->is_free);
+            $this->assertTrue($free->contains($q['question']['id']));
             $this->assertArrayNotHasKey('correct_option', $q['question']);
         }
 
@@ -75,7 +76,10 @@ class QuizTest extends TestCase
     public function test_guest_quota_is_enforced(): void
     {
         $guest = $this->student(['is_guest' => true, 'phone' => null]);
-        $guest->dailyActivities()->create(['date' => today(), 'questions_answered' => 20]);
+        // Every question of the guest set already answered.
+        foreach (app(\App\Services\ContentAccess::class)->guestSet('medical') as $id) {
+            \Illuminate\Support\Facades\DB::table('user_question_stats')->insert(['user_id' => $guest->id, 'question_id' => $id, 'attempts' => 1, 'correct_count' => 1, 'last_correct' => true, 'last_answered_at' => now()]);
+        }
         $this->postJson('/api/v1/quiz-sessions', ['source' => 'builder', 'size' => 10])->assertStatus(402);
     }
 
@@ -84,6 +88,12 @@ class QuizTest extends TestCase
         $this->student();
         $dept = Department::query()->where('short_name', 'Internal Med')->first();
         $this->getJson('/api/v1/departments')->assertOk()->assertJsonStructure(['total_questions', 'data' => [['id', 'name', 'done_pct', 'topics_total']]]);
+        // Each category from the hub sees only its own departments / subjects.
+        $this->seed(\Database\Seeders\AudienceSeeder::class);
+        $this->getJson('/api/v1/departments?audience=resident')->assertOk()->assertJsonCount(10, 'data')->assertJsonPath('data.0.audience', 'resident');
+        $this->getJson('/api/v1/departments?audience=highschool&grade=11')->assertOk()->assertJsonCount(5, 'data')->assertJsonPath('data.0.grade', 11);
+        $this->getJson('/api/v1/departments?audience=medical')->assertOk()->assertJsonPath('data.0.audience', 'medical');
+        $this->getJson('/api/v1/departments?audience=nurses')->assertUnprocessable();
         $this->getJson("/api/v1/departments/{$dept->id}")->assertOk()->assertJsonStructure(['subcategories' => [['id', 'name', 'questions', 'topics']]]);
         $this->getJson('/api/v1/papers?category=exit')->assertOk()->assertJsonPath('data.0.name', 'Starter practice paper');
         $this->getJson('/api/v1/progress/overview')->assertOk()->assertJsonCount(12, 'trend');
@@ -97,6 +107,11 @@ class QuizTest extends TestCase
         $this->postJson("/api/v1/questions/{$q->id}/bookmark")->assertOk()->assertJsonPath('bookmarked', true);
         $this->postJson("/api/v1/questions/{$q->id}/report", ['reason' => 'wrong_key', 'note' => 'Key looks wrong'])->assertCreated();
 
+        // Discussions are switched off in version 1.
+        $this->getJson("/api/v1/questions/{$q->id}/comments")->assertNotFound();
+        $this->assertFalse($this->getJson('/api/v1/config')->json('features.discussions'));
+
+        config(['medalbumin.features' => ['discussions' => true]]);
         $post = $this->postJson("/api/v1/questions/{$q->id}/comments", ['body' => 'Would right-sided leads help here?'])->assertCreated();
         $this->assertSame('doubt', $post->json('kind'));
         $this->postJson("/api/v1/comments/{$post->json('id')}/vote")->assertOk()->assertJsonPath('votes', 1);

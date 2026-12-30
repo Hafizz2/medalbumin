@@ -115,4 +115,11 @@ return [
         'name' => env('MAIL_FROM_NAME', env('APP_NAME', 'Laravel')),
     ],
 
+
+    // Email design: resources/views/vendor/mail/html/themes/medalbumin.css
+    'markdown' => [
+        'theme' => env('MAIL_MARKDOWN_THEME', 'medalbumin'),
+        'paths' => [resource_path('views/vendor/mail')],
+    ],
+
 ];

@@ -1,36 +1,38 @@
 import { useState } from 'react';
 import { Pressable, TextInput, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
-import { useDrugs, useLabValues } from '../api/hooks';
+import { useFeatures, useLabValues } from '../api/hooks';
 import { ErrorState, Header, Screen, Skeleton } from '../components/Screen';
 import { Text } from '../components/Text';
 import { Card, Check, ChipRow, Chip, Segmented } from '../components/ui';
 import { fonts, useTheme } from '../theme';
 
-type Tab = 'lab' | 'calc' | 'drug';
+type Tab = 'lab' | 'calc';
 type Calc = 'curb' | 'gcs' | 'bmi';
 
-/** 24 · Lab values, calculators, drugs — "opens over any question". */
+/** 24 · Lab values and calculators — "opens over any question". The drug-dose list was removed for version 1 (App Store 1.4.1). */
 export default function Tools() {
   const { t } = useTranslation();
   const { c } = useTheme();
-  const [tab, setTab] = useState<Tab>('lab');
-  const labs = useLabValues();
-  const drugs = useDrugs();
+  const features = useFeatures();
+  // Lab values are hidden in version 1 (Admin → Settings → Features).
+  const [tab, setTab] = useState<Tab>(features.lab_values ? 'lab' : 'calc');
+  const labs = useLabValues(features.lab_values);
 
   return (
     <Screen>
       <Header title={t('tools.over_question', 'Opens over any question')} backIcon="close" />
-      <Text variant="h1">{t('tools.title', 'Quick reference')}</Text>
-      <Segmented<Tab>
-        value={tab}
-        onChange={setTab}
-        options={[
-          { id: 'lab', label: t('tools.labs', 'Lab values') },
-          { id: 'calc', label: t('tools.calcs', 'Calculators') },
-          { id: 'drug', label: t('tools.drugs', 'Drugs') },
-        ]}
-      />
+      <Text variant="h1">{features.lab_values ? t('tools.title', 'Quick reference') : t('tools.calcs', 'Calculators')}</Text>
+      {features.lab_values ? (
+        <Segmented<Tab>
+          value={tab}
+          onChange={setTab}
+          options={[
+            { id: 'lab', label: t('tools.labs', 'Lab values') },
+            { id: 'calc', label: t('tools.calcs', 'Calculators') },
+          ]}
+        />
+      ) : null}
 
       {tab === 'lab' ? (
         labs.isError && !labs.data ? (
@@ -64,38 +66,6 @@ export default function Tools() {
       ) : null}
 
       {tab === 'calc' ? <Calculators /> : null}
-
-      {tab === 'drug' ? (
-        drugs.isError && !drugs.data ? (
-          <ErrorState error={drugs.error} onRetry={() => drugs.refetch()} />
-        ) : !drugs.data ? (
-          <Skeleton height={400} />
-        ) : (
-          <>
-            {drugs.data.data.map((d) => (
-              <Card key={d.id} style={{ padding: 16, gap: 8 }}>
-                <View style={{ gap: 2 }}>
-                  <Text variant="bodyStrong">{d.name}</Text>
-                  <Text variant="caption" muted>
-                    {d.category}
-                  </Text>
-                </View>
-                <Text variant="small">{d.dose}</Text>
-                {d.watch ? (
-                  <View style={{ backgroundColor: c.warnBg, borderRadius: 12, padding: 10 }}>
-                    <Text variant="caption" color={c.warn}>
-                      {d.watch}
-                    </Text>
-                  </View>
-                ) : null}
-              </Card>
-            ))}
-            <Text variant="caption" muted align="center">
-              {drugs.data.disclaimer}
-            </Text>
-          </>
-        )
-      ) : null}
     </Screen>
   );
 }

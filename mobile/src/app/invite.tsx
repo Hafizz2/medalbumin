@@ -10,7 +10,7 @@ import { Text } from '../components/Text';
 import { Card } from '../components/ui';
 import { fonts, useTheme } from '../theme';
 
-/** Invite friends: when a friend subscribes, both get free days. */
+/** Invite friends. With rewards on, a friend who gets full access earns both of you free days. */
 export default function Invite() {
   const { t } = useTranslation();
   const { c } = useTheme();
@@ -27,13 +27,15 @@ export default function Invite() {
         <>
           <View style={{ backgroundColor: '#062A5E', borderRadius: 24, padding: 22, gap: 12, alignItems: 'center' }}>
             <View style={{ width: 56, height: 56, borderRadius: 18, backgroundColor: '#12407F', alignItems: 'center', justifyContent: 'center' }}>
-              <Icon name="gift" size={26} color={c.accent} />
+              <Icon name={r.rewards ? 'gift' : 'share'} size={26} color={c.accent} />
             </View>
             <Text style={{ fontFamily: fonts.display, fontSize: 24, textAlign: 'center' }} color="#F3F6FA">
-              {t('invite.title', 'You both get {days} free days', { days: r.reward_days })}
+              {r.rewards ? t('invite.title', 'You both get {days} free days', { days: r.reward_days }) : t('invite.title_share', 'Study together')}
             </Text>
             <Text variant="small" color="#A9BBD8" align="center">
-              {t('invite.body', 'Share your code. When a friend signs up with it and subscribes, you both get {days} free days. Up to {max} rewards.', { days: r.reward_days, max: r.max_rewards })}
+              {r.rewards
+                ? t('invite.body_v2', 'Share your code. When a friend joins with it and gets full access, you both get {days} free days. Up to {max} rewards.', { days: r.reward_days, max: r.max_rewards })
+                : t('invite.body_share', 'Know someone preparing for an exam? Share MedAlbumin with them.')}
             </Text>
             <Pressable
               accessibilityRole="button"
@@ -57,7 +59,7 @@ export default function Invite() {
           <Card style={{ flexDirection: 'row', padding: 16 }}>
             {[
               [r.joined, t('invite.joined', 'friends joined')],
-              [r.rewarded, t('invite.rewarded', 'rewards earned')],
+              ...(r.rewards ? [[r.rewarded, t('invite.rewarded', 'rewards earned')]] : []),
             ].map(([v, l]) => (
               <View key={String(l)} style={{ flex: 1, gap: 2 }}>
                 <Text style={{ fontFamily: fonts.display, fontSize: 26 }}>{v}</Text>

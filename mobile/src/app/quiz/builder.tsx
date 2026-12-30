@@ -198,7 +198,7 @@ export default function QuizBuilder() {
             </Card>
             {opts.locked_questions > 0 ? (
               <Text variant="caption" muted>
-                {t('builder.locked', '{n} more questions are part of the premium plan.', { n: fmtNumber(opts.locked_questions) })}
+                {t('builder.locked_v2', '{n} more questions are part of full access.', { n: fmtNumber(opts.locked_questions) })}
               </Text>
             ) : null}
           </Section>

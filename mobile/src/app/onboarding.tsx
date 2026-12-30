@@ -19,8 +19,8 @@ export default function Onboarding() {
         <Text variant="title">{t('onboarding.title', 'Welcome to MedAlbumin')}</Text>
         <Text muted>{t('onboarding.body', 'Tell us a little about you so we can build your study plan.')}</Text>
       </View>
-      <ProfileForm user={user} submitLabel={t('onboarding.start', 'Start studying')} onSaved={() => router.replace('/(tabs)')} />
-      <Text variant="caption" muted align="center" onPress={() => router.replace('/(tabs)')} accessibilityRole="button">
+      <ProfileForm user={user} submitLabel={t('onboarding.start', 'Start studying')} onSaved={() => router.replace('/hub')} />
+      <Text variant="caption" muted align="center" onPress={() => router.replace('/hub')} accessibilityRole="button">
         {t('onboarding.skip', 'Skip for now')}
       </Text>
     </Screen>

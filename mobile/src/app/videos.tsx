@@ -49,7 +49,7 @@ export default function Videos() {
               ) : v.position_seconds > 0 ? (
                 <ProgressBar value={(v.position_seconds / Math.max(1, v.duration_seconds)) * 100} height={4} />
               ) : v.locked ? (
-                <Badge label={t('papers.premium', 'Premium')} tone="navy" />
+                <Badge label={t('papers.full_badge', 'Full access')} tone="navy" />
               ) : null}
             </View>
           </Card>

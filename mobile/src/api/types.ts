@@ -1,5 +1,7 @@
 // Shapes returned by the MedAlbumin API (backend/app/Http/Controllers/Api/V1).
 
+export type AccessTier = 'guest' | 'free' | 'full';
+
 export type User = {
   id: number;
   name: string | null;
@@ -24,12 +26,22 @@ export type User = {
   referral_code: string | null;
   premium: { active: boolean; plan: string | null; until: string | null };
   free_questions_left: number | null;
+  /** guest · free · full. Optional: older servers do not send it. */
+  access?: { tier: AccessTier; free_total: number | null; free_left: number | null };
+  audience: Audience | null;
   created_at: string;
 };
 
 export type AuthResponse = { token: string; is_new: boolean; user: User };
 
+/** The three categories on the hub screen. */
+export type Audience = 'resident' | 'medical' | 'highschool';
+
+/** Built-but-hidden features, switched by FEATURE_* in the server .env. */
+export type Features = { discussions: boolean; leaderboard: boolean; lab_values: boolean; search: boolean; referral_rewards: boolean; widget: boolean; quick_actions: boolean; match: boolean };
+
 export type DeviceLimitError = {
+  class?: 'mobile' | 'web';
   code: 'DEVICE_LIMIT';
   limit: number;
   devices: { id: number; name: string | null; platform: string; last_seen_at: string | null }[];
@@ -44,8 +56,12 @@ export type AppConfig = {
   auth: { telegram_login: boolean; telegram_login_url: string; phone_code_via: 'telegram' | 'log'; apple: boolean; email?: boolean };
   support: { telegram: string; email: string };
   legal: { terms_url: string; privacy_url: string; delete_account_url: string };
-  counts: { questions: number; papers: number };
+  counts: { questions: number; papers: number; exam_years?: number; departments?: number; subjects?: number };
   guest_free_questions: number;
+  free_account_questions?: number;
+  features?: Partial<Features>;
+  grades?: number[];
+  devices?: { phones: number; web: number };
 };
 
 export type Home = {
@@ -54,9 +70,9 @@ export type Home = {
   initials: string;
   avatar_url: string | null;
   readiness: { score: number; status: 'getting_started' | 'on_track' | 'needs_work'; trend: number | null; weak_areas: string[]; exam_label: string; days_to_exam: number | null };
-  stats: { answered: number; accuracy: number; streak: number };
+  stats: { answered: number; accuracy: number; streak: number; bank?: number };
   today: { answered: number; goal: number; studied: boolean };
-  week: { date: string; studied: boolean }[];
+  week: { date: string; studied: boolean; answered?: number }[];
   study_plan: { sessions: number; done: number; minutes: number } | null;
   counts: { cards_due: number; mistakes: number };
   next_exam: { id: number; title: string; starts_at: string | null; registered: boolean } | null;
@@ -67,6 +83,8 @@ export type DepartmentSummary = {
   id: number;
   name: string;
   short_name: string | null;
+  audience?: Audience;
+  grade?: number | null;
   icon: string;
   color_bg: string;
   color_ink: string;
@@ -396,4 +414,17 @@ export type NotificationSettings = {
   reminder_time: string;
   daily_goal: number;
   has_push_device: boolean;
+};
+
+/** A card in the Home announcement carousel (Admin → Home announcements). */
+export type Announcement = {
+  id: number;
+  title: string;
+  body: string | null;
+  action_label: string | null;
+  image_url: string | null;
+  /** Backend screen name, mapped by routeForNotification(). */
+  link: string | null;
+  tone: 'navy' | 'teal' | 'sand' | 'sky';
+  audience: Audience | null;
 };

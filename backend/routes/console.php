@@ -8,7 +8,6 @@ use App\Models\User;
 use App\Notifications\AppNotification;
 use App\Services\AnalyticsService;
 use App\Services\NotificationScheduler;
-use App\Services\ProgressService;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Schedule;
 
@@ -41,30 +40,8 @@ Schedule::call(function () {
     }
 })->name('exams:tick')->everyFiveMinutes()->withoutOverlapping();
 
-// Daily study reminder at each student's chosen time (checked every 15 minutes).
-Schedule::call(function () {
-    $from = now()->subMinutes(15)->format('H:i:s');
-    $to = now()->format('H:i:s');
-    User::query()->students()->where('is_guest', false)->where('status', 'active')->where('daily_reminder', true)
-        ->whereTime('reminder_time', '>', $from)->whereTime('reminder_time', '<=', $to)
-        ->whereDoesntHave('dailyActivities', fn ($q) => $q->where('date', today()->toDateString())->where('questions_answered', '>', 0))
-        ->chunkById(500, fn ($users) => $users->each(fn ($u) => $u->notify(AppNotification::studyReminder())));
-})->name('reminders:study')->everyFifteenMinutes()->withoutOverlapping();
-
-// Streak at risk: students with a 3+ day streak who have not studied today.
-Schedule::call(function (ProgressService $progress) {
-    User::query()->students()->where('is_guest', false)->where('status', 'active')
-        ->whereHas('dailyActivities', fn ($q) => $q->where('date', today()->subDay()->toDateString())->where('questions_answered', '>', 0))
-        ->whereDoesntHave('dailyActivities', fn ($q) => $q->where('date', today()->toDateString())->where('questions_answered', '>', 0))
-        ->chunkById(500, function ($users) use ($progress) {
-            foreach ($users as $u) {
-                $streak = $progress->streak($u);
-                if ($streak >= 3) {
-                    $u->notify(AppNotification::streakAtRisk($streak));
-                }
-            }
-        });
-})->name('reminders:streak')->dailyAt('19:30');
+// Daily study reminders, streak-at-risk and exam countdown are planned by the app on each phone
+// (mobile/src/lib/reminders.ts), so the server no longer pushes them.
 
 // Automatic notifications (see App\Services\NotificationScheduler).
 Schedule::call(function (NotificationScheduler $n) {
@@ -72,7 +49,6 @@ Schedule::call(function (NotificationScheduler $n) {
     $n->examResults();
     $n->announcePapers();
 })->name('notify:content')->everyFiveMinutes()->withoutOverlapping();
-Schedule::call(fn (NotificationScheduler $n) => $n->examCountdown())->name('notify:countdown')->dailyAt('08:00');
 Schedule::call(fn (NotificationScheduler $n) => $n->planExpiring())->name('notify:plan-expiring')->dailyAt('10:00');
 Schedule::call(fn (NotificationScheduler $n) => $n->cardsDue())->name('notify:cards-due')->dailyAt('17:00');
 Schedule::call(fn (NotificationScheduler $n) => $n->weeklySummary())->name('notify:weekly')->weeklyOn(0, '18:00');

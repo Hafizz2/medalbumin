@@ -8,6 +8,7 @@ import { EmptyState, ErrorState, Header, Screen, Skeleton } from '../components/
 import { Text } from '../components/Text';
 import { Card, Segmented } from '../components/ui';
 import { useQuizLauncher } from '../hooks/useQuizLauncher';
+import { useModeChoice } from '../components/quiz/ModeSheet';
 import { fonts, radius, useTheme } from '../theme';
 
 type Cat = 'exit' | 'qualification' | 'block';
@@ -21,18 +22,16 @@ export default function Papers() {
   const [open, setOpen] = useState<string | null>(null);
   const q = usePapers(cat, search.trim().length >= 2 ? search.trim() : '');
   const { launch, starting } = useQuizLauncher();
+  const mode = useModeChoice(launch);
 
   const openPaper = (p: Paper) => {
     if (p.locked) {
-      Alert.alert(t('common.premium_title', 'Premium content'), t('papers.locked', 'This past paper is part of the premium plan. Your plan status is under Profile.'));
+      Alert.alert(t('access.locked_title', 'Not in your free questions'), t('papers.locked_v2', 'This past paper is part of full access.'));
       return;
     }
     if (p.in_progress) return launch({ source: 'paper', paper_id: p.id });
-    Alert.alert(p.year ? `${p.name} ${p.year}` : p.name, t('papers.mode_question', 'How do you want to take it?'), [
-      { text: t('builder.practice', 'Practice'), onPress: () => launch({ source: 'paper', paper_id: p.id, mode: 'practice' }) },
-      { text: t('papers.timed', 'Timed, like the exam'), onPress: () => launch({ source: 'paper', paper_id: p.id, mode: 'timed' }) },
-      { text: t('common.cancel', 'Cancel'), style: 'cancel' },
-    ]);
+    // Practice, or a mock exam with the paper's own time limit.
+    mode.ask({ source: 'paper', paper_id: p.id }, p.year ? `${p.name} ${p.year}` : p.name, p.questions, p.time_limit_minutes);
   };
 
   const items = q.data?.data ?? [];
@@ -118,6 +117,7 @@ export default function Papers() {
       ) : (
         (items as Paper[]).map((p) => <PaperRow key={p.id} paper={p} onPress={() => openPaper(p)} disabled={starting} />)
       )}
+      {mode.sheet}
     </Screen>
   );
 }
@@ -125,7 +125,7 @@ export default function Papers() {
 function PaperRow({ paper: p, onPress, disabled }: { paper: Paper; onPress: () => void; disabled?: boolean }) {
   const { t } = useTranslation();
   const score = p.locked
-    ? t('papers.premium', 'Premium')
+    ? t('papers.full_badge', 'Full access')
     : p.in_progress
       ? t('papers.in_progress', 'In progress')
       : p.best_pct !== null

@@ -47,11 +47,11 @@ class PaymentTest extends TestCase
             ->assertSee('Semester')->assertSee('ETB 899')->assertSee('Popular')
             ->assertSee('Every question and past paper')     // seeded benefits
             ->assertSee('about ETB 150 / month')              // 899 over 6 months
-            ->assertSee(route('account.checkout', $this->plan))
+            ->assertSee(route('pay.show', ['plan' => $this->plan->id]), false)
             ->assertDontSee('Yearly');                         // still hidden (no price)
 
-        // Choosing a plan while signed out goes to sign-in, then back to checkout.
-        $this->get(route('account.checkout', $this->plan))->assertRedirect(route('account.login'));
+        // Choosing a plan while signed out asks for the emailed link (or an account).
+        $this->get(route('pay.show', ['plan' => $this->plan->id]))->assertRedirect(route('pay.new-link'));
     }
 
     public function test_pricing_page_before_prices_are_set(): void
@@ -123,6 +123,7 @@ class PaymentTest extends TestCase
 
     public function test_referral_rewards_both_students(): void
     {
+        config(['medalbumin.features' => ['referral_rewards' => true]]); // off in v1
         $referrer = User::query()->forceCreate(['name' => 'Dawit S', 'phone' => '+251955555555']);
         $student = User::query()->forceCreate(['name' => 'Hana', 'phone' => '+251966666661', 'referred_by' => $referrer->id]);
         Referral::query()->create(['referrer_id' => $referrer->id, 'referred_id' => $student->id]);

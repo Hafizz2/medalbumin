@@ -11,6 +11,7 @@ use App\Support\HtmlSanitizer;
 use App\Support\Translations;
 use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Str;
+use Illuminate\Validation\Rule;
 use Intervention\Image\Laravel\Facades\Image;
 use Livewire\Attributes\Title;
 use Livewire\Attributes\Url;
@@ -177,6 +178,8 @@ class Notes extends AdminPage
             'id' => $d?->id,
             'name' => $d?->getTranslations('name') ?? ['en' => ''],
             'short_name' => $d?->short_name ?? '',
+            'audience' => $d?->audience ?? 'medical',
+            'grade' => $d?->grade,
             'icon' => $d?->icon ?? 'steth',
             'color_bg' => $d?->color_bg ?? '#DDF3F5',
             'color_ink' => $d?->color_ink ?? '#017F8E',
@@ -190,12 +193,15 @@ class Notes extends AdminPage
             'dept.name.en' => ['required', 'string', 'max:80'],
             'dept.name.*' => ['nullable', 'string', 'max:80'],
             'dept.short_name' => ['nullable', 'string', 'max:30'],
-            'dept.icon' => ['required', 'in:steth,blade,baby,female,globe,eye,heart,brain,kidney'],
+            'dept.icon' => ['required', Rule::in(Department::ICONS)],
+            'dept.audience' => ['required', Rule::in(array_keys(\App\Support\Audience::ALL))],
+            'dept.grade' => ['nullable', 'required_if:dept.audience,highschool', Rule::in(\App\Support\Audience::GRADES)],
             'dept.color_bg' => ['required', 'regex:/^#[0-9A-Fa-f]{6}$/'],
             'dept.color_ink' => ['required', 'regex:/^#[0-9A-Fa-f]{6}$/'],
         ], [], ['dept.name.en' => 'name']);
         $d = $this->dept['id'] ? Department::query()->findOrFail($this->dept['id']) : new Department(['slug' => Str::slug($this->dept['name']['en']).'-'.Str::lower(Str::random(4)), 'sort' => Department::query()->max('sort') + 1]);
-        $d->fill(collect($this->dept)->only(['short_name', 'icon', 'color_bg', 'color_ink', 'is_active'])->all());
+        $d->fill(collect($this->dept)->only(['short_name', 'audience', 'icon', 'color_bg', 'color_ink', 'is_active'])->all());
+        $d->grade = $this->dept['audience'] === 'highschool' ? (int) $this->dept['grade'] : null;
         $d->replaceTranslations('name', Translations::clean($this->dept['name']));
         $d->save();
         $this->open[$d->id] = true;

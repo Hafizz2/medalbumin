@@ -32,7 +32,9 @@ class NotificationText
         $fill = fn (string $text) => preg_replace_callback('/\{(\w+)\}/', fn ($m) => array_key_exists($m[1], $vars) ? (string) $vars[$m[1]] : $m[0], $text);
 
         $t = $strings["notif_msg.{$type}_title"] ?? null;
-        $b = $strings["notif_msg.{$type}_body"] ?? null;
+        // Results without a rank (leaderboards off) use the text that has no "#{rank}".
+        $bodyKey = $type === 'exam_results' && empty($vars['rank']) ? "notif_msg.exam_results_body_norank" : "notif_msg.{$type}_body";
+        $b = $strings[$bodyKey] ?? null;
 
         return [$t ? $fill($t) : $title, $b ? $fill($b) : $body];
     }

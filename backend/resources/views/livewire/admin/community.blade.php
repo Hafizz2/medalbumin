@@ -25,7 +25,7 @@
             @empty
                 <p class="px-5 py-12 text-center text-sm text-muted">{{ $tab === 'doubt' ? 'Every doubt has an answer.' : 'No flagged posts.' }}</p>
             @endforelse
-            <div class="px-4 py-3">{{ $items->links(data: ['scrollTo' => false]) }}</div>
+            <div class="px-4 py-3">{{ $items->links('pagination.admin', ['scrollTo' => false]) }}</div>
         </section>
 
         <section class="card card-pad flex flex-col gap-4">

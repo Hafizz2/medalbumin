@@ -13,7 +13,7 @@ use Illuminate\Support\Carbon;
 use Livewire\Attributes\Title;
 use Livewire\Attributes\Url;
 
-#[Title('Exam builder')]
+#[Title('Mock exams')]
 class Exams extends AdminPage
 {
     protected ?string $permission = 'edit content';

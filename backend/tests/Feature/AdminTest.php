@@ -23,7 +23,7 @@ class AdminTest extends TestCase
     public function test_every_admin_page_renders_for_super_admin(): void
     {
         $this->actingAs($this->superAdmin());
-        foreach (['dashboard', 'questions', 'exams', 'videos', 'notes', 'library', 'match', 'users', 'payments', 'reports', 'push', 'community', 'analytics', 'languages', 'settings', 'security'] as $page) {
+        foreach (['dashboard', 'questions', 'exams', 'videos', 'notes', 'library', 'match', 'users', 'payments', 'orders', 'reports', 'push', 'announcements', 'community', 'analytics', 'languages', 'settings', 'security'] as $page) {
             $this->get(route('admin.'.$page))->assertOk();
         }
     }
@@ -79,9 +79,47 @@ class AdminTest extends TestCase
         $this->assertStringStartsWith('Q-', $q->code);
     }
 
+    public function test_question_bank_is_browsed_by_category_then_department(): void
+    {
+        $editor = User::query()->forceCreate(['name' => 'Selam G', 'email' => 'selam3@test.local', 'is_staff' => true, 'two_factor_confirmed_at' => now()]);
+        $editor->assignRole('Content editor');
+        $dept = Department::query()->first();
+        $dept->update(['audience' => 'medical']);
+        Livewire::actingAs($editor)->test(Questions::class)
+            ->call('newQuestion')->set('department_id', $dept->id)
+            ->set('stem.en', 'Browse me please')->set('options.A.en', 'x')->set('options.B.en', 'y')->set('correct', 'A')
+            ->call('save', 'draft')->assertHasNoErrors();
+
+        Livewire::actingAs($editor)->test(Questions::class)
+            ->assertSee($dept->name)->assertDontSee('Browse me please')     // cards first, no flat list
+            ->set('department', (string) $dept->id)->assertSee('Browse me please')->assertSee('Not sorted yet')
+            ->call('backToCards')->assertDontSee('Browse me please')
+            ->set('search', 'Browse me')->assertSee('Browse me please');
+    }
+
+    public function test_hidden_features_come_from_env_and_not_the_admin(): void
+    {
+        $this->assertFalse(\App\Support\Features::on('discussions'));
+        \App\Models\Setting::put('features', ['discussions' => true]);   // old admin switch no longer counts
+        $this->assertFalse(\App\Support\Features::on('discussions'));
+        config(['medalbumin.features.discussions' => true]);
+        $this->assertTrue(\App\Support\Features::on('discussions'));
+
+        $admin = User::query()->forceCreate(['name' => 'Root', 'email' => 'root2@test.local', 'is_staff' => true, 'two_factor_confirmed_at' => now()]);
+        $admin->assignRole('Super admin');
+        config(['medalbumin.features' => []]);
+        $this->actingAs($admin)->get('/admin/settings?tab=general')->assertOk()->assertDontSee('Built but hidden in version 1');
+        $this->actingAs($admin)->get('/admin')->assertOk()->assertSee('Match data')->assertDontSee('>Community<', false);
+    }
+
     public function test_public_pages(): void
     {
-        $this->get('/')->assertOk()->assertSee('Pass your medical exams');
+        $this->get('/')->assertOk()->assertSee('Walk into your exam ready')
+            ->assertSee('Sign up free')->assertSee(route('webapp.login', ['mode' => 'signup']), false)
+            ->assertDontSee('Every department, organised')->assertDontSee('match predictor');
+        $this->get('/app/register')->assertRedirect(route('webapp.login', ['mode' => 'signup']));
+        $this->get('/app/signup')->assertRedirect('/app/register');
+        $this->get(route('webapp.login', ['mode' => 'signup']))->assertOk()->assertSee('Create your free account');
         $this->get('/privacy')->assertOk();
         $this->get('/terms')->assertOk();
         $this->get('/delete-account')->assertOk();

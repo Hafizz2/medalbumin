@@ -23,6 +23,8 @@ return Application::configure(basePath: dirname(__DIR__))
             'student' => EnsureActiveStudent::class,
             'content.locale' => SetContentLocale::class,
             'staff' => EnsureStaff::class,
+            'feature' => \App\Http\Middleware\RequireFeature::class,
+            'webapp' => \App\Http\Middleware\EnsureWebStudent::class,
             'role' => \Spatie\Permission\Middleware\RoleMiddleware::class,
             'permission' => \Spatie\Permission\Middleware\PermissionMiddleware::class,
         ]);
@@ -34,7 +36,10 @@ return Application::configure(basePath: dirname(__DIR__))
         });
         $middleware->redirectUsersTo(fn (Request $r) => $r->user()?->is_staff ? '/admin' : '/account');
         $middleware->validateCsrfTokens(except: ['webhooks/*']);
-        $middleware->trustProxies(at: '*');
+        // Only trust X-Forwarded-* from known proxies, or anyone could fake their IP and get past the sign-in limits.
+        // cPanel/LiteSpeed serves directly, so none by default; set TRUSTED_PROXIES=* only behind Cloudflare or a load balancer.
+        // Applied in AppServiceProvider from config('medalbumin.trusted_proxies') (TRUSTED_PROXIES in .env).
+        $middleware->append(\App\Http\Middleware\SecurityHeaders::class);
     })
     ->withExceptions(function (Exceptions $exceptions): void {
         $exceptions->shouldRenderJsonWhen(fn (Request $r) => $r->is('api/*') || $r->expectsJson());

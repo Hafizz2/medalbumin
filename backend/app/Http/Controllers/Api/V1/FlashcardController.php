@@ -114,7 +114,7 @@ class FlashcardController extends Controller
         );
 
         $existing = $deck->cards()->whereNotNull('question_id')->pluck('question_id');
-        $questions = Question::query()->published()->with('options')
+        $questions = app(\App\Services\ContentAccess::class)->scopeQuestions(Question::query()->published(), $user)->with('options')
             ->whereIn('id', DB::table('user_question_stats')->where('user_id', $user->id)->where('last_correct', false)->pluck('question_id'))
             ->whereNotIn('id', $existing)->limit(200)->get();
 

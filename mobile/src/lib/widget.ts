@@ -8,6 +8,7 @@ import { emptyWidgetProps } from '../widgets/types';
 type WidgetHandle = {
   updateSnapshot: (p: StreakWidgetProps) => void;
   updateTimeline: (e: { date: Date; props: StreakWidgetProps }[]) => void;
+  getTimeline?: () => Promise<{ date: Date; props: StreakWidgetProps }[]>;
   reload: () => void;
 };
 
@@ -35,7 +36,24 @@ function labels(): StreakWidgetProps['l'] {
     daysTo: t('widget.days_to', 'days to'),
     noExam: t('widget.no_exam', 'Set your exam date'),
     signIn: t('widget.sign_in', 'Open MedAlbumin to start'),
+    questions: t('widget.questions', 'questions'),
+    days: t('widget.days', 'days'),
+    practice: t('widget.practice', 'Practice'),
+    progress: t('widget.progress', 'Progress'),
+    switchView: t('widget.switch_view', 'Switch view'),
+    thisWeek: t('widget.this_week', 'This week'),
   };
+}
+
+/** The cheering line under the numbers. Worded here so it follows the app language. */
+function mood(p: Pick<StreakWidgetProps, 'streak' | 'studiedToday' | 'answered' | 'goal' | 'daysToExam'>): Pick<StreakWidgetProps, 'message' | 'mood'> {
+  const t = i18n.t.bind(i18n);
+  const left = Math.max(0, p.goal - p.answered);
+  if (p.answered >= p.goal && p.goal > 0) return { message: t('widget.msg_goal_done', 'Goal smashed! 🎉'), mood: 'good' };
+  if (p.studiedToday) return { message: t('widget.msg_to_go', '{{n}} more to hit your goal', { n: left }), mood: 'calm' };
+  if (p.streak >= 2) return { message: t('widget.msg_keep_streak', 'Don’t lose your {{n}}-day streak', { n: p.streak }), mood: 'warn' };
+  if (p.daysToExam !== null && p.daysToExam >= 0 && p.daysToExam <= 14) return { message: t('widget.msg_exam_close', 'Exam soon. A few questions now!'), mood: 'warn' };
+  return { message: t('widget.msg_start', 'Start a streak today 🔥'), mood: 'calm' };
 }
 
 /** One-letter weekday names for the 7 days ending today, in the app language. */
@@ -53,8 +71,8 @@ function weekLetters(week: Home['week']): string {
 }
 
 export function widgetPropsFrom(home: Home): StreakWidgetProps {
-  const week = home.week?.length ? home.week : [];
-  return {
+  const week = home.week?.length ? home.week.slice(-7) : [];
+  const base = {
     signedIn: true,
     streak: home.stats.streak,
     studiedToday: home.today?.studied ?? false,
@@ -62,7 +80,14 @@ export function widgetPropsFrom(home: Home): StreakWidgetProps {
     goal: home.today?.goal ?? 20,
     daysToExam: home.readiness.days_to_exam,
     examLabel: home.readiness.exam_label,
+  };
+  const counts = week.map((d) => Math.max(0, d.answered ?? (d.studied ? 1 : 0)));
+  while (counts.length < 7) counts.unshift(0);
+  return {
+    ...base,
+    ...mood(base),
     week: week.map((d) => (d.studied ? '1' : '0')).join('').padStart(7, '0'),
+    weekAnswered: counts.join(','),
     weekLetters: week.length === 7 ? weekLetters(week) : 'MTWTFSS',
     l: labels(),
   };
@@ -74,22 +99,39 @@ export function updateWidget(props: StreakWidgetProps): void {
   if (!w) return;
   try {
     if (Platform.OS === 'ios' && props.signedIn) {
-      const midnight = new Date();
-      midnight.setHours(24, 0, 5, 0);
-      // After midnight: a new day, nothing studied yet; the streak holds until the end of that day.
-      const tomorrow: StreakWidgetProps = {
-        ...props,
-        studiedToday: false,
-        answered: 0,
-        daysToExam: props.daysToExam !== null ? Math.max(0, props.daysToExam - 1) : null,
-        streak: props.studiedToday ? props.streak : 0,
-        week: (props.week.slice(1) + '0').slice(-7),
-        weekLetters: props.weekLetters.slice(1) + props.weekLetters.slice(0, 1),
-      };
-      w.updateTimeline([
-        { date: new Date(), props },
-        { date: midnight, props: tomorrow },
-      ]);
+      // Keep the view the student picked on the widget (streak / goal / exam) across refreshes.
+      const keepView = w.getTimeline
+        ? w.getTimeline().then((entries) => entries[entries.length - 1]?.props?.view).catch(() => undefined)
+        : Promise.resolve(undefined);
+      keepView.then((view) => {
+        const now: StreakWidgetProps = { ...props, view: props.view ?? view };
+        const midnight = new Date();
+        midnight.setHours(24, 0, 5, 0);
+        // After midnight: a new day, nothing studied yet; the streak holds until the end of that day.
+        const next = {
+          streak: props.studiedToday ? props.streak : 0,
+          studiedToday: false,
+          answered: 0,
+          goal: props.goal,
+          daysToExam: props.daysToExam !== null ? Math.max(0, props.daysToExam - 1) : null,
+        };
+        const tomorrow: StreakWidgetProps = {
+          ...now,
+          ...next,
+          ...mood(next),
+          week: (props.week.slice(1) + '0').slice(-7),
+          weekAnswered: [...(props.weekAnswered ?? '0,0,0,0,0,0,0').split(',').slice(1), '0'].join(','),
+          weekLetters: props.weekLetters.slice(1) + props.weekLetters.slice(0, 1),
+        };
+        try {
+          w.updateTimeline([
+            { date: new Date(), props: now },
+            { date: midnight, props: tomorrow },
+          ]);
+        } catch {
+          // Widgets are a nice extra — never break the app.
+        }
+      });
     } else {
       w.updateSnapshot(props);
     }

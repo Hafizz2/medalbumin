@@ -1,95 +1,66 @@
-import { useQuery } from '@tanstack/react-query';
+import { useQueryClient } from '@tanstack/react-query';
+import { useRouter } from 'expo-router';
 import { View } from 'react-native';
 import { useTranslation } from 'react-i18next';
-import { api } from '../api/client';
 import { useSubscription } from '../api/hooks';
-import { Icon } from '../components/Icon';
+import { Button } from '../components/Button';
 import { Header, Screen, Skeleton } from '../components/Screen';
 import { Text } from '../components/Text';
-import { Badge, Card } from '../components/ui';
+import { Card } from '../components/ui';
+import { refreshAccess } from '../hooks/useAccessSync';
 import { fmtDate } from '../lib/format';
+import { useAuth } from '../store/auth';
 import { fonts, useTheme } from '../theme';
 
 /**
- * 09 · Your plan — status only.
- * Plans are bought on the MedAlbumin website, so (per App Store / Google Play rules)
- * the app shows no prices, purchase buttons or links to buy.
+ * 09 · Your access — status only.
+ * Store rules (App Store 3.1.1 / 3.1.3, Google Play Payments): no prices, no payment
+ * details or history, no buy/upgrade buttons, no links or hints to pay elsewhere.
  */
 export default function Plan() {
   const { t } = useTranslation();
   const { c } = useTheme();
+  const router = useRouter();
+  const qc = useQueryClient();
   const sub = useSubscription();
-  const payments = useQuery({ queryKey: ['payments'], queryFn: () => api<{ data: { id: number; plan: string | null; gateway: string; amount: number; currency: string; status: string; reject_reason: string | null; created_at: string }[] }>('/payments') });
+  const user = useAuth((s) => s.user);
   const s = sub.data;
-
-  const perks = [
-    t('plan.perk_papers', 'Every past paper with full explanations'),
-    t('plan.perk_mocks', 'Unlimited practice and timed mock exams'),
-    t('plan.perk_notes', 'All official notes, flashcards and video lessons'),
-    t('plan.perk_devices', 'Use on up to 2 phones'),
-  ];
+  const access = user?.access;
+  const full = s?.active || access?.tier === 'full';
 
   return (
-    <Screen onRefresh={() => Promise.all([sub.refetch(), payments.refetch()])}>
-      <Header title={t('plan.title', 'Your plan')} />
-      {!s ? (
-        <Skeleton height={180} radius={24} />
+    <Screen onRefresh={() => Promise.all([sub.refetch(), refreshAccess(qc, true)])}>
+      <Header title={t('plan.title_access', 'Your access')} />
+      {!s && !access ? (
+        <Skeleton height={160} radius={24} />
       ) : (
         <View style={{ backgroundColor: '#062A5E', borderRadius: 24, padding: 20, gap: 10 }}>
-          <Text variant="label" color={s.active ? c.accent : '#A9BBD8'}>
-            {s.active ? t('plan.active', 'Active') : t('plan.free', 'Free plan')}
+          <Text variant="label" color={full ? c.accent : '#A9BBD8'}>
+            {full ? t('plan.active', 'Active') : access?.tier === 'guest' ? t('plan.no_account', 'No account yet') : t('plan.free_account', 'Free account')}
           </Text>
-          <Text style={{ fontFamily: fonts.display, fontSize: 30, lineHeight: 34 }} color="#F3F6FA">
-            {s.active ? s.plan ?? t('profile.premium', 'Premium') : t('plan.free_title', 'Studying free')}
+          <Text style={{ fontFamily: fonts.display, fontSize: 28, lineHeight: 32 }} color="#F3F6FA">
+            {full ? t('access.active', 'Your full access is active') : t('plan.free_title', 'Studying free')}
           </Text>
           <Text variant="small" color="#A9BBD8">
-            {s.active && s.until ? t('plan.until', 'Premium until {date}', { date: fmtDate(s.until) }) : t('plan.free_body', 'You can practise free questions every day.')}
+            {full
+              ? s?.until
+                ? t('plan.full_until', 'Every question, past paper and note is open until {date}.', { date: fmtDate(s.until) })
+                : t('access.active_body', 'Every question, past paper and note is now open.')
+              : t('access.left', '{left} of {total} free questions left', { left: access?.free_left ?? 0, total: access?.free_total ?? 0 })}
           </Text>
-          {s.pending_payment ? (
-            <View style={{ backgroundColor: '#12407F', borderRadius: 14, padding: 12 }}>
-              <Text variant="small" color="#FBBF77">
-                {t('plan.pending', 'Your payment receipt is being checked. You’ll get a notification when it’s approved.')}
-              </Text>
-            </View>
-          ) : null}
         </View>
       )}
 
-      <Card style={{ padding: 16, gap: 12 }}>
-        <Text variant="h3">{t('plan.premium_includes', 'Premium includes')}</Text>
-        {perks.map((p) => (
-          <View key={p} style={{ flexDirection: 'row', gap: 10, alignItems: 'flex-start' }}>
-            <Icon name="check" size={18} color={c.teal} strokeWidth={2.4} />
-            <Text variant="small" style={{ flex: 1 }}>
-              {p}
-            </Text>
-          </View>
-        ))}
-        <Text variant="caption" muted>
-          {t('plan.managed', 'Your plan is linked to your MedAlbumin account and works on every phone you sign in on.')}
-        </Text>
-      </Card>
-
-      {payments.data?.data.length ? (
-        <Card>
-          {payments.data.data.map((p, i) => (
-            <View key={p.id} style={{ paddingHorizontal: 16, paddingVertical: 12, borderTopWidth: i ? 1 : 0, borderTopColor: c.divider, gap: 4 }}>
-              <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' }}>
-                <Text variant="bodyStrong">{p.plan}</Text>
-                <Badge label={{ approved: t('plan.approved', 'Approved'), pending: t('plan.pending_short', 'Pending'), rejected: t('plan.rejected', 'Rejected') }[p.status] ?? p.status} tone={p.status === 'approved' ? 'ok' : p.status === 'pending' ? 'warn' : 'danger'} />
-              </View>
-              <Text variant="caption" muted>
-                {fmtDate(p.created_at)}
-              </Text>
-              {p.reject_reason ? (
-                <Text variant="caption" color={c.danger}>
-                  {p.reject_reason}
-                </Text>
-              ) : null}
-            </View>
-          ))}
+      {access?.tier === 'guest' ? (
+        <Card style={{ padding: 16, gap: 10 }}>
+          <Text variant="small">{t('access.guest_save', 'Create a free account to save your progress.')}</Text>
+          <Button title={t('access.create', 'Create a free account')} onPress={() => router.push('/sign-in?mode=signup')} />
         </Card>
       ) : null}
+
+      <Text variant="caption" muted>
+        {t('plan.linked', 'Your access is linked to your MedAlbumin account: one phone and one computer.')}
+      </Text>
     </Screen>
   );
 }

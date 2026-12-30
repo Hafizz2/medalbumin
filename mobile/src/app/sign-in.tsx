@@ -376,7 +376,7 @@ export default function SignIn() {
               <Text variant="caption" color={c.teal} style={{ fontSize: 11 }} onPress={() => config.data && WebBrowser.openBrowserAsync(config.data.legal.privacy_url)}>
                 {t('signin.privacy', 'Privacy policy')}
               </Text>
-              . {t('signin.devices_note', 'One account can be used on 2 devices.')}
+              . {t('signin.devices_note_v1', 'One account works on 1 phone and 1 computer.')}
             </Text>
           </>
         ) : null}
@@ -487,9 +487,9 @@ function DeviceLimitSheet({ limit, onClose }: { limit: (DeviceLimitError & { ret
     <Modal visible={!!limit} transparent animationType="slide" onRequestClose={onClose}>
       <Pressable style={{ flex: 1, backgroundColor: c.overlay }} onPress={onClose} accessibilityLabel={t('common.close', 'Close')} />
       <View style={{ backgroundColor: c.card, borderTopLeftRadius: 28, borderTopRightRadius: 28, padding: 22, paddingBottom: insets.bottom + 22, gap: 14 }}>
-        <Text variant="h2">{t('signin.limit_title', 'Your account is on {count} phones', { count: limit?.limit ?? 2 })}</Text>
+        <Text variant="h2">{limit?.class === 'web' ? t('signin.limit_title_web', 'Your account is open on another computer') : t('signin.limit_title_phone', 'Your account is on another phone')}</Text>
         <Text variant="small" muted>
-          {t('signin.limit_body', 'Choose a phone to sign out so you can continue here.')}
+          {t('signin.limit_body_v1', 'One account works on 1 phone and 1 computer. Sign out the other phone to continue on this one — your progress is kept.')}
         </Text>
         {limit?.devices.map((d) => (
           <Pressable

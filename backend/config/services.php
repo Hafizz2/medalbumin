@@ -55,7 +55,15 @@ return [
     'telegram' => [
         'client_id' => env('TELEGRAM_CLIENT_ID'),
         'client_secret' => env('TELEGRAM_CLIENT_SECRET'),
-        'bot_username' => env('TELEGRAM_BOT_USERNAME'),
+        // Accepts Medalbumin_bot, @Medalbumin_bot or https://t.me/Medalbumin_bot.
+        'bot_username' => ltrim((string) preg_replace('#^https?://(www\.)?t\.me/#i', '', trim((string) env('TELEGRAM_BOT_USERNAME', ''))), '@') ?: null,
+        // @BotFather → the same bot → API Token. Lets the bot message students who signed in
+        // with Telegram (payment link, order updates) and the admin group below.
+        'bot_token' => env('TELEGRAM_BOT_TOKEN'),
+        // Group that gets "new payment to review" (add the bot to the group, then put its chat id here).
+        'admin_chat_id' => env('TELEGRAM_ADMIN_CHAT_ID'),
+        // The super admin: gets error alerts (app/Logging/TelegramErrorHandler.php).
+        'error_chat_id' => env('TELEGRAM_ERROR_CHAT_ID'),
         // Where the app receives its login ticket. Expo Go uses exp:// during development.
         'app_return_default' => env('TELEGRAM_APP_RETURN', 'medalbumin://auth/telegram'),
         'app_return_schemes' => ['medalbumin://', 'exp://', 'exps://'],
@@ -80,9 +88,16 @@ return [
         'access_token' => env('EXPO_ACCESS_TOKEN'),
     ],
 
+    // Web app browser push. Make the keys once with `php artisan medalbumin:vapid-keys`.
+    'webpush' => [
+        'public_key' => env('VAPID_PUBLIC_KEY'),
+        'private_key' => env('VAPID_PRIVATE_KEY'),
+        'subject' => env('VAPID_SUBJECT', 'mailto:contact@medalbumin.com'),
+    ],
+
     'support' => [
         'telegram' => env('TELEGRAM_SUPPORT_URL', 'https://t.me/mednexus_support'),
-        'email' => env('SUPPORT_EMAIL', 'support@medalbumin.com'),
+        'email' => env('SUPPORT_EMAIL', 'contact@medalbumin.com'),
     ],
 
 ];

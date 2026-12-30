@@ -21,3 +21,6 @@
 Homestead.json
 Homestead.yaml
 Thumbs.db
+
+# Filled copies of env templates with real secrets: never commit
+.env.production.filled

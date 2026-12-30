@@ -24,7 +24,7 @@ class NotificationTest extends TestCase
         $this->assertContains(ExpoPushChannel::class, AppNotification::newExam(1, 'Mock', 'Sat')->via($user));
         // Account notices can't be switched off.
         $user->notification_prefs = ['account' => false];
-        $this->assertContains(ExpoPushChannel::class, AppNotification::paymentRejected('x')->via($user));
+        $this->assertContains(ExpoPushChannel::class, AppNotification::accessActive('1 Feb 2027')->via($user));
     }
 
     public function test_settings_list_delete_and_test(): void

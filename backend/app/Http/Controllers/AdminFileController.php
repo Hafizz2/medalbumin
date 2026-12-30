@@ -18,6 +18,14 @@ class AdminFileController extends Controller
         return Storage::disk('local')->response($payment->receipt_path, headers: ['Cache-Control' => 'private, max-age=600']);
     }
 
+    public function orderScreenshot(\App\Models\Order $order): StreamedResponse
+    {
+        abort_unless(auth()->user()->can('approve payments'), 403);
+        abort_unless($order->screenshot_path && Storage::disk('local')->exists($order->screenshot_path), 404);
+
+        return Storage::disk('local')->response($order->screenshot_path, headers: ['Cache-Control' => 'private, max-age=600', 'X-Content-Type-Options' => 'nosniff']);
+    }
+
     public function verification(StudentVerification $verification): StreamedResponse
     {
         abort_unless(auth()->user()->can('approve payments') || auth()->user()->can('manage users') || auth()->user()->can('edit content'), 403);

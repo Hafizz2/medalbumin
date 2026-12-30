@@ -7,6 +7,7 @@ import { useTranslation } from 'react-i18next';
 import { Icon, IconName } from '../../components/Icon';
 import { Text } from '../../components/Text';
 import { useAuth } from '../../store/auth';
+import { useSettings } from '../../store/settings';
 import { fonts, useTheme } from '../../theme';
 
 const TABS: { name: string; icon: IconName; key: string; label: string }[] = [
@@ -87,7 +88,9 @@ function TabBar({ state, emitter, navigateToTab }: TabBarProps) {
 export default function TabsLayout() {
   const token = useAuth((s) => s.token);
   const { c } = useTheme();
-  if (!token) return <Redirect href="/sign-in" />;
+  const audience = useSettings((s) => s.audience);
+  if (!token) return <Redirect href="/welcome" />;
+  if (!audience) return <Redirect href="/hub" />;
 
   return (
     <Tabs tabBar={(props) => <TabBar {...props} />} screenOptions={{ headerShown: false, sceneStyle: { backgroundColor: c.page } }}>

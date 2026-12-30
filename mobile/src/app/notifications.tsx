@@ -141,7 +141,7 @@ export default function Notifications() {
         <EmptyState
           icon="bell"
           title={filter === 'all' ? t('notif.empty', 'No notifications yet') : t('notif.empty_filter', 'Nothing here')}
-          body={filter === 'all' ? t('notif.empty_body', 'Payment updates, grand mock reminders and answers to your doubts appear here.') : t('notif.empty_filter_body', 'Try another filter.')}
+          body={filter === 'all' ? t('notif.empty_body_v2', 'Study reminders, exam news and account updates appear here.') : t('notif.empty_filter_body', 'Try another filter.')}
         />
       ) : (
         grouped.map((items, s) =>

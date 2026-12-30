@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 480 240">
+  <rect width="480" height="240" fill="#F7E6BC"/>
+  <circle cx="64" cy="40" r="90" fill="#FFFFFF" fill-opacity="0.06"/>
+  <circle cx="430" cy="210" r="110" fill="#FFFFFF" fill-opacity="0.07"/>
+  <path d="M0 150 H352 l8 -14 l10 30 l12 -46 l12 40 l8 -10 H480" fill="none" stroke="#EDD69C" stroke-width="3" stroke-linejoin="round"/>
+  <svg x="154" y="12" width="173" height="173" viewBox="0 0 240 240">
+  
+  
+  
+  <rect x="46" y="70" width="140" height="124" rx="14" fill="#FFFFFF"/>
+  <path d="M46 84 a14 14 0 0 1 14 -14 h112 a14 14 0 0 1 14 14 v16 h-140 z" fill="#062A5E"/>
+  <rect x="72" y="60" width="8" height="22" rx="4" fill="#7A5A12"/><rect x="152" y="60" width="8" height="22" rx="4" fill="#7A5A12"/>
+  <g fill="#F1E6CC">
+    <rect x="60" y="112" width="20" height="18" rx="5"/><rect x="88" y="112" width="20" height="18" rx="5"/><rect x="116" y="112" width="20" height="18" rx="5"/><rect x="144" y="112" width="20" height="18" rx="5"/>
+    <rect x="60" y="138" width="20" height="18" rx="5"/><rect x="88" y="138" width="20" height="18" rx="5"/><rect x="116" y="138" width="20" height="18" rx="5"/><rect x="144" y="138" width="20" height="18" rx="5"/>
+    <rect x="60" y="164" width="20" height="18" rx="5"/><rect x="88" y="164" width="20" height="18" rx="5"/>
+  </g>
+  <g fill="#14BCC4"><rect x="60" y="112" width="20" height="18" rx="5"/><rect x="88" y="112" width="20" height="18" rx="5"/><rect x="116" y="112" width="20" height="18" rx="5"/><rect x="144" y="112" width="20" height="18" rx="5"/><rect x="60" y="138" width="20" height="18" rx="5"/></g>
+  <g stroke="#FFFFFF" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M65 121 l4 4 l7 -7"/><path d="M93 121 l4 4 l7 -7"/><path d="M121 121 l4 4 l7 -7"/><path d="M149 121 l4 4 l7 -7"/><path d="M65 147 l4 4 l7 -7"/>
+  </g>
+  <circle cx="186" cy="178" r="28" fill="#7A5A12"/><circle cx="186" cy="178" r="21" fill="#FFF6E2"/>
+  <path d="M186 166 V179 L195 185" stroke="#7A5A12" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <rect x="58" y="34" width="70" height="22" rx="11" fill="#7A5A12"/>
+  <text x="93" y="50" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">30 days</text>
+</svg>
+</svg>

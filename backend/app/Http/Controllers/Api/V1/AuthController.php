@@ -118,6 +118,9 @@ class AuthController extends Controller
             $telegram->redeemTicket($data['ticket']); // now single-use
         }
         $user = $this->auth->userForTelegram($identity, $this->currentGuest($request), $data['referral_code'] ?? null);
+        if (! $existing) {
+            app(\App\Services\Payments\PaymentEmails::class)->afterSignup($user);
+        }
 
         return $this->signedIn($user, $this->auth->issueToken($user, $data), ! $existing);
     }
@@ -148,6 +151,9 @@ class AuthController extends Controller
         $this->auth->assertDeviceAllowed($existing, $data);
 
         $user = $this->auth->userForSocial($provider, $identity, $this->currentGuest($request), $data['referral_code'] ?? null);
+        if (! $existing) {
+            app(\App\Services\Payments\PaymentEmails::class)->afterSignup($user);
+        }
 
         return $this->signedIn($user, $this->auth->issueToken($user, $data), ! $existing);
     }

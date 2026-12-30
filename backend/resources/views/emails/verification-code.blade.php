@@ -1,18 +1,18 @@
 <x-mail::message>
-# {{ $purpose === 'reset' ? 'Reset your password' : 'Confirm your email' }}
+# {{ match ($purpose) { 'reset' => 'Reset your password', 'delete' => 'Delete your account', default => 'Confirm your email' } }}
 
 Hi{{ $name ? ' '.$name : '' }},
 
-{{ $purpose === 'reset'
-    ? 'Use this code in the MedAlbumin app to choose a new password:'
-    : 'Use this code in the MedAlbumin app to finish creating your account:' }}
+{{ match ($purpose) {
+    'reset' => 'Enter this code in MedAlbumin to choose a new password.',
+    'delete' => 'Enter this code on the MedAlbumin website to permanently delete your account and personal data.',
+    default => 'Enter this code in MedAlbumin to finish creating your account.',
+} }}
 
-<x-mail::panel>
-<div style="font-size: 32px; font-weight: 700; letter-spacing: 8px; text-align: center;">{{ $code }}</div>
-</x-mail::panel>
+<x-mail::code>{{ $code }}</x-mail::code>
 
-The code expires in {{ $minutes }} minutes. If you didn’t ask for it, you can ignore this email — nobody can sign in without it.
+<p class="muted">The code works for {{ $minutes }} minutes. {{ $purpose === 'delete' ? 'Didn’t ask for it? Ignore this email and your account stays as it is.' : 'Didn’t ask for it? You can ignore this email. Nobody can sign in without the code.' }}</p>
 
 Thanks,<br>
-The {{ config('app.name') }} team
+The MedAlbumin team
 </x-mail::message>

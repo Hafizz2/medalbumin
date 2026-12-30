@@ -12,29 +12,50 @@ use Illuminate\Validation\ValidationException;
 
 class AuthService
 {
-    public function maxDevices(): int
+    /** Device classes: one account may be signed in on 1 phone/tablet ("mobile") and 1 browser ("web"). */
+    public const CLASSES = ['mobile', 'web'];
+
+    public static function classOf(?string $platform): string
     {
-        return (int) Setting::get('max_devices', 2);
+        return $platform === 'web' ? 'web' : 'mobile';
+    }
+
+    public function maxDevices(string $class = 'mobile'): int
+    {
+        return $class === 'web'
+            ? (int) Setting::get('max_web_devices', 1)
+            : (int) Setting::get('max_phone_devices', 1);
+    }
+
+    /** The App Store / Play review account signs in from many devices; never lock it out. */
+    public function isReviewAccount(User $user): bool
+    {
+        $review = config('services.otp.review_email');
+
+        return $review && $user->email && strcasecmp($user->email, trim($review)) === 0;
     }
 
     /**
-     * Throws DeviceLimitException if signing in on this device would exceed the limit,
-     * unless the student chose a device to replace.
+     * Throws DeviceLimitException if signing in on this device would exceed the limit for its
+     * class (phones and browsers are counted separately), unless the student chose a device
+     * of the same class to replace.
      *
-     * @param  array{device_id:string, replace_device_id?:int|null}  $device
+     * @param  array{device_id:string, platform?:?string, replace_device_id?:int|null}  $device
      */
     public function assertDeviceAllowed(?User $user, array $device): void
     {
-        if (! $user) {
+        if (! $user || $user->is_guest || $this->isReviewAccount($user)) {
             return;
         }
         $active = $user->devices()->active()->get();
         if ($active->contains('device_id', $device['device_id'])) {
             return;
         }
+        $class = self::classOf($device['platform'] ?? null);
+        $same = $active->filter(fn (Device $d) => self::classOf($d->platform) === $class)->values();
         $replace = $device['replace_device_id'] ?? null;
-        if ($active->count() >= $this->maxDevices() && ! ($replace && $active->contains('id', (int) $replace))) {
-            throw new DeviceLimitException($active, $this->maxDevices());
+        if ($same->count() >= $this->maxDevices($class) && ! ($replace && $same->contains('id', (int) $replace))) {
+            throw new DeviceLimitException($same, $this->maxDevices($class), $class);
         }
     }
 

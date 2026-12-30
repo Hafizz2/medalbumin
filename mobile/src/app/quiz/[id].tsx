@@ -6,7 +6,7 @@ import { Alert, Modal, Pressable, ScrollView, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useTranslation } from 'react-i18next';
 import { ApiError } from '../../api/client';
-import { answerQuestion, qk, toggleBookmark, useConfig, useFinishQuiz, useSaveMyNote, useSession } from '../../api/hooks';
+import { answerQuestion, qk, toggleBookmark, useConfig, useFeatures, useFinishQuiz, useSaveMyNote, useSession } from '../../api/hooks';
 import type { Question, SessionPayload } from '../../api/types';
 import { Button, IconButton } from '../../components/Button';
 import { Icon } from '../../components/Icon';
@@ -15,6 +15,7 @@ import { ReportSheet } from '../../components/quiz/ReportSheet';
 import { ErrorState, Loading } from '../../components/Screen';
 import { Text } from '../../components/Text';
 import { fmtDuration } from '../../lib/format';
+import { useAuth } from '../../store/auth';
 import { useSettings } from '../../store/settings';
 import { fonts, useTheme } from '../../theme';
 
@@ -23,6 +24,7 @@ export default function Quiz() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const sessionId = Number(id);
   const { t } = useTranslation();
+  const features = useFeatures();
   const { c } = useTheme();
   const router = useRouter();
   const insets = useSafeAreaInsets();
@@ -42,6 +44,7 @@ export default function Quiz() {
   const [report, setReport] = useState(false);
   const [saved, setSaved] = useState<Record<number, boolean>>({});
   const [now, setNow] = useState(Date.now());
+  const [map, setMap] = useState(false);
   const shownAt = useRef(Date.now());
   const scroll = useRef<ComponentRef<typeof ScrollView>>(null);
 
@@ -120,7 +123,19 @@ export default function Quiz() {
       if (!timed) setSheet(true);
     } catch (e) {
       if (e instanceof ApiError && e.kind === 'premium') {
-        Alert.alert(t('quiz.free_used_title', 'Free questions used'), e.message, [{ text: t('common.ok', 'OK'), onPress: () => router.replace('/sign-in?mode=signup') }]);
+        if (useAuth.getState().user?.is_guest) {
+          Alert.alert(t('quiz.free_used_title', 'Free questions used'), e.message, [
+            { text: t('common.not_now', 'Not now'), style: 'cancel' },
+            { text: t('access.create', 'Create a free account'), onPress: () => router.replace('/sign-in?mode=signup') },
+          ]);
+        } else {
+          Alert.alert(t('access.locked_title', 'Not in your free questions'), e.message);
+        }
+      } else if (e instanceof ApiError && e.kind === 'offline') {
+        Alert.alert(t('quiz.offline_title', 'No connection'), t('quiz.offline_body', 'Your earlier answers are saved. Tap the answer again when you are back online, or practise a downloaded department in the meantime.'), [
+          { text: t('common.ok', 'OK'), style: 'cancel' },
+          { text: t('offline.open_downloads', 'Open my downloads'), onPress: () => router.push('/downloads') },
+        ]);
       } else {
         Alert.alert(t('common.error_title', 'Something went wrong'), e instanceof ApiError ? e.message : '');
       }
@@ -157,6 +172,16 @@ export default function Quiz() {
       { text: t('quiz.later', 'Continue later'), onPress: () => router.back() },
       { text: t('quiz.finish', 'Finish'), style: 'destructive', onPress: done },
     ]);
+  };
+
+  /** Mock exam: mark a question to come back to (the answer, if any, stays). */
+  const toggleFlag = async () => {
+    if (!item || !question || review) return;
+    const flagged = !item.is_flagged;
+    patch(item.position, (q) => ({ ...q, is_flagged: flagged }));
+    await answerQuestion(sessionId, { question_id: question.id, option: question.selected ?? null, time_ms: 0, flagged }).catch(() =>
+      patch(item.position, (q) => ({ ...q, is_flagged: !flagged })),
+    );
   };
 
   const bookmark = async () => {
@@ -240,7 +265,7 @@ export default function Quiz() {
               Aa
             </Text>
           </IconButton>
-          <IconButton icon="flask" label={t('quiz.tools', 'Lab values and calculators')} onPress={() => router.push('/tools')} />
+          <IconButton icon="flask" label={features.lab_values ? t('quiz.tools', 'Lab values and calculators') : t('quiz.tools_calc', 'Calculators')} onPress={() => router.push('/tools')} />
           <IconButton icon="bookmark" label={t('quiz.bookmark', 'Bookmark question')} active={!!question.bookmarked} onPress={bookmark} />
         </View>
 
@@ -283,13 +308,29 @@ export default function Quiz() {
       {/* Timed / review navigation */}
       {!sheet ? (
         <View style={{ position: 'absolute', left: 0, right: 0, bottom: 0, paddingHorizontal: 20, paddingTop: 10, paddingBottom: insets.bottom + 12, backgroundColor: c.page, borderTopWidth: 1, borderTopColor: c.divider, gap: 10 }}>
-          {timed ? (
-            <Text variant="caption" muted align="center">
-              {t('quiz.answered_of', '{answered} of {total} answered', { answered: answeredCount, total: items.length })}
-            </Text>
+          {timed || review ? (
+            <Pressable accessibilityRole="button" accessibilityLabel={t('quiz.open_map', 'All questions')} onPress={() => setMap(true)} hitSlop={8} style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 6 }}>
+              <Icon name="grid" size={15} color={c.textSoft} />
+              <Text variant="caption" color={c.textSoft}>
+                {review
+                  ? t('quiz.all_questions', 'All questions')
+                  : t('quiz.answered_of', '{answered} of {total} answered', { answered: answeredCount, total: items.length })}
+              </Text>
+            </Pressable>
           ) : null}
           <View style={{ flexDirection: 'row', gap: 8 }}>
             {canBack ? <Button title="←" variant="light" style={{ width: 64 }} disabled={index === 0} onPress={() => go(index - 1)} accessibilityHint={t('quiz.previous', 'Previous question')} /> : null}
+            {timed ? (
+              <Pressable
+                accessibilityRole="button"
+                accessibilityState={{ selected: item.is_flagged }}
+                accessibilityLabel={item.is_flagged ? t('quiz.flagged', 'Flagged') : t('quiz.flag', 'Flag for review')}
+                onPress={toggleFlag}
+                style={{ width: 56, borderRadius: 16, alignItems: 'center', justifyContent: 'center', backgroundColor: item.is_flagged ? c.amberSoft : c.chip }}
+              >
+                <Icon name="flag" size={20} color={item.is_flagged ? c.amberInk : c.textSoft} />
+              </Pressable>
+            ) : null}
             {timed && index === items.length - 1 ? (
               <Button title={t('quiz.submit', 'Submit exam')} variant="teal" style={{ flex: 1 }} loading={finish.isPending} onPress={confirmFinish} />
             ) : (
@@ -304,6 +345,46 @@ export default function Quiz() {
         </View>
       ) : null}
 
+      {/* Question map (mock exam and review): jump to any question; answered, flagged, right or wrong at a glance. */}
+      <Modal visible={map} transparent animationType="slide" onRequestClose={() => setMap(false)}>
+        <Pressable style={{ flex: 1, backgroundColor: c.overlay }} onPress={() => setMap(false)} accessibilityLabel={t('common.close', 'Close')} />
+        <View style={{ backgroundColor: c.card, borderTopLeftRadius: 28, borderTopRightRadius: 28, paddingTop: 10, paddingHorizontal: 20, paddingBottom: insets.bottom + 16, gap: 14, maxHeight: '70%' }}>
+          <View style={{ width: 40, height: 4, borderRadius: 99, backgroundColor: c.field, alignSelf: 'center' }} />
+          <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'baseline' }}>
+            <Text variant="h2">{t('quiz.all_questions', 'All questions')}</Text>
+            <Text variant="caption" muted>
+              {t('quiz.answered_of', '{answered} of {total} answered', { answered: answeredCount, total: items.length })}
+            </Text>
+          </View>
+          <ScrollView contentContainerStyle={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
+            {items.map((q, i) => {
+              const bg = review ? (q.is_correct ? c.teal : q.answered ? c.wrong : c.chip) : q.answered ? c.navy : c.chip2;
+              const ink = review ? (q.answered || q.is_correct ? '#FFFFFF' : c.textSoft) : q.answered ? c.onNavy : c.textSoft;
+              const blocked = timed && !canBack && i < index;
+              return (
+                <Pressable
+                  key={q.position}
+                  disabled={blocked}
+                  accessibilityRole="button"
+                  accessibilityLabel={`${i + 1}${q.answered ? ', ' + t('quiz.answered', 'answered') : ''}${q.is_flagged ? ', ' + t('quiz.flagged', 'Flagged') : ''}`}
+                  onPress={() => {
+                    setMap(false);
+                    setIndex(i);
+                  }}
+                  style={{ width: 46, height: 42, borderRadius: 12, backgroundColor: bg, alignItems: 'center', justifyContent: 'center', borderWidth: i === index ? 2 : 0, borderColor: c.teal, opacity: blocked ? 0.4 : 1 }}
+                >
+                  <Text style={{ fontFamily: fonts.mono, fontSize: 13 }} color={ink}>
+                    {i + 1}
+                  </Text>
+                  {q.is_flagged ? <View style={{ position: 'absolute', top: -3, right: -3, width: 11, height: 11, borderRadius: 99, backgroundColor: c.amber, borderWidth: 2, borderColor: c.card }} /> : null}
+                </Pressable>
+              );
+            })}
+          </ScrollView>
+          {timed ? <Button title={t('quiz.submit', 'Submit exam')} variant="teal" loading={finish.isPending} onPress={() => { setMap(false); confirmFinish(); }} /> : null}
+        </View>
+      </Modal>
+
       {/* Explanation sheet */}
       {sheet ? (
         <View style={{ position: 'absolute', left: 0, right: 0, bottom: 0, maxHeight: '62%', backgroundColor: '#062A5E', borderTopLeftRadius: 28, borderTopRightRadius: 28, paddingTop: 10, paddingHorizontal: 20, paddingBottom: insets.bottom + 16, gap: 12, shadowColor: '#062A5E', shadowOpacity: 0.25, shadowRadius: 40, elevation: 16 }}>
@@ -311,7 +392,7 @@ export default function Quiz() {
             <View style={{ width: 40, height: 4, borderRadius: 99, backgroundColor: '#3D63A0' }} />
           </Pressable>
           <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 8 }}>
-            <Text style={{ fontFamily: fonts.display, fontSize: 20, flex: 1 }} color={item.is_correct ? c.accent : '#FBBF77'} accessibilityLiveRegion="polite">
+            <Text style={{ fontFamily: fonts.display, fontSize: 20, flex: 1 }} color={item.is_correct ? c.accent : '#FF8A80'} accessibilityLiveRegion="polite">
               {review && !item.answered ? t('quiz.not_answered', 'Not answered · Answer is {key}', { key: question.options.find((o) => o.key === question.correct_option)?.label ?? '' }) : verdict}
             </Text>
             {expCodes.length > 1 ? (
@@ -351,17 +432,19 @@ export default function Quiz() {
                 {saved[question.id] ? t('quiz.saved', 'Saved') : t('quiz.save_notes', 'Save to notes')}
               </Text>
             </Pressable>
-            <Pressable
-              accessibilityRole="button"
-              onPress={() => router.push(`/discussion/${question.id}`)}
-              style={{ height: 52, paddingHorizontal: 12, borderRadius: 16, backgroundColor: '#12407F', flexDirection: 'row', alignItems: 'center', gap: 8 }}
-            >
-              <Icon name="chat" size={16} color="#F3F6FA" strokeWidth={2} />
-              <Text style={{ fontFamily: fonts.bodySemibold, fontSize: 14 }} color="#F3F6FA">
-                {t('quiz.discuss', 'Discuss')}
-                {question.comments_count ? ` · ${question.comments_count}` : ''}
-              </Text>
-            </Pressable>
+            {features.discussions ? (
+              <Pressable
+                accessibilityRole="button"
+                onPress={() => router.push(`/discussion/${question.id}`)}
+                style={{ height: 52, paddingHorizontal: 12, borderRadius: 16, backgroundColor: '#12407F', flexDirection: 'row', alignItems: 'center', gap: 8 }}
+              >
+                <Icon name="chat" size={16} color="#F3F6FA" strokeWidth={2} />
+                <Text style={{ fontFamily: fonts.bodySemibold, fontSize: 14 }} color="#F3F6FA">
+                  {t('quiz.discuss', 'Discuss')}
+                  {question.comments_count ? ` · ${question.comments_count}` : ''}
+                </Text>
+              </Pressable>
+            ) : null}
             <Pressable
               accessibilityRole="button"
               onPress={() => go(index + 1)}

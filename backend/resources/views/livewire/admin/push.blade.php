@@ -84,7 +84,7 @@
             @empty
                 <p class="px-5 pb-6 text-sm text-muted">No notifications sent yet.</p>
             @endforelse
-            <div class="px-4 py-3">{{ $campaigns->links(data: ['scrollTo' => false]) }}</div>
+            <div class="px-4 py-3">{{ $campaigns->links('pagination.admin', ['scrollTo' => false]) }}</div>
         </section>
     </div>
 </div>

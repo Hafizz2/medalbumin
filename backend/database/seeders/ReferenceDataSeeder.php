@@ -224,8 +224,10 @@ class ReferenceDataSeeder extends Seeder
     private function settings(): void
     {
         $defaults = [
-            'max_devices' => 2,
-            'guest_free_questions' => 20,
+            'max_phone_devices' => 1,
+            'max_web_devices' => 1,
+            'guest_question_count' => 10,
+            'free_question_count' => 20,
             'pass_mark' => 50,
             'seconds_per_question' => 72,
             'referral_reward_days' => 30,

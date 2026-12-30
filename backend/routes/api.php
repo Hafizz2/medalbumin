@@ -14,6 +14,7 @@ Route::prefix('v1')->middleware('throttle:api')->group(function () {
     Route::middleware('content.locale')->group(function () {
         Route::get('config', [V1\CatalogController::class, 'config']);
         Route::get('universities', [V1\CatalogController::class, 'universities']);
+        Route::get('announcements', [V1\AnnouncementController::class, 'index']);
         Route::get('i18n/{locale}', [V1\CatalogController::class, 'i18n'])->where('locale', '[a-z]{2,3}');
     });
 
@@ -29,7 +30,7 @@ Route::prefix('v1')->middleware('throttle:api')->group(function () {
         Route::post('email/reset', [V1\EmailAuthController::class, 'reset'])->middleware('throttle:auth');
         Route::post('google', [V1\AuthController::class, 'google'])->middleware('throttle:auth');
         Route::post('apple', [V1\AuthController::class, 'apple'])->middleware('throttle:auth');
-        Route::post('guest', [V1\AuthController::class, 'guest'])->middleware('throttle:auth');
+        Route::post('guest', [V1\AuthController::class, 'guest'])->middleware(['throttle:auth', 'throttle:guest']);
     });
 
     // Signed in (students and guests)
@@ -43,6 +44,7 @@ Route::prefix('v1')->middleware('throttle:api')->group(function () {
         Route::get('me/devices', [V1\MeController::class, 'devices']);
         Route::delete('me/devices/{device}', [V1\MeController::class, 'revokeDevice'])->whereNumber('device');
         Route::put('me/push-token', [V1\MeController::class, 'pushToken']);
+        Route::get('me/telegram-link', [\App\Http\Controllers\TelegramBotController::class, 'link'])->middleware('throttle:20,1');
         Route::get('me/referral', [V1\MeController::class, 'referral']);
         Route::post('me/student-verification', [V1\MeController::class, 'verifyStudent']);
         Route::get('me/student-verification', [V1\MeController::class, 'verificationStatus']);
@@ -51,7 +53,7 @@ Route::prefix('v1')->middleware('throttle:api')->group(function () {
 
         // Offline packs and syncing answers given without internet
         Route::get('offline/packs', [V1\OfflineController::class, 'packs']);
-        Route::get('offline/packs/{department}', [V1\OfflineController::class, 'pack'])->whereNumber('department');
+        Route::get('offline/packs/{department}', [V1\OfflineController::class, 'pack'])->whereNumber('department')->middleware('throttle:quiz');
         Route::post('offline/sync', [V1\OfflineController::class, 'sync']);
 
         // Study
@@ -62,9 +64,9 @@ Route::prefix('v1')->middleware('throttle:api')->group(function () {
 
         // Quiz sessions
         Route::get('quiz-sessions', [V1\QuizController::class, 'index']);
-        Route::post('quiz-sessions', [V1\QuizController::class, 'start']);
-        Route::get('quiz-sessions/{session}', [V1\QuizController::class, 'show'])->whereNumber('session');
-        Route::post('quiz-sessions/{session}/answers', [V1\QuizController::class, 'answer'])->whereNumber('session');
+        Route::post('quiz-sessions', [V1\QuizController::class, 'start'])->middleware('throttle:quiz');
+        Route::get('quiz-sessions/{session}', [V1\QuizController::class, 'show'])->whereNumber('session')->middleware('throttle:quiz');
+        Route::post('quiz-sessions/{session}/answers', [V1\QuizController::class, 'answer'])->whereNumber('session')->middleware('throttle:quiz');
         Route::post('quiz-sessions/{session}/finish', [V1\QuizController::class, 'finish'])->whereNumber('session');
         Route::post('quiz-sessions/{session}/abandon', [V1\QuizController::class, 'abandon'])->whereNumber('session');
         Route::get('quiz-sessions/{session}/result', [V1\QuizController::class, 'result'])->whereNumber('session');
@@ -73,11 +75,14 @@ Route::prefix('v1')->middleware('throttle:api')->group(function () {
         Route::post('questions/{question}/bookmark', [V1\QuestionController::class, 'bookmark']);
         Route::post('questions/{question}/report', [V1\QuestionController::class, 'report']);
         Route::get('report-reasons', [V1\QuestionController::class, 'reportReasons']);
-        Route::get('questions/{question}/comments', [V1\DiscussionController::class, 'index']);
-        Route::post('questions/{question}/comments', [V1\DiscussionController::class, 'store'])->middleware('throttle:posts');
-        Route::post('comments/{comment}/vote', [V1\DiscussionController::class, 'vote']);
-        Route::post('comments/{comment}/flag', [V1\DiscussionController::class, 'flag']);
-        Route::delete('comments/{comment}', [V1\DiscussionController::class, 'destroy']);
+        // Student posts are off in version 1 (Admin → Settings → Features).
+        Route::middleware('feature:discussions')->group(function () {
+            Route::get('questions/{question}/comments', [V1\DiscussionController::class, 'index']);
+            Route::post('questions/{question}/comments', [V1\DiscussionController::class, 'store'])->middleware('throttle:posts');
+            Route::post('comments/{comment}/vote', [V1\DiscussionController::class, 'vote']);
+            Route::post('comments/{comment}/flag', [V1\DiscussionController::class, 'flag']);
+            Route::delete('comments/{comment}', [V1\DiscussionController::class, 'destroy']);
+        });
 
         // Progress
         Route::get('progress/overview', [V1\ProgressController::class, 'overview']);
@@ -104,16 +109,16 @@ Route::prefix('v1')->middleware('throttle:api')->group(function () {
         Route::post('videos/{video}/progress', [V1\VideoController::class, 'progress']);
 
         // Search & reference tools
-        Route::get('search', [V1\SearchController::class, 'search']);
-        Route::get('image-bank', [V1\SearchController::class, 'imageBank']);
-        Route::get('tools/lab-values', [V1\SearchController::class, 'labValues']);
+        Route::get('search', [V1\SearchController::class, 'search'])->middleware('feature:search');
+        Route::get('image-bank', [V1\SearchController::class, 'imageBank'])->middleware('feature:search');
+        Route::get('tools/lab-values', [V1\SearchController::class, 'labValues'])->middleware('feature:lab_values');
         Route::get('tools/drugs', [V1\SearchController::class, 'drugs']);
 
         // Grand mocks & exams
         Route::get('exams', [V1\ExamController::class, 'index']);
         Route::get('exams/{exam}', [V1\ExamController::class, 'show']);
         Route::post('exams/{exam}/register', [V1\ExamController::class, 'register']);
-        Route::get('exams/{exam}/leaderboard', [V1\ExamController::class, 'leaderboard']);
+        Route::get('exams/{exam}/leaderboard', [V1\ExamController::class, 'leaderboard'])->middleware('feature:leaderboard');
 
         // Residency match predictor
         Route::get('match/profile', [V1\MatchController::class, 'profileShow']);

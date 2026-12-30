@@ -3,6 +3,7 @@ import Constants from 'expo-constants';
 import * as Device from 'expo-device';
 import { useRouter } from 'expo-router';
 import { useEffect } from 'react';
+import { AppState } from 'react-native';
 import { api } from '../api/client';
 import { qk } from '../api/hooks';
 import { notifications, setupChannels } from '../lib/notifications';
@@ -31,23 +32,12 @@ export function usePushNotifications() {
   }, []);
 
   useEffect(() => {
-    const N = notifications();
-    if (!N || !token || isGuest) return;
-    (async () => {
-      try {
-        if (!Device.isDevice) return;
-        const current = await N.getPermissionsAsync();
-        // Ask once, after sign-in; later the settings screen explains how to turn it on.
-        const status = current.granted || !current.canAskAgain ? current : await N.requestPermissionsAsync();
-        if (!status.granted) return;
-        const projectId = Constants.expoConfig?.extra?.eas?.projectId ?? Constants.easConfig?.projectId;
-        if (!projectId) return; // set by `eas init`
-        const push = await N.getExpoPushTokenAsync({ projectId });
-        await api('/me/push-token', { method: 'PUT', body: { push_token: push.data } });
-      } catch {
-        // Notifications are optional — never block the app.
-      }
-    })();
+    if (!token || isGuest) return;
+    // We never pop the system prompt here: Home asks first with its own card (ReminderPrompt),
+    // and the settings screen has a button. Once allowed, this phone is registered.
+    void registerPushToken();
+    const app = AppState.addEventListener('change', (s) => s === 'active' && void registerPushToken());
+    return () => app.remove();
   }, [token, isGuest]);
 
   useEffect(() => {
@@ -76,4 +66,25 @@ export function usePushNotifications() {
       tapped.remove();
     };
   }, [router, qc]);
+}
+
+let registered: string | null = null;
+
+/** Sends this phone's push token to the server, if notifications are allowed. Quiet when they aren't. */
+export async function registerPushToken(): Promise<void> {
+  const N = notifications();
+  const { token, user } = useAuth.getState();
+  if (!N || !token || user?.is_guest || !Device.isDevice) return;
+  try {
+    const current = await N.getPermissionsAsync();
+    if (!current.granted) return;
+    const projectId = Constants.expoConfig?.extra?.eas?.projectId ?? Constants.easConfig?.projectId;
+    if (!projectId) return;
+    const push = await N.getExpoPushTokenAsync({ projectId });
+    if (registered === token + push.data) return;
+    await api('/me/push-token', { method: 'PUT', body: { push_token: push.data } });
+    registered = token + push.data;
+  } catch {
+    // Notifications are optional — never block the app.
+  }
 }

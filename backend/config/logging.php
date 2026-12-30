@@ -52,9 +52,16 @@ return [
 
     'channels' => [
 
+        'telegram' => [
+            'driver' => 'monolog',
+            'handler' => App\Logging\TelegramErrorHandler::class,
+            'level' => 'error',
+        ],
+
         'stack' => [
             'driver' => 'stack',
-            'channels' => explode(',', (string) env('LOG_STACK', 'single')),
+            // Errors also go to the super admin on Telegram when TELEGRAM_ERROR_CHAT_ID is set.
+            'channels' => array_values(array_filter([...explode(',', (string) env('LOG_STACK', 'single')), env('TELEGRAM_ERROR_CHAT_ID') ? 'telegram' : null])),
             'ignore_exceptions' => false,
         ],
 

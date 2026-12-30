@@ -17,20 +17,34 @@ use Livewire\Attributes\Url;
 use Livewire\WithFileUploads;
 use Livewire\WithPagination;
 
-#[Title('Video library')]
+#[Title('Videos')]
 class Videos extends AdminPage
 {
     use WithFileUploads, WithPagination;
 
     protected ?string $permission = 'edit content';
 
+    #[Url] public string $audience = 'medical';
     #[Url] public ?string $department = null;
+    #[Url] public string $search = '';
     public ?int $selected = null;
     public bool $editing = false;
     public array $form = [];
     public $file;
     public $thumbnail;
     public array $captionFiles = [];   // locale => uploaded .vtt
+
+    public function updatedAudience(): void
+    {
+        $this->audience = array_key_exists($this->audience, \App\Support\Audience::ALL) ? $this->audience : 'medical';
+        $this->department = null;
+        $this->resetPage();
+    }
+
+    public function updatingSearch(): void
+    {
+        $this->resetPage();
+    }
 
     public function updatingDepartment(): void
     {
@@ -43,7 +57,7 @@ class Videos extends AdminPage
         $this->editing = true;
         $this->form = [
             'title' => ['en' => ''], 'description' => [], 'lecturer' => '',
-            'department_id' => Department::query()->orderBy('sort')->value('id'), 'subcategory_id' => null, 'topic_id' => null,
+            'department_id' => $this->department ? (int) $this->department : (Department::query()->where('audience', $this->audience)->orderBy('sort')->value('id') ?? Department::query()->orderBy('sort')->value('id')), 'subcategory_id' => null, 'topic_id' => null,
             'source' => 'upload', 'url' => '', 'access' => 'premium', 'chapters' => '', 'questions' => '', 'duration' => '',
         ];
         $this->reset(['file', 'thumbnail', 'captionFiles']);
@@ -183,22 +197,20 @@ class Videos extends AdminPage
 
     public function render()
     {
-        $all = Video::query();
-        $hours = (int) round((clone $all)->sum('duration_seconds') / 3600);
-        $watchThisMonth = (int) DailyActivity::query()->where('date', '>=', now()->startOfMonth())->sum('video_seconds');
-        $watchLastMonth = (int) DailyActivity::query()->whereBetween('date', [now()->subMonth()->startOfMonth(), now()->subMonth()->endOfMonth()])->sum('video_seconds');
-        $views = (int) (clone $all)->sum('views_count');
-        $done = (int) (clone $all)->sum('completions_count');
+        $inAudience = fn ($q) => $q->whereHas('department', fn ($d) => $d->where('audience', $this->audience));
 
         return view('livewire.admin.videos', [
-            'kpis' => [
-                ['Lessons', number_format((clone $all)->count()), $hours.' hours of video'],
-                ['Watch hours this month', number_format($watchThisMonth / 3600, 0), $watchLastMonth ? (($watchThisMonth >= $watchLastMonth ? '+' : '').round(($watchThisMonth - $watchLastMonth) / $watchLastMonth * 100).'% vs last month') : 'First month'],
-                ['Watched to the end', ($views ? round($done / $views * 100) : 0).'%', 'Across all lessons'],
-                ['Storage used', number_format((clone $all)->sum('size_bytes') / 1073741824, 1).' GB', 'Uploaded lessons'],
-            ],
-            'videos' => Video::query()->with(['department', 'subcategory'])->when($this->department, fn ($q, $d) => $q->where('department_id', $d))->latest()->paginate(20),
-            'departments' => Department::query()->orderBy('sort')->get(),
+            'total' => Video::query()->count(),
+            'hours' => (int) round(Video::query()->sum('duration_seconds') / 3600),
+            'audienceCounts' => Video::query()->join('departments', 'departments.id', '=', 'videos.department_id')
+                ->groupBy('departments.audience')->selectRaw('departments.audience, COUNT(*) n')->pluck('n', 'audience'),
+            'videos' => Video::query()->with(['department', 'subcategory'])
+                ->when(! $this->department, $inAudience)
+                ->when($this->department, fn ($q, $d) => $q->where('department_id', $d))
+                ->when($this->search, fn ($q, $s) => $q->where('title', 'like', "%{$s}%"))
+                ->latest()->paginate(20),
+            'filterDepartments' => Department::query()->where('audience', $this->audience)->orderBy('grade')->orderBy('sort')->get(),
+            'departments' => Department::query()->orderBy('audience')->orderBy('grade')->orderBy('sort')->get(),
             'subcategories' => ($this->form['department_id'] ?? null) ? Subcategory::query()->where('department_id', $this->form['department_id'])->orderBy('sort')->get() : collect(),
             'topics' => ($this->form['subcategory_id'] ?? null) ? Topic::query()->where('subcategory_id', $this->form['subcategory_id'])->orderBy('sort')->get() : collect(),
             'current' => $this->selected ? Video::query()->find($this->selected) : null,

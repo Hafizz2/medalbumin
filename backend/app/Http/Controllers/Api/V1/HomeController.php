@@ -4,6 +4,7 @@ namespace App\Http\Controllers\Api\V1;
 
 use App\Http\Controllers\Controller;
 use App\Models\Exam;
+use App\Models\Question;
 use App\Services\ProgressService;
 use App\Services\StudyPlanGenerator;
 use Illuminate\Http\JsonResponse;
@@ -36,7 +37,7 @@ class HomeController extends Controller
             $d = today()->subDays($ago);
             $row = $activity[$d->toDateString()] ?? null;
 
-            return ['date' => $d->toDateString(), 'studied' => (bool) $row && ($row->questions_answered > 0 || $row->cards_reviewed > 0 || $row->video_seconds > 0)];
+            return ['date' => $d->toDateString(), 'studied' => (bool) $row && ($row->questions_answered > 0 || $row->cards_reviewed > 0 || $row->video_seconds > 0), 'answered' => (int) ($row->questions_answered ?? 0)];
         })->values();
         $todayRow = $activity[today()->toDateString()] ?? null;
 
@@ -50,6 +51,8 @@ class HomeController extends Controller
                 'answered' => $totals['answered'],
                 'accuracy' => $totals['accuracy'],
                 'streak' => $totals['streak'],
+                // Published questions in the student's category ("384 of 1,512").
+                'bank' => Question::query()->published()->when($user->audience, fn ($q, $a) => $q->whereHas('department', fn ($d) => $d->where('audience', $a)))->count(),
             ],
             'today' => [
                 'answered' => (int) ($todayRow->questions_answered ?? 0),

@@ -1,8 +1,8 @@
 <div class="flex flex-col gap-[22px]">
     <header class="flex flex-wrap items-center justify-between gap-3.5">
         <div class="flex flex-col gap-1">
-            <span class="eyebrow">Grand mocks, department tests, past papers, daily minis</span>
-            <h1 class="h-title">Exam builder</h1>
+            <span class="eyebrow">Content · timed exams students can take</span>
+            <h1 class="h-title">Mock exams</h1>
         </div>
         <button type="button" class="btn btn-primary" wire:click="newExam"><x-icon name="plus" size="16" stroke="2.4"/>New exam</button>
     </header>
@@ -87,7 +87,7 @@
             @endif
 
             <div class="flex flex-col rounded-2xl border border-line overflow-hidden">
-                @foreach (['shuffle' => 'Shuffle question order', 'shuffle_options' => 'Shuffle answer options', 'allow_back' => 'Allow going back', 'show_answers' => 'Show answers after it ends', 'leaderboard' => 'National leaderboard'] as $k => $label)
+                @foreach (['shuffle' => 'Shuffle question order', 'shuffle_options' => 'Shuffle answer options', 'allow_back' => 'Allow going back', 'show_answers' => 'Show answers after it ends'] + (\App\Support\Features::on('leaderboard') ? ['leaderboard' => 'National leaderboard'] : []) as $k => $label)
                     <button type="button" role="switch" aria-checked="{{ ($rules[$k] ?? false) ? 'true' : 'false' }}" wire:click="toggleRule('{{ $k }}')" class="flex items-center justify-between px-4 min-h-[48px] text-sm text-left {{ $loop->first ? '' : 'border-t border-divider' }}">
                         <span>{{ $label }}</span><span class="switch" aria-checked="{{ ($rules[$k] ?? false) ? 'true' : 'false' }}"><span></span></span>
                     </button>

@@ -15,9 +15,9 @@ class AuthTest extends TestCase
         $sent = $this->postJson('/api/v1/auth/otp/send', ['phone' => '0912345678'])->assertOk();
         $this->travel(61)->seconds(); // allow the next resend
 
-        return $this->postJson('/api/v1/auth/otp/verify', [
+        return $this->postJson('/api/v1/auth/otp/verify', array_merge([
             'phone' => '0912345678', 'code' => $sent->json('debug_code'), 'device_id' => $deviceId, 'platform' => 'android',
-        ] + $extra);
+        ], $extra));
     }
 
     public function test_phone_otp_creates_account_and_returns_token(): void
@@ -33,29 +33,46 @@ class AuthTest extends TestCase
         $this->postJson('/api/v1/auth/otp/verify', ['phone' => '0911111111', 'code' => '000000', 'device_id' => 'x'])->assertUnprocessable();
     }
 
-    public function test_third_device_is_blocked_until_one_is_replaced(): void
+    public function test_one_phone_and_one_browser_per_account(): void
     {
         $this->sendAndVerify('phone-a')->assertOk();
         $this->travel(2)->minutes();
-        $this->sendAndVerify('phone-b')->assertOk();
+        // A browser has its own slot, so it does not push the phone out.
+        $this->sendAndVerify('browser-a', ['platform' => 'web'])->assertOk();
         $this->travel(2)->minutes();
-        $blocked = $this->sendAndVerify('phone-c')->assertStatus(409)->assertJsonPath('code', 'DEVICE_LIMIT');
+        // A second phone is refused and only the phone in use is offered for sign-out.
+        $blocked = $this->sendAndVerify('phone-b')->assertStatus(409)
+            ->assertJsonPath('code', 'DEVICE_LIMIT')->assertJsonPath('class', 'mobile')->assertJsonCount(1, 'devices');
 
-        // The student picks a device to sign out and retries.
         $user = User::query()->where('phone', '+251912345678')->first();
         $replace = $blocked->json('devices.0.id');
         $this->travel(2)->minutes();
         $code = $this->postJson('/api/v1/auth/otp/send', ['phone' => '0912345678'])->json('debug_code');
-        $this->postJson('/api/v1/auth/otp/verify', ['phone' => '0912345678', 'code' => $code, 'device_id' => 'phone-c', 'replace_device_id' => $replace])->assertOk();
-        $this->assertSame(2, $user->devices()->active()->count());
+        $this->postJson('/api/v1/auth/otp/verify', ['phone' => '0912345678', 'code' => $code, 'device_id' => 'phone-b', 'platform' => 'ios', 'replace_device_id' => $replace])->assertOk();
+
+        $active = $user->devices()->active()->pluck('device_id')->sort()->values()->all();
+        $this->assertSame(['browser-a', 'phone-b'], $active);
+    }
+
+    public function test_review_account_is_not_device_limited(): void
+    {
+        config(['services.otp.review_email' => 'review@medalbumin.com']);
+        $user = User::factory()->create(['email' => 'review@medalbumin.com', 'phone' => null]);
+        $auth = app(\App\Services\AuthService::class);
+        foreach (['p1', 'p2', 'p3'] as $id) {
+            $auth->issueToken($user, ['device_id' => $id, 'platform' => 'ios']);
+        }
+        $this->assertSame(3, $user->devices()->active()->count());
     }
 
     public function test_guest_progress_carries_over_on_sign_up(): void
     {
+        $this->seedContent();
         $guest = $this->postJson('/api/v1/auth/guest', ['device_id' => 'guest-phone'])->assertOk();
         $guestId = $guest->json('user.id');
         $this->assertTrue($guest->json('user.is_guest'));
-        $this->assertSame(20, $guest->json('user.free_questions_left'));
+        $this->assertSame(10, $guest->json('user.free_questions_left'));
+        $this->assertSame('guest', $guest->json('user.access.tier'));
 
         $code = $this->postJson('/api/v1/auth/otp/send', ['phone' => '0922222222'])->json('debug_code');
         $this->withToken($guest->json('token'))

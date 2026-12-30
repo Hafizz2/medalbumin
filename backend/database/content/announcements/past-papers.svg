@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 480 240">
+  <rect width="480" height="240" fill="#0D3672"/>
+  <circle cx="64" cy="40" r="90" fill="#FFFFFF" fill-opacity="0.06"/>
+  <circle cx="430" cy="210" r="110" fill="#FFFFFF" fill-opacity="0.07"/>
+  <path d="M0 150 H352 l8 -14 l10 30 l12 -46 l12 40 l8 -10 H480" fill="none" stroke="#1F5196" stroke-width="3" stroke-linejoin="round"/>
+  <svg x="154" y="12" width="173" height="173" viewBox="0 0 240 240">
+  
+  
+  
+  <g transform="rotate(-8 120 124)"><rect x="62" y="56" width="104" height="132" rx="10" fill="#A9C4EA"/></g>
+  <g transform="rotate(4 120 124)"><rect x="70" y="52" width="104" height="132" rx="10" fill="#DDE8F7"/></g>
+  <rect x="66" y="48" width="104" height="132" rx="10" fill="#FFFFFF"/>
+  <rect x="80" y="64" width="48" height="8" rx="4" fill="#062A5E"/>
+  <rect x="80" y="82" width="76" height="5" rx="2.5" fill="#C9D6E8"/>
+  <rect x="80" y="94" width="66" height="5" rx="2.5" fill="#C9D6E8"/>
+  <circle cx="86" cy="116" r="5" fill="none" stroke="#9AAAC2" stroke-width="2"/><rect x="97" y="113" width="50" height="5" rx="2.5" fill="#C9D6E8"/>
+  <circle cx="86" cy="134" r="5" fill="#14BCC4"/><rect x="97" y="131" width="58" height="5" rx="2.5" fill="#8FDDE1"/>
+  <circle cx="86" cy="152" r="5" fill="none" stroke="#9AAAC2" stroke-width="2"/><rect x="97" y="149" width="44" height="5" rx="2.5" fill="#C9D6E8"/>
+  <circle cx="168" cy="172" r="24" fill="#14BCC4"/>
+  <path d="M157 172 l7 7 l14 -15" fill="none" stroke="#062A5E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="34" y="34" width="54" height="22" rx="11" fill="#14BCC4"/>
+  <text x="61" y="50" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#062A5E">2025</text>
+</svg>
+</svg>

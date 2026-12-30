@@ -37,6 +37,9 @@ export const light = {
   dangerBg: '#FFE8D6',
   danger: '#B4441A',
   danger2: '#D9692F',
+  // Wrong answer in a quiz: a clear red (danger above is a warm orange for warnings).
+  wrong: '#D92D20',
+  wrongBg: '#FEE4E2',
   stopBg: '#F3E3E0',
   stop: '#8A2A1A',
   plumBg: '#F0E9FB',
@@ -47,6 +50,8 @@ export const light = {
   sandBg: '#FFF3D6',
   sand: '#7A5A12',
   amber: '#FBBF77',
+  amberSoft: '#FFF1DC',
+  amberInk: '#8A5A12',
   gold: '#D4A72C',
   dot: '#E2622F',
 
@@ -91,6 +96,8 @@ export const dark: Palette = {
   dangerBg: '#3D2015',
   danger: '#FF9A6B',
   danger2: '#F28C5B',
+  wrong: '#FF6B5E',
+  wrongBg: '#4A1A17',
   stopBg: '#3D1E1A',
   stop: '#FF9C8C',
   plumBg: '#2A2150',
@@ -101,6 +108,8 @@ export const dark: Palette = {
   sandBg: '#3A3015',
   sand: '#F2CF77',
   amber: '#FBBF77',
+  amberSoft: '#3D2E15',
+  amberInk: '#FBBF77',
   gold: '#E5BE4A',
   dot: '#FF7A45',
 

@@ -37,15 +37,16 @@ class NotifyDemo extends Command
             'exam_countdown' => AppNotification::examCountdown('exit exam', 30),
             'cards_due' => AppNotification::cardsDue(24),
             'weekly_summary' => AppNotification::weeklySummary(142, 78, 7),
-            'new_exam' => AppNotification::newExam($exam->id ?? 1, $exam->title ?? 'Grand Mock #13', now()->addDays(5)->format('D j M, g:i A')),
-            'exam_reminder' => AppNotification::examReminder($exam->id ?? 1, $exam->title ?? 'Grand Mock #13', 'tomorrow'),
+            'new_exam' => AppNotification::newExam($exam->id ?? 1, $exam->title ?? 'Mock exam 13', now()->addDays(5)->format('D j M, g:i A')),
+            'exam_reminder' => AppNotification::examReminder($exam->id ?? 1, $exam->title ?? 'Mock exam 13', 'tomorrow'),
             'new_content' => AppNotification::newPaper(1, 'National Exit Exam 2025'),
             'reply' => AppNotification::replied(1, 'Yonas G.', 'Right-sided leads help here — check V4R for RV involvement.'),
             'faculty_answer' => AppNotification::facultyAnswered(1, 'Exams expect RCA because the AV node is fed by the RCA in most people.'),
             'plan_expiring' => AppNotification::planExpiring(now()->addDays(3)->format('j M Y'), 3),
-            'payment_approved' => AppNotification::paymentApproved('Premium 3 months', now()->addMonths(3)->format('j M Y')),
-            'promo' => new AppNotification('promo', 'Exit exam season: 30% off', 'Get Premium for 3 months at 30% off until Friday. All past papers and mocks included.', 'Plans', action: 'See offer'),
-            'announcement' => new AppNotification('announcement', 'Offline downloads are here', 'Download any department and practise without internet. Find it under Quick actions.', 'Downloads'),
+            'access_active' => AppNotification::accessActive(now()->addMonths(3)->format('j M Y')),
+            // Study-only wording: no prices, discounts or plan links, even in a demo (store rule 1).
+            'promo' => new AppNotification('promo', 'Exam week study tips', 'Three short mocks beat one long night. Try a timed mock exam today.', 'QuizBuilder'),
+            'announcement' => new AppNotification('announcement', 'Offline downloads are here', 'Download any department and practise without internet. Open Downloads to choose one.', 'Downloads'),
         ];
 
         $type = $this->option('type');

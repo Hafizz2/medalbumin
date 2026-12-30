@@ -39,7 +39,8 @@ class OfflineController extends Controller
         $premium = $this->access->isPremium($user);
         $locale = app()->getLocale();
 
-        $departments = Department::query()->active()->orderBy('sort')->get();
+        $f = $request->validate(\App\Support\Audience::rules());
+        $departments = Department::query()->active()->forAudience($f['audience'] ?? null, isset($f['grade']) ? (int) $f['grade'] : null)->orderBy('sort')->get();
         $questions = $this->access->scopeQuestions(Question::query()->published(), $user)
             ->groupBy('department_id')->selectRaw('department_id, COUNT(*) n, MAX(updated_at) changed')->get()->keyBy('department_id');
         $notes = Note::query()->published()->when(! $premium, fn ($q) => $q->where('visibility', 'all'))

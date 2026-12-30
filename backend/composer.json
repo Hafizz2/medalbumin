@@ -17,6 +17,7 @@
         "laravel/sanctum": "^4",
         "laravel/tinker": "^2.10.1",
         "livewire/livewire": "^3",
+        "minishlink/web-push": "^11.0",
         "spatie/laravel-activitylog": "^4",
         "spatie/laravel-permission": "^6",
         "spatie/laravel-translatable": "^6",

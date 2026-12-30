@@ -134,7 +134,7 @@ export function Ring({ value, size = 74, stroke = 9, color, track, label, labelC
   return (
     <Svg width={size} height={size} accessibilityLabel={label}>
       <Circle cx={size / 2} cy={size / 2} r={r} stroke={track} strokeWidth={stroke} fill="none" />
-      <Circle
+      {pct > 0 && <Circle
         cx={size / 2}
         cy={size / 2}
         r={r}
@@ -144,7 +144,7 @@ export function Ring({ value, size = 74, stroke = 9, color, track, label, labelC
         strokeLinecap="round"
         strokeDasharray={`${(circ * pct) / 100} ${circ}`}
         transform={`rotate(-90 ${size / 2} ${size / 2})`}
-      />
+      />}
       {label ? (
         <SvgText x={size / 2} y={size / 2 + size * 0.09} textAnchor="middle" fontFamily={fonts.displayBold} fontSize={size * 0.26} fill={labelColor ?? '#FFFFFF'}>
           {label}

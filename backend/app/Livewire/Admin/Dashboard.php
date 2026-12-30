@@ -84,13 +84,23 @@ class Dashboard extends AdminPage
         $reports = QuestionReport::query()->where('status', 'open');
         $review = Question::query()->where('status', 'in_review');
 
-        return [
+        $orders = \App\Models\Order::query()->where('status', 'pending_review');
+        $oldestOrder = (clone $orders)->oldest()->first();
+
+        return array_values(array_filter([
             [
-                'Payment receipts to approve',
+                'Payment orders to review',
+                $oldestOrder ? 'Oldest waiting '.$oldestOrder->created_at->diffForHumans(null, true) : 'All caught up',
+                (clone $orders)->count(),
+                route('admin.orders'), true,
+            ],
+            // Older receipts from the account page; only listed while some are waiting.
+            Payment::query()->where('status', 'pending')->where('gateway', 'bank_transfer')->exists() ? [
+                'Older payment receipts',
                 $oldest ? 'Oldest waiting '.$oldest->created_at->diffForHumans(null, true) : 'All caught up',
                 Payment::query()->where('status', 'pending')->where('gateway', 'bank_transfer')->count(),
                 route('admin.payments'), true,
-            ],
+            ] : null,
             [
                 'Reported questions',
                 (clone $reports)->where('reason', 'wrong_key')->count().' marked “wrong answer key”',
@@ -109,7 +119,7 @@ class Dashboard extends AdminPage
                 StudentVerification::query()->where('status', 'pending')->count(),
                 route('admin.reports', ['tab' => 'ids']), false,
             ],
-        ];
+        ]));
     }
 
     private function languages(): array

@@ -42,6 +42,7 @@ class MeController extends Controller
             'dark_mode' => ['sometimes', 'boolean'],
             'daily_reminder' => ['sometimes', 'boolean'],
             'reminder_time' => ['sometimes', 'date_format:H:i'],
+            'audience' => ['sometimes', 'nullable', Rule::in(array_keys(\App\Support\Audience::ALL))],
         ]);
 
         $request->user()->fill($data)->save();
@@ -79,7 +80,8 @@ class MeController extends Controller
         $current = $request->user()->currentDeviceId();
 
         return response()->json([
-            'limit' => app(AuthService::class)->maxDevices(),
+            'limit' => app(AuthService::class)->maxDevices('mobile'),
+            'limits' => ['mobile' => app(AuthService::class)->maxDevices('mobile'), 'web' => app(AuthService::class)->maxDevices('web')],
             'devices' => $request->user()->devices()->active()->latest('last_seen_at')->get()->map(fn ($d) => [
                 'id' => $d->id,
                 'name' => $d->name,
@@ -116,11 +118,16 @@ class MeController extends Controller
     {
         $user = $request->user();
         $rows = Referral::query()->where('referrer_id', $user->id);
+        // With rewards off (version 1) the invite is a plain "try this app" share: no free days promised.
+        $rewards = \App\Support\Features::on('referral_rewards');
 
         return response()->json([
             'code' => $user->referral_code,
-            'share_text' => "Study for your medical exams with MedAlbumin. Use my code {$user->referral_code} — we both get 1 free month when you subscribe.",
-            'reward_days' => (int) Setting::get('referral_reward_days', 30),
+            'share_text' => $rewards
+                ? "Study for your exams with MedAlbumin. Use my code {$user->referral_code} — we both get 1 free month of full access."
+                : 'I study with MedAlbumin — questions, notes and past papers for medical and high school exams. '.config('app.url'),
+            'rewards' => $rewards,
+            'reward_days' => $rewards ? (int) Setting::get('referral_reward_days', 30) : 0,
             'max_rewards' => (int) Setting::get('referral_max_rewards', 6),
             'joined' => (clone $rows)->count(),
             'rewarded' => (clone $rows)->where('status', 'rewarded')->count(),

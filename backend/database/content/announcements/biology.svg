@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 480 240">
+  <rect width="480" height="240" fill="#C8ECEF"/>
+  <circle cx="64" cy="40" r="90" fill="#FFFFFF" fill-opacity="0.06"/>
+  <circle cx="430" cy="210" r="110" fill="#FFFFFF" fill-opacity="0.07"/>
+  <path d="M0 150 H352 l8 -14 l10 30 l12 -46 l12 40 l8 -10 H480" fill="none" stroke="#A6DDE1" stroke-width="3" stroke-linejoin="round"/>
+  <svg x="154" y="12" width="173" height="173" viewBox="0 0 240 240">
+  
+  
+  
+  <path d="M120 82 C96 70 66 70 44 78 V176 C66 168 96 168 120 180 Z" fill="#FFFFFF"/>
+  <path d="M120 82 C144 70 174 70 196 78 V176 C174 168 144 168 120 180 Z" fill="#F3FBFB"/>
+  <path d="M120 82 V180" stroke="#9ED7DB" stroke-width="2"/>
+  <rect x="58" y="98" width="46" height="5" rx="2.5" fill="#B9E2E5"/><rect x="58" y="110" width="40" height="5" rx="2.5" fill="#B9E2E5"/><rect x="58" y="122" width="44" height="5" rx="2.5" fill="#B9E2E5"/><rect x="58" y="134" width="34" height="5" rx="2.5" fill="#B9E2E5"/>
+  <g stroke-linecap="round" stroke-width="4" fill="none">
+    <path d="M142 92 C176 108 140 128 174 144 C140 160 176 176 142 168" stroke="#017F8E"/>
+    <path d="M174 92 C140 108 176 128 142 144 C176 160 140 176 174 168" stroke="#14BCC4"/>
+  </g>
+  <g stroke="#7FCBD0" stroke-width="2.5" stroke-linecap="round"><path d="M150 102 H166"/><path d="M148 126 H168"/><path d="M150 152 H166"/></g>
+  <path d="M190 40 C214 40 222 62 214 80 C194 80 182 62 190 40 Z" fill="#3FA34D"/>
+  <path d="M192 46 C200 58 206 66 212 76" stroke="#2A7A36" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <rect x="30" y="196" width="64" height="22" rx="11" fill="#017F8E"/>
+  <text x="62" y="212" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Grade 12</text>
+</svg>
+</svg>

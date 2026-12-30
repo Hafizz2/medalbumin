@@ -27,7 +27,6 @@ class Settings extends AdminPage
     public ?string $newPassword = null;
     public ?array $promo = null;
     public array $general = [];
-    public array $banks = [];
 
     public function boot(): void
     {
@@ -37,14 +36,15 @@ class Settings extends AdminPage
     public function mount(): void
     {
         $this->general = [
-            'guest_free_questions' => Setting::get('guest_free_questions', 20),
-            'max_devices' => Setting::get('max_devices', 2),
+            'guest_question_count' => Setting::get('guest_question_count', \App\Services\ContentAccess::DEFAULT_GUEST),
+            'free_question_count' => Setting::get('free_question_count', \App\Services\ContentAccess::DEFAULT_FREE),
+            'max_phone_devices' => Setting::get('max_phone_devices', 1),
+            'max_web_devices' => Setting::get('max_web_devices', 1),
             'pass_mark' => Setting::get('pass_mark', 50),
             'seconds_per_question' => Setting::get('seconds_per_question', 72),
             'referral_reward_days' => Setting::get('referral_reward_days', 30),
             'referral_max_rewards' => Setting::get('referral_max_rewards', 6),
         ];
-        $this->banks = Setting::get('bank_accounts', []) ?: [];
     }
 
     public function togglePermission(string $role, string $permission): void
@@ -137,34 +137,21 @@ class Settings extends AdminPage
         $this->toast('Promo code saved.');
     }
 
-    public function addBank(): void
-    {
-        $this->banks[] = ['bank' => '', 'account_name' => '', 'account_number' => ''];
-    }
-
-    public function removeBank(int $i): void
-    {
-        unset($this->banks[$i]);
-        $this->banks = array_values($this->banks);
-    }
-
     public function saveGeneral(): void
     {
         $this->validate([
-            'general.guest_free_questions' => ['required', 'integer', 'between:0,500'],
-            'general.max_devices' => ['required', 'integer', 'between:1,10'],
+            'general.guest_question_count' => ['required', 'integer', 'between:0,200'],
+            'general.free_question_count' => ['required', 'integer', 'between:0,500', 'gte:general.guest_question_count'],
+            'general.max_phone_devices' => ['required', 'integer', 'between:1,10'],
+            'general.max_web_devices' => ['required', 'integer', 'between:0,10'],
             'general.pass_mark' => ['required', 'integer', 'between:1,100'],
             'general.seconds_per_question' => ['required', 'integer', 'between:10,600'],
             'general.referral_reward_days' => ['required', 'integer', 'between:0,365'],
             'general.referral_max_rewards' => ['required', 'integer', 'between:0,100'],
-            'banks.*.bank' => ['required', 'string', 'max:80'],
-            'banks.*.account_name' => ['required', 'string', 'max:120'],
-            'banks.*.account_number' => ['required', 'string', 'max:40'],
         ]);
         foreach ($this->general as $k => $v) {
             Setting::put($k, (int) $v);
         }
-        Setting::put('bank_accounts', array_values($this->banks));
         activity()->causedBy(auth()->user())->log('Updated general settings');
         $this->toast('Settings saved.');
     }

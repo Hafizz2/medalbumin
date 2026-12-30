@@ -67,6 +67,6 @@
                 @endif
             </p>
         @endforelse
-        <div class="px-4 py-3">{{ $rows->links(data: ['scrollTo' => false]) }}</div>
+        <div class="px-4 py-3">{{ $rows->links('pagination.admin', ['scrollTo' => false]) }}</div>
     </section>
 </div>

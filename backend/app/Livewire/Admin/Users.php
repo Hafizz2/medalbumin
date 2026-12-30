@@ -116,7 +116,7 @@ class Users extends AdminPage
             'stats' => $current ? $progress->totals($current) : null,
             'payments' => $current ? Payment::query()->with('plan')->where('user_id', $current->id)->latest()->limit(5)->get() : collect(),
             'premiumUntil' => $current ? app(SubscriptionService::class)->premiumUntil($current) : null,
-            'maxDevices' => $auth->maxDevices(),
+            'maxDevices' => $auth->maxDevices('mobile') + $auth->maxDevices('web'),
         ]);
     }
 }

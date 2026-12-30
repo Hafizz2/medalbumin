@@ -93,9 +93,9 @@ class ProgressService
     /**
      * Department list for the Study tab: topics done / total, and % done.
      */
-    public function departments(User $user): Collection
+    public function departments(User $user, ?string $audience = null, ?int $grade = null): Collection
     {
-        $departments = Department::query()->active()->get();
+        $departments = Department::query()->active()->forAudience($audience, $grade)->get();
 
         $totals = $this->scopedQuestionCounts($user, 'department_id');
         $done = DB::table('user_question_stats as s')->join('questions as q', 'q.id', '=', 's.question_id')
@@ -116,6 +116,8 @@ class ProgressService
                 'id' => $d->id,
                 'name' => $d->name,
                 'short_name' => $d->short_name,
+                'audience' => $d->audience,
+                'grade' => $d->grade,
                 'icon' => $d->icon,
                 'color_bg' => $d->color_bg,
                 'color_ink' => $d->color_ink,

@@ -70,7 +70,7 @@
                         <li class="flex gap-2.5"><x-icon name="check" size="18" stroke="2.4" class="{{ $featured ? 'text-accent' : 'text-teal' }} shrink-0 mt-0.5"/><span>{{ $f }}</span></li>
                     @endforeach
                 </ul>
-                <a href="{{ route('account.checkout', $p) }}" class="btn w-full h-12 {{ $featured ? 'bg-accent text-navy hover:bg-white hover:text-navy' : 'btn-primary' }}">Choose {{ $p->name }}</a>
+                <a href="{{ route('pay.show', ['plan' => $p->id]) }}" class="btn w-full h-12 {{ $featured ? 'bg-accent text-navy hover:bg-white hover:text-navy' : 'btn-primary' }}">Choose {{ $p->name }}</a>
             </article>
         @empty
             <article class="card p-6 flex flex-col justify-center gap-3 sm:col-span-1 lg:col-span-2 shadow-sm">

@@ -27,7 +27,7 @@
             <p class="text-sm text-slate">Paying early never loses days — a new plan starts when your current one ends.</p>
             <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
                 @foreach ($plans as $p)
-                    <a href="{{ route('account.checkout', $p) }}" class="rounded-[22px] p-5 flex flex-col gap-2 no-underline {{ $p->badge ? 'bg-navy text-page hover:text-page' : 'bg-white border border-line text-navy hover:text-navy hover:border-teal' }}">
+                    <a href="{{ route('pay.show', ['plan' => $p->id]) }}" class="rounded-[22px] p-5 flex flex-col gap-2 no-underline {{ $p->badge ? 'bg-navy text-page hover:text-page' : 'bg-white border border-line text-navy hover:text-navy hover:border-teal' }}">
                         <span class="flex items-center justify-between"><span class="font-semibold">{{ $p->name }}</span>@if ($p->badge)<span class="text-[10px] font-bold px-2 py-1 rounded-full bg-accent text-navy">{{ $p->badge }}</span>@endif</span>
                         <span class="font-display text-2xl font-bold">ETB {{ number_format((float) $p->price) }}</span>
                         <span class="text-sm opacity-75">{{ $p->note ?: $p->durationLabel() }}</span>

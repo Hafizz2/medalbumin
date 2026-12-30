@@ -12,7 +12,7 @@ use Livewire\Attributes\Url;
 use Livewire\WithPagination;
 use Spatie\SimpleExcel\SimpleExcelWriter;
 
-#[Title('Payments')]
+#[Title('Plans')]
 class Payments extends AdminPage
 {
     use WithPagination;
@@ -164,6 +164,7 @@ class Payments extends AdminPage
             'pending' => Payment::query()->where('status', 'pending')->where('gateway', 'bank_transfer')->count(),
             'plans' => Plan::query()->orderBy('sort')->get(),
             'subscribers' => $subscribers,
+            'hasLegacy' => Payment::query()->exists(),
         ]);
     }
 }

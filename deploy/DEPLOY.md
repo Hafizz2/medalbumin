@@ -11,7 +11,7 @@ The domain is hosted on a LiteSpeed shared-hosting account (yegara.com, nameserv
 1. **PHP version**: in cPanel → *Select PHP Version* (or *MultiPHP Manager*), pick **PHP 8.2+** and enable the extensions `pdo_mysql`, `mbstring`, `openssl`, `fileinfo`, `gd`, `zip`, `intl`, `bcmath`.
 2. **Database**: cPanel → *MySQL Databases* → create database `..._medalbumin`, a user with the same name, a strong password, and add the user to the database with ALL PRIVILEGES.
 3. **SSL**: cPanel → *SSL/TLS Status* → Run AutoSSL for `medalbumin.com` and `www.medalbumin.com` (Let's Encrypt). The current page on the domain is the host's placeholder; it goes away when we upload.
-4. **Email**: cPanel → *Email Accounts* → create `noreply@medalbumin.com` (for login codes) and `support@medalbumin.com`.
+4. **Email**: cPanel → *Email Accounts* → create `contact@medalbumin.com` (login codes, payment links and support; settings in `deploy/STORE-SETUP.md` §1b).
 5. **SSH access**: cPanel → *SSH Access* → import/authorize your public key. Note the username, host and port (yegara commonly uses port 22; some resellers use 2222).
 
 ## Directory layout on the server
@@ -56,20 +56,32 @@ php artisan route:cache
 php artisan view:cache
 ```
 
-### Updating after a new push
+### Updating after a new push (every deploy)
+
+From this computer, once your work is committed on `main`:
 
 ```bash
-cd ~/app && git pull
-cd backend && composer install --no-dev --optimize-autoloader
-php artisan migrate --force
-cp -a ~/app/backend/public/. ~/public_html/
-sed -i "s|__DIR__.'/../|'$HOME/app/backend/'.'|g" ~/public_html/index.php
-php artisan config:cache && php artisan route:cache && php artisan view:cache
+bash deploy/deploy.sh            # checks, pushes, then runs the server update over SSH
 ```
 
-## Alternative: rsync from this machine
+It stops before touching anything if the tree has uncommitted changes, the Vite build isn't committed, tests fail or the mobile typecheck fails. Options: `--skip-tests`, `--seed` (re-run ReferenceDataSeeder), `--server-only`. SSH details go in `deploy/deploy.config.sh` (copy `deploy.config.example.sh`; it is gitignored).
 
-`deploy/deploy.sh` pushes the working tree straight over SSH (no git on the server needed): copy `deploy.config.example.sh` to `deploy.config.sh`, fill in the SSH details, run `bash deploy/deploy.sh`.
+No SSH from this PC? Push, then in cPanel → *Terminal* run the server half yourself:
+
+```bash
+bash ~/app/deploy/server-update.sh
+```
+
+`server-update.sh` does, in order: **database backup** to `~/backups` (last 10 kept) → maintenance mode → `git pull --ff-only` → `composer install --no-dev` → `migrate --force` → `AudienceSeeder` → **past-exam imports** (`medalbumin:import-exams`) → app text (`medalbumin:ui-import en … --prune`) → copy `public/` into `public_html` and point `index.php` at the checkout → caches → back online → health check of /api/v1/config, /, /privacy, /terms, /delete-account and /app/login. If a step fails the site comes back online and it prints the backup to restore. It finds PHP 8.2+ itself (cPanel's default `php` can be older); override with `PHP_BIN=/opt/cpanel/ea-php83/root/usr/bin/php`.
+
+### Adding past exam questions to the live site
+
+1. Put the file (.docx or .txt export) in `backend/database/content/exams/`.
+2. Add a line for it in `backend/database/content/exams/exams.json` (name, year, part, category, audience, free questions).
+3. Try it locally: `php artisan medalbumin:import-exams --dry-run`, then without `--dry-run`.
+4. Commit and deploy. The server imports only questions it doesn't already have.
+
+Staff can also upload one file at a time in Admin → Question bank → Import questions.
 
 Add two cron jobs in cPanel → *Cron Jobs*:
 
@@ -77,10 +89,10 @@ Add two cron jobs in cPanel → *Cron Jobs*:
 * * * * *  cd ~/medalbumin && php artisan schedule:run >> /dev/null 2>&1
 ```
 
-(and if you switch `QUEUE_CONNECTION` to `database`:)
+The second one sends the queued email and push (payment links, approvals, rejections, admin alerts). It needs `QUEUE_CONNECTION=database` in `.env`:
 
 ```
-* * * * *  cd ~/medalbumin && php artisan queue:work --stop-when-empty >> /dev/null 2>&1
+* * * * *  cd ~/medalbumin && php artisan queue:work --stop-when-empty --tries=3 --max-time=50 >> /dev/null 2>&1
 ```
 
 ## After the API is live

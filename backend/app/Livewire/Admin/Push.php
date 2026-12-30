@@ -40,7 +40,7 @@ class Push extends AdminPage
         'Flashcards' => 'Flashcards',
         'Notes' => 'Notes',
         'StudyPlan' => 'Study plan',
-        'Plans' => 'Plans & payment',
+        // No plans/payment screen: pushes are shown inside the apps (App Store 3.1.1, Play Payments).
         'MatchScore' => 'Match predictor',
         'Downloads' => 'Offline downloads',
         'Invite' => 'Invite friends',
@@ -61,6 +61,13 @@ class Push extends AdminPage
             'audience.inactive_days' => ['nullable', 'integer', 'min:1', 'max:365'],
             'scheduledAt' => ['nullable', 'required_if:when,later', 'date', 'after:now'],
         ]);
+
+        // Pushes show inside the iPhone and Android apps: no prices, offers to buy, or payment wording.
+        if ($word = \App\Models\Announcement::blockedWordIn($this->title, $this->body, $this->actionLabel)) {
+            $this->addError('body.en', "Remove “{$word}”: notifications appear inside the apps, where store rules don’t allow prices or payment wording.");
+
+            return;
+        }
 
         $audience = array_filter($this->audience, fn ($v) => $v !== '' && $v !== null);
         $count = $sender->audienceQuery($audience)->count();

@@ -1,87 +1,77 @@
 #!/usr/bin/env bash
-# Deploy the MedAlbumin backend + public site to medalbumin.com (cPanel/LiteSpeed shared hosting).
-# Usage: bash deploy/deploy.sh          (full deploy)
-#        bash deploy/deploy.sh --dry    (show what would be uploaded)
+# Deploy MedAlbumin to https://medalbumin.com from this computer (Git Bash on Windows works).
+#
+#   bash deploy/deploy.sh                 checks → push main → update the server
+#   bash deploy/deploy.sh --skip-tests    skip the backend test suite
+#   bash deploy/deploy.sh --seed          also re-run ReferenceDataSeeder on the server
+#   bash deploy/deploy.sh --server-only   don't check or push; just run the server update
+#
+# What happens:
+#   here:   clean working tree on main · backend tests · mobile typecheck · Vite build is committed · git push
+#   server: database backup · maintenance mode · git pull · composer · migrate · seeders ·
+#           past-exam imports · app text · web root · caches · health check (deploy/server-update.sh)
+#
+# Needs deploy/deploy.config.sh (copy deploy.config.example.sh). No SSH from here? Run the server half
+# yourself in cPanel → Terminal:  bash ~/app/deploy/server-update.sh
 set -euo pipefail
 
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 ROOT="$(dirname "$HERE")"
 BACKEND="$ROOT/backend"
+MOBILE="$ROOT/mobile"
+
+TESTS=1
+SERVER_ONLY=0
+REMOTE_ARGS=()
+for arg in "$@"; do
+  case "$arg" in
+    --skip-tests) TESTS=0 ;;
+    --seed) REMOTE_ARGS+=(--seed) ;;
+    --server-only) SERVER_ONLY=1 ;;
+    -h|--help) sed -n '2,16p' "$0"; exit 0 ;;
+    *) echo "Unknown option: $arg (see --help)" >&2; exit 2 ;;
+  esac
+done
+
+step() { printf '\n\033[1;36m==> %s\033[0m\n' "$*"; }
+fail() { printf '\033[1;31m✗ %s\033[0m\n' "$*" >&2; exit 1; }
 
 CONFIG="$HERE/deploy.config.sh"
-if [[ ! -f "$CONFIG" ]]; then
-  echo "Missing $CONFIG — copy deploy.config.example.sh to deploy.config.sh and fill it in." >&2
-  exit 1
-fi
+[[ -f "$CONFIG" ]] || fail "Missing deploy/deploy.config.sh. Copy deploy.config.example.sh to deploy.config.sh and fill in the SSH details."
 # shellcheck source=deploy.config.example.sh
 source "$CONFIG"
-
-SSH_OPTS=(-p "$SSH_PORT" -i "$SSH_KEY" -o StrictHostKeyChecking=accept-new)
+BRANCH="${BRANCH:-main}"
+REMOTE_REPO="${REMOTE_REPO:-app}"
+REMOTE_WEB="${REMOTE_WEB:-public_html}"
+SSH_OPTS=(-p "${SSH_PORT:-22}" -o StrictHostKeyChecking=accept-new)
+[[ -n "${SSH_KEY:-}" ]] && SSH_OPTS+=(-i "$SSH_KEY")
 REMOTE="$SSH_USER@$SSH_HOST"
-DRY=""
-[[ "${1:-}" == "--dry" ]] && DRY="--dry-run"
 
-echo "==> 1/5 Building Vite assets"
-(cd "$BACKEND" && npm run build)
+if [[ $SERVER_ONLY -eq 0 ]]; then
+  cd "$ROOT"
+  step "1/5 Git: on $BRANCH with nothing uncommitted"
+  [[ "$(git rev-parse --abbrev-ref HEAD)" == "$BRANCH" ]] || fail "You're on $(git rev-parse --abbrev-ref HEAD). Switch to $BRANCH (or merge into it) first."
+  [[ -z "$(git status --porcelain)" ]] || { git status --short | head -20; fail "Uncommitted changes. Commit them first — the server only gets what is pushed."; }
 
-echo "==> 2/5 Installing production PHP dependencies (composer --no-dev)"
-(cd "$BACKEND" && composer install --no-dev --optimize-autoloader --no-interaction)
+  step "2/5 Vite assets are built and committed"
+  (cd "$BACKEND" && npm run build --silent >/dev/null)
+  [[ -z "$(git status --porcelain backend/public/build)" ]] || fail "The build changed backend/public/build. Commit the rebuilt assets, then run deploy again."
 
-restore_dev_deps() {
-  echo "==> Restoring local dev dependencies (composer install)"
-  (cd "$BACKEND" && composer install --no-interaction >/dev/null)
-}
-trap restore_dev_deps EXIT
+  if [[ $TESTS -eq 1 ]]; then
+    step "3/5 Backend tests"
+    (cd "$BACKEND" && php artisan test) || fail "Tests failed. Fix them (or use --skip-tests if you really must)."
+    step "    Mobile typecheck"
+    (cd "$MOBILE" && npx tsc --noEmit) || fail "TypeScript errors in mobile/."
+  else
+    step "3/5 Tests skipped (--skip-tests)"
+  fi
 
-echo "==> 3/5 Uploading app code to ~/$REMOTE_APP"
-rsync -az --delete $DRY -e "ssh ${SSH_OPTS[*]}" \
-  --exclude '.env' --exclude '.env.example' --exclude '.git' \
-  --exclude 'node_modules' --exclude 'tests' --exclude 'storage/logs/*' \
-  --exclude 'storage/framework/cache/data/*' --exclude 'storage/framework/sessions/*' \
-  --exclude 'storage/framework/views/*' --exclude 'storage/app/public/*' \
-  --exclude 'public' --exclude '.phpunit.result.cache' \
-  "$BACKEND/" "$REMOTE:$REMOTE_APP/"
-
-echo "==> 4/5 Uploading web root to ~/$REMOTE_WEB"
-rsync -az $DRY -e "ssh ${SSH_OPTS[*]}" \
-  --exclude 'storage' --exclude 'hot' \
-  "$BACKEND/public/" "$REMOTE:$REMOTE_WEB/"
-
-if [[ -n "$DRY" ]]; then
-  echo "Dry run — skipping server-side steps."
-  exit 0
+  step "4/5 Pushing $BRANCH"
+  git push origin "$BRANCH"
+else
+  step "Skipping local checks and push (--server-only)"
 fi
 
-echo "==> 5/5 Finishing on the server"
-ssh "${SSH_OPTS[@]}" "$REMOTE" REMOTE_APP="$REMOTE_APP" REMOTE_WEB="$REMOTE_WEB" 'bash -s' <<'EOSH'
-set -euo pipefail
-cd ~
-
-# Point public_html/index.php at ~/REMOTE_APP instead of __DIR__/..
-php -r '
-  $app = getenv("HOME") . "/" . getenv("REMOTE_APP");
-  $web = getenv("HOME") . "/" . getenv("REMOTE_WEB");
-  $f = "$web/index.php";
-  $c = file_get_contents($f);
-  $c = str_replace("__DIR__.\x27/../storage", var_export("$app/storage", true) . ".\x27", $c);
-  $c = str_replace("__DIR__.\x27/../vendor", var_export("$app/vendor", true) . ".\x27", $c);
-  $c = str_replace("__DIR__.\x27/../bootstrap", var_export("$app/bootstrap", true) . ".\x27", $c);
-  file_put_contents($f, $c);
-'
-
-# storage symlink for uploaded files
-rm -rf "$HOME/$REMOTE_WEB/storage"
-ln -sfn "$HOME/$REMOTE_APP/storage/app/public" "$HOME/$REMOTE_WEB/storage"
-
-cd "$HOME/$REMOTE_APP"
-if [[ ! -f .env ]]; then
-  echo '!! No .env on the server yet. Follow "First deploy only" in deploy/DEPLOY.md, then rerun deploy.sh.'
-  exit 0
-fi
-php artisan migrate --force
-php artisan config:cache
-php artisan route:cache
-php artisan view:cache
-php artisan storage:link >/dev/null 2>&1 || true
-echo "Deploy finished — https://medalbumin.com"
-EOSH
+step "5/5 Updating the server ($REMOTE)"
+ssh "${SSH_OPTS[@]}" "$REMOTE" \
+  "APP_DIR=\"\$HOME/$REMOTE_REPO\" WEB_DIR=\"\$HOME/$REMOTE_WEB\" BRANCH=$BRANCH bash \"\$HOME/$REMOTE_REPO/deploy/server-update.sh\" ${REMOTE_ARGS[*]:-}"

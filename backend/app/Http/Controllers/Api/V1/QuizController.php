@@ -22,6 +22,15 @@ class QuizController extends Controller
         return QuizSession::query()->where('user_id', $request->user()->id)->findOrFail($id);
     }
 
+    /** A session started with full access is closed once that access ends. */
+    private function assertCanOpen(Request $request, QuizSession $session): void
+    {
+        $access = app(\App\Services\ContentAccess::class);
+        if (! $access->canOpenAll($request->user(), $session->answers()->pluck('question_id'))) {
+            abort(402, 'These questions are not part of your free questions.');
+        }
+    }
+
     /**
      * Start a session.
      *
@@ -58,6 +67,7 @@ class QuizController extends Controller
     public function show(Request $request, int $session): JsonResponse
     {
         $model = $this->owned($request, $session);
+        $this->assertCanOpen($request, $model);
         if ($model->status === 'in_progress' && $model->isTimed() && $model->isExpired()) {
             $model = $this->quiz->finish($model);
         }
@@ -140,6 +150,7 @@ class QuizController extends Controller
     {
         $model = $this->owned($request, $session);
         abort_unless($model->status === 'completed', 422, 'Finish the session first.');
+        $this->assertCanOpen($request, $model);
 
         return response()->json([
             'session' => new QuizSessionResource($model),

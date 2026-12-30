@@ -11,12 +11,16 @@ use Illuminate\Validation\ValidationException;
 use Throwable;
 
 /**
- * "Log In With Telegram" — Telegram's OpenID Connect sign-in
- * (https://core.telegram.org/bots/telegram-login). Authorization Code flow with PKCE.
+ * "Log In With Telegram", in one of two ways:
  *
- * Setup: @BotFather → your bot → Login Widget → add Allowed URLs
- * (the site origin and {APP_URL}/auth/telegram/callback), then copy the
- * Client ID and Client Secret into .env.
+ *  - widget (needs only the bot): @BotFather → /setdomain medalbumin.com, then
+ *    TELEGRAM_BOT_TOKEN + TELEGRAM_BOT_USERNAME in .env. The Telegram Login Widget sends
+ *    the student to /auth/telegram/callback with fields signed by the bot token
+ *    (https://core.telegram.org/widgets/login-legacy). "Request access" lets the bot
+ *    message the student afterwards.
+ *  - oidc (OpenID Connect, Authorization Code + PKCE, https://core.telegram.org/bots/telegram-login):
+ *    BotFather → Login Widget → Allowed URLs, then TELEGRAM_CLIENT_ID + TELEGRAM_CLIENT_SECRET.
+ *    Used whenever those two are set.
  */
 class TelegramLogin
 {
@@ -24,7 +28,73 @@ class TelegramLogin
 
     public function isConfigured(): bool
     {
-        return (bool) (config('services.telegram.client_id') && config('services.telegram.client_secret'));
+        return $this->mode() !== null;
+    }
+
+    /** "oidc" when the Client ID and Secret are set, "widget" when only the bot is, else null. */
+    public function mode(): ?string
+    {
+        if (config('services.telegram.client_id') && config('services.telegram.client_secret')) {
+            return 'oidc';
+        }
+        if (config('services.telegram.bot_token') && config('services.telegram.bot_username')) {
+            return 'widget';
+        }
+
+        return null;
+    }
+
+    public function botUsername(): string
+    {
+        return ltrim((string) config('services.telegram.bot_username'), '@');
+    }
+
+    /** Widget mode: remembers the context and returns the state that goes in the widget's return URL. */
+    public function startWidget(array $context): string
+    {
+        $state = Str::random(40);
+        Cache::put('tg-login:'.$state, ['verifier' => null, 'context' => $context], now()->addMinutes(15));
+
+        return $state;
+    }
+
+    /**
+     * Widget mode: checks the fields Telegram added to the return URL (signed with the
+     * bot token, at most 1 day old) and returns [identity, context].
+     */
+    public function completeWidget(array $query): array
+    {
+        $pending = Cache::pull('tg-login:'.(string) ($query['state'] ?? ''));
+        if (! $pending) {
+            throw ValidationException::withMessages(['telegram' => 'This Telegram login expired. Please try again.']);
+        }
+
+        return [$this->verifyWidget($query), $pending['context']];
+    }
+
+    /** Login Widget data: HMAC-SHA256 over the sorted "key=value" lines, keyed with SHA256(bot token). */
+    public function verifyWidget(array $data): array
+    {
+        $fields = array_intersect_key($data, array_flip(['id', 'first_name', 'last_name', 'username', 'photo_url', 'auth_date']));
+        ksort($fields);
+        $check = implode("\n", array_map(fn ($k, $v) => $k.'='.$v, array_keys($fields), $fields));
+        $expected = hash_hmac('sha256', $check, hash('sha256', (string) config('services.telegram.bot_token'), true));
+
+        if (! isset($fields['id'], $fields['auth_date']) || ! hash_equals($expected, (string) ($data['hash'] ?? ''))) {
+            throw ValidationException::withMessages(['telegram' => 'Telegram login could not be verified.']);
+        }
+        if ((int) $fields['auth_date'] < now()->subDay()->getTimestamp()) {
+            throw ValidationException::withMessages(['telegram' => 'This Telegram login expired. Please try again.']);
+        }
+
+        return [
+            'sub' => (string) $fields['id'],
+            'telegram_id' => (string) $fields['id'],
+            'name' => trim(($fields['first_name'] ?? '').' '.($fields['last_name'] ?? '')) ?: null,
+            'username' => $fields['username'] ?? null,
+            'photo' => $fields['photo_url'] ?? null,
+            'phone' => null, // the widget never shares the phone number
+        ];
     }
 
     public function redirectUri(): string
@@ -45,7 +115,8 @@ class TelegramLogin
             'client_id' => config('services.telegram.client_id'),
             'redirect_uri' => $this->redirectUri(),
             'response_type' => 'code',
-            'scope' => 'openid profile phone',
+            // telegram:bot_access lets the bot send the student their payment link and order updates.
+            'scope' => 'openid profile phone'.(config('services.telegram.bot_token') ? ' telegram:bot_access' : ''),
             'state' => $state,
             'code_challenge' => rtrim(strtr(base64_encode(hash('sha256', $verifier, true)), '+/', '-_'), '='),
             'code_challenge_method' => 'S256',

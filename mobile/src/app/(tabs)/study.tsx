@@ -1,8 +1,9 @@
+import { useSettings } from '../../store/settings';
 import { useRouter } from 'expo-router';
 import { useState } from 'react';
 import { View } from 'react-native';
 import { useTranslation } from 'react-i18next';
-import { useDepartments } from '../../api/hooks';
+import { useDepartments, useFeatures } from '../../api/hooks';
 import { IconButton } from '../../components/Button';
 import { Icon } from '../../components/Icon';
 import { EmptyState, ErrorState, Screen, Skeleton } from '../../components/Screen';
@@ -17,12 +18,15 @@ type Filter = 'all' | 'prog' | 'new' | 'done';
 /** 11 · Study — departments */
 export default function Study() {
   const { t } = useTranslation();
+  const features = useFeatures();
+  const audience = useSettings((s) => s.audience);
   const { c, dark } = useTheme();
   const router = useRouter();
   const q = useDepartments();
   const [filter, setFilter] = useState<Filter>('all');
 
-  const all = q.data?.data ?? [];
+  // High school without a grade picked: label each subject with its grade.
+  const all = (q.data?.data ?? []).map((d) => (d.grade && !useSettings.getState().grade ? { ...d, name: t('highschool.subject_grade', 'Grade {grade} · {name}', { grade: d.grade, name: d.name }) } : d));
   const list = all.filter((d) => filter === 'all' || d.status === filter);
 
   return (
@@ -37,8 +41,8 @@ export default function Study() {
           ) : null}
         </View>
         <View style={{ flexDirection: 'row', gap: 6 }}>
-          <IconButton icon="note" label={t('study.past_papers', 'Past papers by year')} onPress={() => router.push('/papers')} />
-          <IconButton icon="search" label={t('study.search', 'Search')} onPress={() => router.push('/search')} />
+          {audience === 'medical' ? <IconButton icon="note" label={t('study.past_papers', 'Past papers by year')} onPress={() => router.push('/papers')} /> : null}
+          {features.search ? <IconButton icon="search" label={t('study.search', 'Search')} onPress={() => router.push('/search')} /> : null}
         </View>
       </View>
 

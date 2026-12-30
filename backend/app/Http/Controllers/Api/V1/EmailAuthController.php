@@ -114,6 +114,7 @@ class EmailAuthController extends Controller
 
         $token = $this->auth->issueToken($user, $data);
         $this->codes->consume($row);
+        app(\App\Services\Payments\PaymentEmails::class)->afterSignup($user);
 
         return $this->signedIn($user, $token, true);
     }

@@ -1,4 +1,13 @@
+// eslint-disable-next-line @typescript-eslint/no-require-imports
+const { existsSync } = require('fs') as { existsSync: (path: string) => boolean };
 import type { ConfigContext, ExpoConfig } from 'expo/config';
+
+/*
+ * Android push (FCM v1) needs Firebase's google-services.json. It is not in git: upload it once with
+ *   npx eas-cli@latest env:create --name GOOGLE_SERVICES_JSON --type file --value ./google-services.json --visibility secret
+ * EAS then passes its path in GOOGLE_SERVICES_JSON. A local copy works for local builds.
+ */
+const googleServicesFile = process.env.GOOGLE_SERVICES_JSON ?? (existsSync('./google-services.json') ? './google-services.json' : undefined);
 
 /**
  * One codebase for Android and iOS.
@@ -35,6 +44,7 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
   },
   android: {
     package: 'com.medalbumin.app',
+    ...(googleServicesFile ? { googleServicesFile } : {}),
     adaptiveIcon: {
       foregroundImage: './assets/adaptive-icon.png',
       backgroundColor: '#FFFFFF',
@@ -44,6 +54,12 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
     blockedPermissions: ['android.permission.RECORD_AUDIO', 'android.permission.READ_EXTERNAL_STORAGE', 'android.permission.WRITE_EXTERNAL_STORAGE'],
   },
   plugins: [
+    // Smaller Android download: R8 strips unused code and unused resources from release builds.
+    // Expo modules ship their own keep rules; test every release on a `preview` build before submitting.
+    [
+      'expo-build-properties',
+      { android: { enableMinifyInReleaseBuilds: true, enableShrinkResourcesInReleaseBuilds: true } },
+    ],
     'expo-router',
     'expo-font',
     'expo-secure-store',
@@ -52,7 +68,8 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
     'expo-video',
     [
       'expo-notifications',
-      { color: '#017F8E' },
+      // Android status-bar icon: white on transparent, 96×96.
+      { icon: './assets/notification-icon.png', color: '#017F8E' },
     ],
     [
       'expo-image-picker',
@@ -66,7 +83,8 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
       'expo-splash-screen',
       { image: './assets/splash-icon.png', imageWidth: 160, backgroundColor: '#062A5E' },
     ],
-    // Home screen widget (streak, today's goal, exam countdown). Needs a development or store build — not Expo Go.
+    // Home screen widget (streak, today's goal, exam countdown) on iOS and Android. Needs a development or store build — not Expo Go.
+    // Its App Group (group.com.medalbumin.app) is registered by EAS when it builds iOS.
     [
       'expo-widgets',
       {
@@ -77,9 +95,9 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
           {
             name: 'StreakWidget',
             displayName: 'MedAlbumin streak',
-            description: 'Your study streak, today’s goal and days to your exam',
+            description: 'Your streak, today’s goal and exam countdown. Tap ⇄ to switch.',
             ios: {
-              supportedFamilies: ['systemSmall', 'systemMedium', 'accessoryCircular', 'accessoryRectangular'],
+              supportedFamilies: ['systemSmall', 'systemMedium', 'systemLarge', 'accessoryCircular', 'accessoryRectangular', 'accessoryInline'],
               initialLayout: './src/widgets/StreakWidget.ios.tsx',
             },
             android: {

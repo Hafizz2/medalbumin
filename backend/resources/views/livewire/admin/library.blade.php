@@ -1,14 +1,14 @@
 <div class="flex flex-col gap-[22px]">
     <header class="flex flex-wrap items-center justify-between gap-3.5">
         <div class="flex flex-col gap-1">
-            <span class="eyebrow">Past papers · official flashcards · quick-reference tools · universities</span>
-            <h1 class="h-title">Papers, cards &amp; tools</h1>
+            <span class="eyebrow">Content</span>
+            <h1 class="h-title">Past papers &amp; flashcards</h1>
         </div>
         <button type="button" class="btn btn-primary" wire:click="edit"><x-icon name="plus" size="16" stroke="2.4"/>Add</button>
     </header>
 
     <div class="seg w-fit flex-wrap" role="tablist">
-        @foreach (['papers' => 'Past papers', 'decks' => 'Flashcards', 'labs' => 'Lab values', 'drugs' => 'Drugs', 'universities' => 'Universities'] as $k => $label)
+        @foreach (array_filter(['papers' => 'Past papers', 'decks' => 'Flashcards', 'labs' => \App\Support\Features::on('lab_values') ? 'Lab values' : null, 'universities' => 'Universities']) as $k => $label)
             <button type="button" role="tab" class="seg-btn" aria-selected="{{ $tab === $k ? 'true' : 'false' }}" wire:click="$set('tab', '{{ $k }}')">{{ $label }}</button>
         @endforeach
     </div>
@@ -120,6 +120,7 @@
                 @if ($tab === 'papers')
                     <div class="grid grid-cols-2 gap-3">
                         <label class="label">Tab<select class="field" wire:model.live="form.category"><option value="exit">Exit exam</option><option value="qualification">Qualification</option><option value="block">Block exams</option></select></label>
+                        <label class="label">Shown to<select class="field" wire:model="form.audience">@foreach (\App\Support\Audience::ALL as $k => $label)<option value="{{ $k }}">{{ $label }}</option>@endforeach</select></label>
                         <label class="label">Status<select class="field" wire:model="form.status"><option value="draft">Draft</option><option value="published">Published</option></select></label>
                         <label class="label col-span-2">Name<input class="field" wire:model="form.name" placeholder="National Exit Exam">@error('form.name')<span class="error">{{ $message }}</span>@enderror</label>
                         <label class="label">Year (Gregorian)<input type="number" class="field" wire:model="form.year"></label>

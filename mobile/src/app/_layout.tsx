@@ -23,6 +23,8 @@ import { NotificationToast } from '../components/NotificationToast';
 import { useBootstrap } from '../hooks/useBootstrap';
 import { useOfflineSync } from '../hooks/useOfflineSync';
 import { usePushNotifications } from '../hooks/usePushNotifications';
+import { useReminderSync } from '../hooks/useReminderSync';
+import { useAccessSync } from '../hooks/useAccessSync';
 import { useWidgetSync } from '../hooks/useWidgetSync';
 import '../lib/network';
 import '../i18n';
@@ -50,6 +52,8 @@ function AppStack() {
   usePushNotifications();
   useOfflineSync();
   useWidgetSync();
+  useReminderSync();
+  useAccessSync();
 
   // The window, the navigator and every screen share the page colour, so no white shows during transitions in dark mode.
   useEffect(() => {
@@ -68,6 +72,7 @@ function AppStack() {
         <Stack.Screen name="index" options={{ animation: 'none' }} />
         <Stack.Screen name="welcome" options={{ animation: 'fade' }} />
         <Stack.Screen name="sign-in" options={{ animation: 'fade' }} />
+        <Stack.Screen name="hub" options={{ animation: 'fade' }} />
         <Stack.Screen name="(tabs)" options={{ animation: 'fade' }} />
         <Stack.Screen name="quiz/[id]" options={{ gestureEnabled: false }} />
         <Stack.Screen name="result/[id]" options={{ animation: 'fade_from_bottom', gestureEnabled: false }} />

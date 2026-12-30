@@ -40,7 +40,7 @@
                 <div class="card card-pad text-center text-sm text-muted py-14 col-span-full">No open reports. Students can report a question from the explanation screen.</div>
             @endforelse
         </div>
-        {{ $grouped->links(data: ['scrollTo' => false]) }}
+        {{ $grouped->links('pagination.admin', ['scrollTo' => false]) }}
     @else
         <div class="grid gap-3.5 grid-cols-[repeat(auto-fill,minmax(min(340px,100%),1fr))]">
             @forelse ($ids as $v)
@@ -62,6 +62,6 @@
                 <div class="card card-pad text-center text-sm text-muted py-14 col-span-full">No student IDs waiting.</div>
             @endforelse
         </div>
-        {{ $ids->links(data: ['scrollTo' => false]) }}
+        {{ $ids->links('pagination.admin', ['scrollTo' => false]) }}
     @endif
 </div>

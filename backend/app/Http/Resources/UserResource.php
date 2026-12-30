@@ -28,6 +28,7 @@ class UserResource extends JsonResource
             'program' => $this->program,
             'study_year' => $this->study_year,
             'target_exam' => $this->target_exam,
+            'audience' => $this->audience,
             'exam_date' => $this->exam_date?->toDateString(),
             'target_score' => $this->target_score,
             'app_locale' => $this->app_locale,
@@ -44,7 +45,21 @@ class UserResource extends JsonResource
                 'until' => $until?->toIso8601String(),
             ],
             'free_questions_left' => app(ContentAccess::class)->guestQuotaLeft($this->resource),
+            // guest | free | full. The app refreshes this on sign-in, on open and on the approval push.
+            'access' => $this->accessInfo(),
             'created_at' => $this->created_at?->toIso8601String(),
+        ];
+    }
+
+    private function accessInfo(): array
+    {
+        $access = app(ContentAccess::class);
+        $ids = $access->allowedIds($this->resource);
+
+        return [
+            'tier' => $access->tier($this->resource),
+            'free_total' => $ids?->count(),
+            'free_left' => $access->freeLeft($this->resource),
         ];
     }
 }

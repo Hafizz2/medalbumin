@@ -71,6 +71,37 @@ class LearningTest extends TestCase
         $this->get('/api/v1/match/choices/pdf')->assertOk()->assertHeader('content-type', 'application/pdf');
     }
 
+    public function test_web_app_match_page_follows_the_same_steps(): void
+    {
+        $user = $this->student(['gender' => 'female']);
+        $im = Specialty::query()->where('code', 'IM')->first();
+        $ju = University::query()->where('short_name', 'JU')->first();
+        MatchResult::query()->create(['year' => 2025, 'specialty_id' => $im->id, 'university_id' => $ju->id, 'seats' => 18, 'applicants' => 58, 'accepted' => 18, 'cutoff' => 70]);
+
+        \Livewire\Livewire::actingAs($user)->test(\App\Livewire\Web\Matching::class)
+            ->assertSee('Your score')->assertDontSee('Pick a specialty')
+            ->set('raw_score', '74')->set('is_female', true)->call('saveScore')
+            ->assertSee('77.7')->assertSee('Pick a specialty')
+            ->call('openSpecialty', $im->id)->assertSee($ju->name)
+            ->call('togglePick', $ju->id, 3)->call('saveChoices')
+            ->assertSee('My choice list');
+
+        config(['medalbumin.features.match' => false]);
+        \Livewire\Livewire::actingAs($user)->test(\App\Livewire\Web\Matching::class)->assertStatus(404);
+    }
+
+    public function test_sample_announcements_come_with_images(): void
+    {
+        \Illuminate\Support\Facades\Storage::fake('public');
+        (new \Database\Seeders\SampleAnnouncementsSeeder)->run();
+        (new \Database\Seeders\SampleAnnouncementsSeeder)->run();   // safe to repeat
+        $this->assertSame(3, \App\Models\Announcement::query()->count());
+        foreach (\App\Models\Announcement::all() as $a) {
+            \Illuminate\Support\Facades\Storage::disk('public')->assertExists($a->image_path);
+            $this->assertNull(\App\Models\Announcement::blockedWordIn($a->getTranslations('title'), $a->getTranslations('body')));
+        }
+    }
+
     public function test_study_plan_generates_today(): void
     {
         $this->student();
@@ -85,6 +116,7 @@ class LearningTest extends TestCase
     public function test_search_tools_and_notifications(): void
     {
         $this->student();
+        config(['medalbumin.features' => ['search' => true, 'lab_values' => true]]); // hidden in v1
         $res = $this->getJson('/api/v1/search?q=magnesium')->assertOk();
         $this->assertGreaterThan(0, $res->json('counts.all'));
         $this->getJson('/api/v1/tools/lab-values')->assertOk()->assertJsonStructure(['data' => [['category', 'items']]]);

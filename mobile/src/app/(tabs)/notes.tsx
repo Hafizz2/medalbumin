@@ -145,7 +145,7 @@ export default function Notes() {
                       {t('notes.official_badge', 'Official · MedAlbumin team')}
                     </Text>
                   </View>
-                  {n.locked ? <Badge label={t('papers.premium', 'Premium')} tone="navy" /> : n.is_new ? <Badge label={t('notes.new_badge', 'New')} tone="warn" /> : null}
+                  {n.locked ? <Badge label={t('papers.full_badge', 'Full access')} tone="navy" /> : n.is_new ? <Badge label={t('notes.new_badge', 'New')} tone="warn" /> : null}
                 </View>
                 <Text variant="bodyStrong">{n.title}</Text>
                 <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>

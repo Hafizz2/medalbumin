@@ -12,6 +12,7 @@ use App\Models\Video;
 use App\Services\ContentAccess;
 use App\Services\ProgressService;
 use App\Services\QuizService;
+use App\Support\Audience;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
@@ -23,7 +24,8 @@ class StudyController extends Controller
     /** Study tab: all departments with the student's progress. */
     public function departments(Request $request): JsonResponse
     {
-        $rows = $this->progress->departments($request->user());
+        $f = $request->validate(Audience::rules());
+        $rows = $this->progress->departments($request->user(), $f['audience'] ?? null, isset($f['grade']) ? (int) $f['grade'] : null);
 
         return response()->json([
             'total_questions' => $rows->sum('questions'),
@@ -49,6 +51,8 @@ class StudyController extends Controller
         return response()->json([
             'id' => $department->id,
             'name' => $department->name,
+            'audience' => $department->audience,
+            'grade' => $department->grade,
             'icon' => $department->icon,
             'color_bg' => $department->color_bg,
             'color_ink' => $department->color_ink,
@@ -74,11 +78,12 @@ class StudyController extends Controller
         $data = $request->validate([
             'category' => ['nullable', 'in:exit,qualification,block'],
             'q' => ['nullable', 'string', 'max:100'],
-        ]);
+        ] + Audience::rules());
         $user = $request->user();
         $category = $data['category'] ?? 'exit';
 
         $papers = Paper::query()->published()->where('category', $category)
+            ->where('audience', $data['audience'] ?? Audience::MEDICAL)
             ->when($data['q'] ?? null, fn ($q, $s) => $q->where(fn ($w) => $w->where('name', 'like', "%{$s}%")->orWhere('year', $s)->orWhere('code', 'like', "%{$s}%")->orWhere('description', 'like', "%{$s}%")))
             ->withCount(['questions' => fn ($q) => $q->published()])
             ->orderBy('sort')->orderByDesc('year')->get();
@@ -133,13 +138,14 @@ class StudyController extends Controller
     /** Everything the custom quiz builder needs: subjects with counts and pool sizes. */
     public function builderOptions(Request $request, QuizService $quiz): JsonResponse
     {
+        $f = $request->validate(Audience::rules());
         $user = $request->user();
         $base = fn () => $this->access->scopeQuestions(Question::query()->published(), $user);
 
         $deptCounts = $this->progress->scopedQuestionCounts($user, 'department_id');
         $subCounts = $this->progress->scopedQuestionCounts($user, 'subcategory_id');
 
-        $departments = Department::query()->active()->with(['subcategories' => fn ($q) => $q->where('is_active', true)])->get()
+        $departments = Department::query()->active()->forAudience($f['audience'] ?? null, isset($f['grade']) ? (int) $f['grade'] : null)->with(['subcategories' => fn ($q) => $q->where('is_active', true)])->get()
             ->map(fn ($d) => [
                 'id' => $d->id,
                 'name' => $d->name,

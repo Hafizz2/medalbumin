@@ -14,7 +14,7 @@ class DatabaseSeeder extends Seeder
      */
     public function run(): void
     {
-        $this->call([RolesSeeder::class, ReferenceDataSeeder::class]);
+        $this->call([RolesSeeder::class, ReferenceDataSeeder::class, AudienceSeeder::class]);
 
         $email = env('ADMIN_EMAIL', 'admin@medalbumin.local');
         if (! User::query()->where('email', $email)->exists()) {

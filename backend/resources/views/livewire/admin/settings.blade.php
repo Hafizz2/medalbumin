@@ -5,7 +5,7 @@
             <h1 class="h-title">Settings</h1>
         </div>
         <div class="seg flex-wrap" role="tablist" aria-label="Settings section">
-            @foreach (['roles' => 'Roles & permissions', 'promo' => 'Promo codes & referrals', 'general' => 'General', 'audit' => 'Audit log'] as $k => $label)
+            @foreach (['roles' => 'Roles & permissions', 'promo' => (\App\Support\Features::on('referral_rewards') ? 'Promo codes & referrals' : 'Promo codes'), 'general' => 'General', 'audit' => 'Audit log'] as $k => $label)
                 <button type="button" role="tab" class="seg-btn" aria-selected="{{ $tab === $k ? 'true' : 'false' }}" wire:click="$set('tab', '{{ $k }}')">{{ $label }}</button>
             @endforeach
         </div>
@@ -95,6 +95,7 @@
                     </table>
                 </div>
             </section>
+            @if (\App\Support\Features::on('referral_rewards'))
             <section class="card card-pad flex flex-col gap-3">
                 <h2 class="h-section">Invite-a-friend reward</h2>
                 <span class="text-sm text-slate">When an invited friend subscribes, both get <strong>{{ $general['referral_reward_days'] }} free days</strong>. Up to {{ $general['referral_max_rewards'] }} rewards per student.</span>
@@ -104,32 +105,24 @@
                 </div>
                 <button type="button" class="btn btn-light btn-sm self-start" wire:click="$set('tab', 'general')">Edit reward</button>
             </section>
+            @endif
         </div>
     @elseif ($tab === 'general')
         <form wire:submit="saveGeneral" class="card card-pad flex flex-col gap-4 max-w-3xl">
             <h2 class="h-section">General</h2>
             <div class="grid gap-3 grid-cols-[repeat(auto-fit,minmax(200px,1fr))]">
-                <label class="label">Free questions for guests<input type="number" class="field" wire:model="general.guest_free_questions"></label>
-                <label class="label">Devices per account<input type="number" class="field" wire:model="general.max_devices"></label>
+                <label class="label">Free questions without an account<input type="number" min="0" class="field" wire:model="general.guest_question_count">@error('general.guest_question_count')<span class="error">{{ $message }}</span>@enderror</label>
+                <label class="label">Free questions with a free account<input type="number" min="0" class="field" wire:model="general.free_question_count">@error('general.free_question_count')<span class="error">{{ $message }}</span>@enderror</label>
+                <label class="label">Phones per account<input type="number" class="field" wire:model="general.max_phone_devices"></label>
+                <label class="label">Computers (web app) per account<input type="number" class="field" wire:model="general.max_web_devices"></label>
                 <label class="label">Pass mark (%)<input type="number" class="field" wire:model="general.pass_mark"></label>
                 <label class="label">Seconds per question (timed)<input type="number" class="field" wire:model="general.seconds_per_question"></label>
+                @if (\App\Support\Features::on('referral_rewards'))
                 <label class="label">Referral reward (days)<input type="number" class="field" wire:model="general.referral_reward_days"></label>
                 <label class="label">Max referral rewards<input type="number" class="field" wire:model="general.referral_max_rewards"></label>
+                @endif
             </div>
-            <div class="flex flex-col gap-2">
-                <div class="flex items-center justify-between"><h3 class="text-sm font-semibold">Bank accounts shown for transfers</h3><button type="button" class="btn btn-light btn-sm" wire:click="addBank">Add account</button></div>
-                @forelse ($banks as $i => $b)
-                    <div class="grid grid-cols-[1fr_1fr_1fr_auto] gap-2" wire:key="bank-{{ $i }}">
-                        <input class="field" placeholder="Bank (e.g. CBE)" wire:model="banks.{{ $i }}.bank">
-                        <input class="field" placeholder="Account name" wire:model="banks.{{ $i }}.account_name">
-                        <input class="field mono" placeholder="Account number" wire:model="banks.{{ $i }}.account_number">
-                        <button type="button" class="btn btn-danger btn-sm !h-11" wire:click="removeBank({{ $i }})">×</button>
-                    </div>
-                @empty
-                    <span class="text-sm text-muted">No accounts yet — students need these to pay by bank transfer.</span>
-                @endforelse
-                @error('banks.*.bank')<span class="error">Fill in every bank account field.</span>@enderror
-            </div>
+            <p class="text-sm text-slate">Payment methods (CBE, Telebirr…) and the approval hours are in <a href="{{ route('admin.orders') }}" wire:navigate>Payment orders</a>.</p>
             <button class="btn btn-primary self-end">Save settings</button>
         </form>
     @else
@@ -149,7 +142,7 @@
                     </span>
                 </div>
             @endforeach
-            <div class="px-4 py-3">{{ $log->links(data: ['scrollTo' => false]) }}</div>
+            <div class="px-4 py-3">{{ $log->links('pagination.admin', ['scrollTo' => false]) }}</div>
         </section>
     @endif
 

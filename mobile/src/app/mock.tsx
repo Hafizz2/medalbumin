@@ -4,7 +4,7 @@ import { Alert, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
 import type { TFunction } from 'i18next';
 import { ApiError } from '../api/client';
-import { useExams, useLeaderboard, useMocks, useRegisterExam } from '../api/hooks';
+import { useExams, useFeatures, useLeaderboard, useMocks, useRegisterExam } from '../api/hooks';
 import type { Exam } from '../api/types';
 import { Button } from '../components/Button';
 import { Icon, type IconName } from '../components/Icon';
@@ -31,6 +31,7 @@ function countdown(iso: string | null, t: TFunction): string | null {
 /** 21 · Grand mock — registration, practice modes, leaderboard and past results. */
 export default function Mock() {
   const { t } = useTranslation();
+  const features = useFeatures();
   const { c } = useTheme();
   const router = useRouter();
   const [tab, setTab] = useState<Tab>('practice');
@@ -118,7 +119,7 @@ export default function Mock() {
             />
           ) : (
             <Text variant="small" color={c.onNavySoft}>
-              {t('mock.premium_only', 'This exam is for premium students. See your plan under Profile.')}
+              {t('mock.full_only', 'This exam is part of full access.')}
             </Text>
           )}
         </Card>
@@ -135,7 +136,7 @@ export default function Mock() {
         onChange={setTab}
         options={[
           { id: 'practice', label: t('mock.practice', 'Practice') },
-          { id: 'board', label: t('mock.leaderboard', 'Leaderboard') },
+          ...(features.leaderboard ? [{ id: 'board' as Tab, label: t('mock.leaderboard', 'Leaderboard') }] : []),
           { id: 'results', label: t('mock.results', 'Results') },
         ]}
       />

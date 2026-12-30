@@ -152,8 +152,17 @@
                 <div class="grid grid-cols-2 gap-3">
                     <label class="label">Short name<input class="field" wire:model="dept.short_name"></label>
                     <label class="label">Icon
-                        <select class="field" wire:model="dept.icon">@foreach (['steth', 'blade', 'baby', 'female', 'globe', 'eye', 'heart', 'brain', 'kidney'] as $i)<option>{{ $i }}</option>@endforeach</select>
+                        <select class="field" wire:model="dept.icon">@foreach (\App\Models\Department::ICONS as $i)<option>{{ $i }}</option>@endforeach</select>
                     </label>
+                    <label class="label">Shown to
+                        <select class="field" wire:model.live="dept.audience">@foreach (\App\Support\Audience::ALL as $k => $label)<option value="{{ $k }}">{{ $label }}</option>@endforeach</select>
+                    </label>
+                    @if (($dept['audience'] ?? null) === 'highschool')
+                        <label class="label">Grade
+                            <select class="field" wire:model="dept.grade"><option value="">Pick…</option>@foreach (\App\Support\Audience::GRADES as $g)<option value="{{ $g }}">Grade {{ $g }}</option>@endforeach</select>
+                            @error('dept.grade')<span class="error">Pick a grade.</span>@enderror
+                        </label>
+                    @endif
                     <label class="label">Tile colour<input type="color" class="field !p-1" wire:model="dept.color_bg"></label>
                     <label class="label">Icon colour<input type="color" class="field !p-1" wire:model="dept.color_ink"></label>
                 </div>

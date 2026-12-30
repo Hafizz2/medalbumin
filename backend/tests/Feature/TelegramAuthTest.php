@@ -72,6 +72,155 @@ class TelegramAuthTest extends TestCase
         $this->assertSame('medalbumin://auth/telegram', $state['context']['return_to']); // evil URL replaced
     }
 
+    /** Fakes Telegram's token + key endpoints and returns the login `state` for a callback. */
+    private function fakeTelegramLogin(string $intent, array $claims = []): string
+    {
+        $pem = file_get_contents(base_path('tests/fixtures/test-rsa-key.pem'));
+        $details = openssl_pkey_get_details(openssl_pkey_get_private($pem));
+        $b64 = fn ($v) => rtrim(strtr(base64_encode($v), '+/', '-_'), '=');
+        $token = JWT::encode($claims + ['iss' => 'https://oauth.telegram.org', 'aud' => '7123456789', 'sub' => 'tg-9', 'id' => 900900, 'name' => 'Sara Bekele', 'preferred_username' => 'sara_b', 'iat' => time(), 'exp' => time() + 600], $pem, 'RS256', 'k1');
+        Http::fake([
+            'oauth.telegram.org/token' => Http::response(['id_token' => $token]),
+            'oauth.telegram.org/.well-known/jwks.json' => Http::response(['keys' => [['kty' => 'RSA', 'kid' => 'k1', 'alg' => 'RS256', 'use' => 'sig', 'n' => $b64($details['rsa']['n']), 'e' => $b64($details['rsa']['e'])]]]),
+            'api.telegram.org/*' => Http::response(['ok' => true, 'result' => []]),
+        ]);
+        $res = $this->get('/auth/telegram/redirect?intent='.$intent);
+        parse_str(parse_url($res->headers->get('Location'), PHP_URL_QUERY), $q);
+
+        return $q['state'];
+    }
+
+    public function test_bot_access_is_requested_once_the_bot_token_is_set(): void
+    {
+        $scope = fn () => (parse_str(parse_url($this->get('/auth/telegram/redirect?intent=web')->headers->get('Location'), PHP_URL_QUERY), $q) ?: $q['scope']);
+        $this->assertSame('openid profile phone', $scope());
+        config(['services.telegram.bot_token' => '123:abc']);
+        $this->assertSame('openid profile phone telegram:bot_access', $scope());
+    }
+
+    public function test_telegram_on_the_payment_page_opens_only_that_page_and_sends_the_link_by_bot(): void
+    {
+        config(['services.telegram.bot_token' => '123:abc']);
+        \App\Models\Plan::query()->firstOrFail()->update(['price' => 899, 'is_active' => true]);
+        $state = $this->fakeTelegramLogin('pay');
+
+        $this->get('/auth/telegram/callback?code=c1&state='.$state)->assertRedirect(route('pay.show'));
+        $user = User::query()->where('telegram_id', '900900')->firstOrFail();
+        $this->assertSame($user->id, session(\App\Services\Payments\PayLink::SESSION_KEY));
+        $this->assertGuest();                       // not a full sign-in
+        $this->assertNotNull($user->pay_link_sent_at);
+
+        // The welcome message went out through the bot (queue is sync in tests), with a signed link.
+        Http::assertSent(fn ($r) => str_contains($r->url(), 'api.telegram.org/bot123:abc/sendMessage')
+            && (string) $r['chat_id'] === '900900'
+            && str_contains($r['reply_markup']['inline_keyboard'][0][0]['url'], '/pay/u/'.$user->id)
+            && ! str_contains($r['text'], '<script'));
+        $page = $this->get(route('pay.show'))->assertOk();
+        $page->assertSee($user->orders()->firstOrFail()->code);
+    }
+
+    public function test_web_app_guest_keeps_answers_when_signing_in_with_telegram(): void
+    {
+        $guest = User::query()->forceCreate(['is_guest' => true]);
+        $device = \App\Models\Device::query()->create(['user_id' => $guest->id, 'device_id' => 'web-'.str_repeat('a', 24), 'platform' => 'web']);
+        $this->actingAs($guest)->withSession(['web_device_id' => $device->id]);
+        $state = $this->fakeTelegramLogin('webapp');
+
+        $this->get('/auth/telegram/callback?code=c1&state='.$state)->assertRedirect();
+        $this->assertSame($guest->id, auth()->id());
+        $this->assertFalse($guest->fresh()->is_guest);
+        $this->assertSame('900900', $guest->fresh()->telegram_id);
+    }
+
+    public function test_telegram_only_student_gets_order_updates_from_the_bot_and_admins_get_the_group_alert(): void
+    {
+        config(['services.telegram.bot_token' => '123:abc', 'services.telegram.admin_chat_id' => '-100777']);
+        Http::fake(['api.telegram.org/*' => Http::response(['ok' => true, 'result' => []])]);
+        \Illuminate\Support\Facades\Mail::fake();
+        $user = User::query()->forceCreate(['name' => 'Sara Bekele', 'telegram_id' => '900900', 'telegram_username' => 'sara_b']);
+        $plan = \App\Models\Plan::query()->where('slug', 'semester')->first() ?? \App\Models\Plan::query()->firstOrFail();
+        $plan->update(['price' => 899, 'is_active' => true]);
+        $method = \App\Models\PaymentMethod::query()->create(['name' => 'Telebirr', 'account_name' => 'MedAlbumin', 'account_number' => '0911000000', 'is_active' => true]);
+        $orders = app(\App\Services\Payments\OrderService::class);
+
+        $order = $orders->submit($orders->openFor($user, $plan), $method, 'tx 55', null);
+        Http::assertSent(fn ($r) => (string) $r['chat_id'] === '-100777' && str_contains($r['text'], $order->code) && str_contains($r['text'], 'TX55')
+            && str_contains($r['text'], 'Confirm the money is in the account first.'));
+
+        $orders->reject($order, $this->superAdmin(), 'Amount did not match <b>');
+        Http::assertSent(fn ($r) => (string) $r['chat_id'] === '900900' && str_contains($r['text'], 'Amount did not match &lt;b&gt;'));
+
+        $order = $orders->submit($order->fresh(), $method, 'TX56', null);
+        $orders->approve($order, $this->superAdmin());
+        Http::assertSent(fn ($r) => (string) $r['chat_id'] === '900900' && str_contains($r['text'], 'Your full access is active'));
+        \Illuminate\Support\Facades\Mail::assertNothingQueued();
+    }
+
+    /** Signs Login Widget fields the way Telegram does. */
+    private function widgetFields(array $fields, string $botToken = '777:widget-token'): array
+    {
+        ksort($fields);
+        $check = implode("\n", array_map(fn ($k, $v) => "$k=$v", array_keys($fields), $fields));
+
+        return $fields + ['hash' => hash_hmac('sha256', $check, hash('sha256', $botToken, true))];
+    }
+
+    public function test_login_widget_works_with_only_the_bot_token(): void
+    {
+        config(['services.telegram.client_id' => null, 'services.telegram.client_secret' => null,
+            'services.telegram.bot_token' => '777:widget-token', 'services.telegram.bot_username' => '@MedAlbuminBot']);
+        Http::fake(['api.telegram.org/*' => Http::response(['ok' => true, 'result' => []])]);
+        $this->assertSame('widget', app(TelegramLogin::class)->mode());
+        $this->getJson('/api/v1/config')->assertJsonPath('auth.telegram_login', true);
+
+        // The redirect shows Telegram's widget for our bot, returning to the callback with a state.
+        $page = $this->get('/auth/telegram/redirect?intent=webapp')->assertOk()
+            ->assertSee('telegram-widget.js', false)->assertSee('data-telegram-login="MedAlbuminBot"', false)->assertSee('data-request-access="write"', false);
+        preg_match('/data-auth-url="([^"]+)"/', $page->getContent(), $m);
+        parse_str(parse_url(html_entity_decode($m[1]), PHP_URL_QUERY), $q);
+
+        $fields = $this->widgetFields(['id' => '424242', 'first_name' => 'Liya', 'last_name' => 'Kebede', 'username' => 'liya_k', 'auth_date' => (string) time()]);
+        $this->get('/auth/telegram/callback?'.http_build_query($fields + ['state' => $q['state']]))->assertRedirect(route('webapp.hub'));
+        $user = User::query()->where('telegram_id', '424242')->firstOrFail();
+        $this->assertSame('Liya Kebede', $user->name);
+        $this->assertSame($user->id, auth()->id());
+
+        // A changed field, a wrong token or old data is refused.
+        $state = app(TelegramLogin::class)->startWidget(['intent' => 'web']);
+        $bad = $this->widgetFields(['id' => '424242', 'first_name' => 'Liya', 'auth_date' => (string) time()]);
+        $bad['first_name'] = 'Eve';
+        $this->get('/auth/telegram/callback?'.http_build_query($bad + ['state' => $state]))->assertRedirect(route('account.login'));
+        $this->expectException(\Illuminate\Validation\ValidationException::class);
+        app(TelegramLogin::class)->verifyWidget($this->widgetFields(['id' => '1', 'auth_date' => (string) (time() - 3 * 86400)]));
+    }
+
+    public function test_email_account_connects_telegram_through_the_bot_and_gets_updates_there_too(): void
+    {
+        config(['services.telegram.bot_token' => '777:widget-token', 'services.telegram.bot_username' => 'MedAlbuminBot']);
+        Http::fake(['api.telegram.org/*' => Http::response(['ok' => true, 'result' => []])]);
+        $user = $this->student(['email' => 'abel@example.com', 'phone' => null]);
+
+        $link = $this->getJson('/api/v1/me/telegram-link')->assertOk()->assertJsonPath('connected', false)->json('url');
+        $this->assertStringStartsWith('https://t.me/MedAlbuminBot?start=', $link);
+        $token = substr($link, strpos($link, '=') + 1);
+
+        $update = ['message' => ['text' => '/start '.$token, 'chat' => ['id' => 5151, 'type' => 'private'], 'from' => ['id' => 5151, 'username' => 'abel_m']]];
+        $this->postJson('/webhooks/telegram-bot', $update)->assertStatus(401);  // no secret
+        $this->postJson('/webhooks/telegram-bot', $update, ['X-Telegram-Bot-Api-Secret-Token' => \App\Services\Telegram\TelegramConnect::webhookSecret()])->assertOk();
+        $this->assertSame('5151', $user->fresh()->telegram_id);
+        Http::assertSent(fn ($r) => (string) $r['chat_id'] === '5151' && str_contains($r['text'], 'Telegram connected'));
+
+        // Tokens are single-use.
+        $this->postJson('/webhooks/telegram-bot', $update, ['X-Telegram-Bot-Api-Secret-Token' => \App\Services\Telegram\TelegramConnect::webhookSecret()])->assertOk();
+        Http::assertSent(fn ($r) => str_contains($r['text'] ?? '', 'expired'));
+
+        // The payment link now goes by email and by Telegram.
+        \Illuminate\Support\Facades\Mail::fake();
+        app(\App\Services\Payments\PaymentEmails::class)->sendLink($user->fresh(), 'new_link');
+        \Illuminate\Support\Facades\Mail::assertQueued(\App\Mail\PaymentLinkMail::class);
+        Http::assertSent(fn ($r) => (string) ($r['chat_id'] ?? '') === '5151' && str_contains($r['reply_markup']['inline_keyboard'][0][0]['url'] ?? '', '/pay/u/'.$user->id));
+    }
+
     public function test_gateway_channel_sends_code_and_maps_errors(): void
     {
         Http::fake([

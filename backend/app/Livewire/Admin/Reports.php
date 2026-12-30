@@ -44,7 +44,7 @@ class Reports extends AdminPage
         $v->user?->notify(new AppNotification(
             'verification',
             $decision === 'approved' ? 'Student ID verified' : 'Student ID not accepted',
-            $decision === 'approved' ? 'You can now use student discounts.' : ($this->notes[$id] ?? 'Please upload a clearer photo of your student ID.'),
+            $decision === 'approved' ? 'Thanks, your student ID is verified.' : ($this->notes[$id] ?? 'Please upload a clearer photo of your student ID.'),
             'Profile',
         ));
         $this->toast('Saved.');

@@ -22,6 +22,10 @@ class CatalogController extends Controller
         $counts = Cache::remember('catalog.counts', now()->addMinutes(10), fn () => [
             'questions' => Question::query()->published()->count(),
             'papers' => Paper::query()->published()->count(),
+            // For the welcome screen's stats row.
+            'exam_years' => Paper::query()->published()->whereNotNull('year')->distinct()->count('year'),
+            'departments' => \App\Models\Department::query()->where('is_active', true)->where('audience', \App\Support\Audience::RESIDENT)->count(),
+            'subjects' => \App\Models\Department::query()->where('is_active', true)->count(),
         ]);
 
         return response()->json([
@@ -44,12 +48,19 @@ class CatalogController extends Controller
             ],
             'support' => config('services.support'),
             'legal' => [
-                'terms_url' => route('legal.terms'),
-                'privacy_url' => route('legal.privacy'),
-                'delete_account_url' => route('legal.delete-account'),
+                // embed=1 hides the site menu (pricing, account) when the app opens these pages.
+                'terms_url' => route('legal.terms', ['embed' => 1]),
+                'privacy_url' => route('legal.privacy', ['embed' => 1]),
+                'delete_account_url' => route('legal.delete-account', ['embed' => 1]),
             ],
             'counts' => $counts,
-            'guest_free_questions' => (int) Setting::get('guest_free_questions', 20),
+            'guest_free_questions' => app(\App\Services\ContentAccess::class)->guestQuestionLimit(),
+            'free_account_questions' => app(\App\Services\ContentAccess::class)->freeQuestionLimit(),
+            // Version-1 switches (Admin → Settings → Features). Missing key = off.
+            'features' => \App\Support\Features::all(),
+            'audiences' => collect(\App\Support\Audience::ALL)->map(fn ($label, $key) => ['key' => $key, 'label' => $label])->values(),
+            'grades' => \App\Support\Audience::GRADES,
+            'devices' => ['phones' => app(\App\Services\AuthService::class)->maxDevices('mobile'), 'web' => app(\App\Services\AuthService::class)->maxDevices('web')],
         ]);
     }
 

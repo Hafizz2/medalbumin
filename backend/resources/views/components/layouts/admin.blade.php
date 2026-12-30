@@ -2,23 +2,38 @@
 @php
     $user = auth()->user();
     $pendingPayments = \App\Models\Payment::query()->where('status', 'pending')->where('gateway', 'bank_transfer')->count();
+    $pendingOrders = \App\Models\Order::query()->where('status', 'pending_review')->count();
     $openReports = \App\Models\QuestionReport::query()->where('status', 'open')->count();
+    $features = \App\Support\Features::all();
+    // Grouped menu. Sections hidden in v1 (discussions, match) only show when their FEATURE_* switch is on in .env.
     $nav = [
-        ['admin.dashboard', 'Dashboard', 'dashboard', null, null],
-        ['admin.questions', 'Question bank', 'question', 'edit content', null],
-        ['admin.exams', 'Exam builder', 'timer', 'edit content', null],
-        ['admin.videos', 'Video library', 'video', 'edit content', null],
-        ['admin.notes', 'Departments & notes', 'note', 'edit content', null],
-        ['admin.library', 'Papers, cards & tools', 'library', 'edit content', null],
-        ['admin.match', 'Match data', 'pin', 'edit content', null],
-        ['admin.users', 'Users', 'users', 'manage users', null],
-        ['admin.payments', 'Payments', 'card', 'approve payments', $pendingPayments],
-        ['admin.reports', 'Reported', 'flag', 'edit content', $openReports],
-        ['admin.push', 'Push notifications', 'bell', 'send notifications', null],
-        ['admin.community', 'Community', 'chat', 'answer doubts', null],
-        ['admin.analytics', 'Analytics', 'chart', 'view analytics', null],
-        ['admin.languages', 'Languages', 'globe', 'edit content', null],
-        ['admin.settings', 'Settings', 'settings', 'super', null],
+        'Overview' => [
+            ['admin.dashboard', 'Dashboard', 'dashboard', null, null],
+            ['admin.analytics', 'Analytics', 'chart', 'view analytics', null],
+        ],
+        'Content' => [
+            ['admin.questions', 'Question bank', 'question', 'edit content', null],
+            ['admin.notes', 'Departments & notes', 'note', 'edit content', null],
+            ['admin.library', 'Past papers & flashcards', 'library', 'edit content', null],
+            ['admin.exams', 'Mock exams', 'timer', 'edit content', null],
+            ['admin.videos', 'Videos', 'video', 'edit content', null],
+            ['admin.reports', 'Reported questions', 'flag', 'edit content', $openReports],
+            $features['match'] ? ['admin.match', 'Match data', 'pin', 'edit content', null] : null,
+        ],
+        'Students & payments' => [
+            ['admin.users', 'Students & staff', 'users', 'manage users', null],
+            ['admin.orders', 'Payment orders', 'card', 'approve payments', $pendingOrders],
+            ['admin.payments', 'Plans', 'gift', 'approve payments', $pendingPayments],
+        ],
+        'Messages' => [
+            ['admin.announcements', 'Home announcements', 'megaphone', 'send notifications', null],
+            ['admin.push', 'Push notifications', 'bell', 'send notifications', null],
+            $features['discussions'] ? ['admin.community', 'Community', 'chat', 'answer doubts', null] : null,
+        ],
+        'System' => [
+            ['admin.languages', 'Languages', 'globe', 'edit content', null],
+            ['admin.settings', 'Settings', 'settings', 'super', null],
+        ],
     ];
     $role = $user?->getRoleNames()->first() ?? 'Staff';
 @endphp
@@ -53,9 +68,13 @@
             <span class="w-[38px] h-[38px] rounded-[11px] bg-white flex items-center justify-center shrink-0"><img src="{{ asset('images/medalbumin-mark.png') }}" alt="MedAlbumin logo" class="w-7 h-8 object-contain"></span>
             <span class="flex flex-col"><span class="font-display text-[19px] font-bold tracking-[-0.01em]"><span class="text-white">Med</span><span class="text-accent">Albumin</span></span><span class="text-[11px] text-haze-2">Admin console</span></span>
         </div>
-        <div class="flex flex-col gap-0.5">
-            @foreach ($nav as [$route, $label, $icon, $perm, $count])
-                @continue($perm === 'super' ? ! $user?->hasRole('Super admin') : ($perm && ! $user?->can($perm)))
+        <div class="flex flex-col gap-4">
+            @foreach ($nav as $section => $items)
+                @php $items = array_values(array_filter($items, fn ($i) => $i && ($i[3] === 'super' ? $user?->hasRole('Super admin') : (! $i[3] || $user?->can($i[3]))))); @endphp
+                @continue(! $items)
+                <div class="flex flex-col gap-0.5">
+                <span class="px-3 pb-1 text-[10.5px] font-semibold uppercase tracking-[0.08em] text-haze-2">{{ $section }}</span>
+            @foreach ($items as [$route, $label, $icon, $perm, $count])
                 @php $active = request()->routeIs($route.'*'); @endphp
                 <a href="{{ route($route) }}" wire:navigate
                    class="min-h-[42px] px-3 rounded-xl flex items-center justify-between gap-3 no-underline text-sm {{ $active ? 'bg-navy-2 text-page font-semibold' : 'text-haze font-medium hover:bg-navy-3 hover:text-page' }}">
@@ -64,6 +83,8 @@
                         <span class="mono text-[11px] px-2 py-0.5 rounded-full bg-accent text-navy">{{ $count }}</span>
                     @endif
                 </a>
+            @endforeach
+                </div>
             @endforeach
         </div>
         <div class="flex-1"></div>

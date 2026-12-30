@@ -10,6 +10,7 @@ import { Text } from '../../components/Text';
 import { Card } from '../../components/ui';
 import { fmtNumber } from '../../lib/format';
 import { useQuizLauncher } from '../../hooks/useQuizLauncher';
+import { useModeChoice } from '../../components/quiz/ModeSheet';
 import { fonts, useTheme } from '../../theme';
 
 /** 12 · Department → subcategories → questions */
@@ -20,6 +21,7 @@ export default function Department() {
   const router = useRouter();
   const q = useDepartment(Number(id));
   const { launch, starting, variables } = useQuizLauncher();
+  const mode = useModeChoice(launch);
   const [open, setOpen] = useState<number | null>(null);
   const d = q.data;
 
@@ -112,7 +114,7 @@ export default function Department() {
                             key={tp.id}
                             accessibilityRole="button"
                             accessibilityHint={t('department.topic_hint', 'Practise this topic')}
-                            onPress={() => launch({ source: 'subcategory', subcategory_ids: [s.id], topic_id: tp.id, size: 20, title: tp.name })}
+                            onPress={() => mode.ask({ source: 'subcategory', subcategory_ids: [s.id], topic_id: tp.id, size: 20, title: tp.name }, tp.name, 20)}
                             style={{ backgroundColor: c.card, borderRadius: 99, paddingHorizontal: 10, paddingVertical: 6, borderWidth: 1, borderColor: c.line }}
                           >
                             <Text variant="caption" style={{ fontFamily: fonts.bodyMedium }}>
@@ -128,7 +130,7 @@ export default function Department() {
                           style={{ flex: 1.3 }}
                           disabled={!s.questions}
                           loading={starting && variables?.subcategory_ids?.[0] === s.id && !variables?.topic_id}
-                          onPress={() => launch({ source: 'subcategory', subcategory_ids: [s.id], size: 20, title: s.name })}
+                          onPress={() => mode.ask({ source: 'subcategory', subcategory_ids: [s.id], size: 20, title: s.name }, s.name, Math.min(s.questions, 20))}
                         />
                         <Button title={t('department.by_year', 'By year')} size="sm" variant="light" style={{ flex: 1 }} onPress={() => router.push('/papers')} />
                         <Button
@@ -148,6 +150,7 @@ export default function Department() {
           </Card>
         </>
       )}
+      {mode.sheet}
     </Screen>
   );
 }

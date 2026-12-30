@@ -49,7 +49,7 @@
                     </tbody>
                 </table>
             </div>
-            <div class="px-4 py-3">{{ $users->links(data: ['scrollTo' => false]) }}</div>
+            <div class="px-4 py-3">{{ $users->links('pagination.admin', ['scrollTo' => false]) }}</div>
         </section>
 
         <section class="card card-pad flex flex-col gap-4 2xl:sticky 2xl:top-6">

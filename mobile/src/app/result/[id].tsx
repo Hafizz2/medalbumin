@@ -1,13 +1,17 @@
+import { useQueryClient } from '@tanstack/react-query';
 import { useLocalSearchParams, useRouter } from 'expo-router';
+import { useEffect } from 'react';
 import { ScrollView, Share, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useTranslation } from 'react-i18next';
-import { useResult } from '../../api/hooks';
+import { useConfig, useResult } from '../../api/hooks';
 import { Button, IconButton } from '../../components/Button';
 import { ErrorState, Loading } from '../../components/Screen';
 import { Text } from '../../components/Text';
 import { Card } from '../../components/ui';
+import { refreshAccess } from '../../hooks/useAccessSync';
 import { useQuizLauncher } from '../../hooks/useQuizLauncher';
+import { useAuth } from '../../store/auth';
 import { fmtDuration } from '../../lib/format';
 import { fonts, useTheme } from '../../theme';
 
@@ -21,6 +25,14 @@ export default function Result() {
   const insets = useSafeAreaInsets();
   const q = useResult(sessionId);
   const { launch, starting } = useQuizLauncher();
+  const qc = useQueryClient();
+  const config = useConfig();
+  const isGuest = useAuth((s) => s.user?.is_guest ?? false);
+
+  // The free-questions count on Home moves on after every finished session.
+  useEffect(() => {
+    void refreshAccess(qc, true);
+  }, [qc]);
 
   if (q.isError && !q.data) {
     return (
@@ -134,6 +146,20 @@ export default function Result() {
             })}
           </Card>
         </View>
+
+        {isGuest ? (
+          <Card tone="teal" style={{ padding: 18, gap: 10, marginHorizontal: 20 }}>
+            <Text variant="h3" color={c.tealInk}>
+              {t('result.guest_title', 'Keep this score — create a free account')}
+            </Text>
+            <Text variant="small" color={c.tealInk}>
+              {t('result.guest_body', 'Your answers and score move to your new account, and you get {count} more free questions. The same account works on a computer too.', {
+                count: Math.max(0, (config.data?.free_account_questions ?? 0) - (config.data?.guest_free_questions ?? 0)),
+              })}
+            </Text>
+            <Button title={t('access.create', 'Create a free account')} onPress={() => router.push('/sign-in?mode=signup')} />
+          </Card>
+        ) : null}
       </ScrollView>
 
       <View style={{ position: 'absolute', left: 0, right: 0, bottom: 0, flexDirection: 'row', gap: 10, paddingHorizontal: 20, paddingTop: 10, paddingBottom: insets.bottom + 12, backgroundColor: c.page }}>

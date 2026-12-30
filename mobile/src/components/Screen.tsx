@@ -161,7 +161,7 @@ export function ErrorState({ error, onRetry }: { error: unknown; onRetry?: () =>
     );
   }
   if (err?.kind === 'premium') {
-    return <EmptyState icon="lock" title={t('common.premium_title', 'Premium content')} body={t('common.premium_body', 'This is part of the MedAlbumin premium plan. Your plan status is under Profile.')} />;
+    return <EmptyState icon="lock" title={t('access.locked_title', 'Not in your free questions')} body={t('common.full_body', 'This is part of full access.')} />;
   }
   return (
     <EmptyState

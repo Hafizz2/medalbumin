@@ -24,10 +24,11 @@ class NoteController extends Controller
             'department_id' => ['nullable', 'integer'],
             'subcategory_id' => ['nullable', 'integer'],
             'q' => ['nullable', 'string', 'max:100'],
-        ]);
+        ] + \App\Support\Audience::rules());
         $user = $request->user();
 
         $notes = Note::query()->published()->with(['department', 'subcategory'])
+            ->when($data['audience'] ?? null, fn ($q, $a) => $q->whereHas('department', fn ($d) => $d->forAudience($a, isset($data['grade']) ? (int) $data['grade'] : null)))
             ->when($data['department_id'] ?? null, fn ($q, $id) => $q->where('department_id', $id))
             ->when($data['subcategory_id'] ?? null, fn ($q, $id) => $q->where('subcategory_id', $id))
             ->when($data['q'] ?? null, fn ($q, $s) => $q->where('title', 'like', "%{$s}%"))

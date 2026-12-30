@@ -48,7 +48,7 @@ class ExamController extends Controller
             'is_open' => $e->isOpen(),
             'can_take' => $e->canBeTakenBy($user),
             'access' => $e->access,
-            'leaderboard' => $e->rule('leaderboard'),
+            'leaderboard' => $e->rule('leaderboard') && \App\Support\Features::on('leaderboard'),
             'my_session_id' => $sessionId,
         ];
     }

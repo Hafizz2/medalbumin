@@ -34,9 +34,19 @@ class AppServiceProvider extends ServiceProvider
 
     public function boot(): void
     {
+        // Trust X-Forwarded-* only from configured proxies (otherwise clients could fake their IP past the rate limits).
+        if ($proxies = config('medalbumin.trusted_proxies')) {
+            \Illuminate\Http\Middleware\TrustProxies::at($proxies === '*' ? '*' : array_map('trim', explode(',', (string) $proxies)));
+        } else {
+            \Illuminate\Http\Middleware\TrustProxies::at([]);
+        }
+
         Model::preventSilentlyDiscardingAttributes(! $this->app->isProduction());
         // Every endpoint returns plain objects ({...} not {data: {...}}) for a predictable app client.
         JsonResource::withoutWrapping();
+
+        // Emails and pushes for website payment orders (queued).
+        \Illuminate\Support\Facades\Event::subscribe(\App\Listeners\SendOrderNotifications::class);
 
         // Short, stable names in polymorphic columns (user_notes.notable_type).
         Relation::morphMap([
@@ -60,6 +70,23 @@ class AppServiceProvider extends ServiceProvider
         ]);
         RateLimiter::for('auth', fn (Request $r) => Limit::perMinute(10)->by($r->ip()));
         RateLimiter::for('posts', fn (Request $r) => Limit::perMinute(6)->by($r->user()?->id ?: $r->ip()));
+        // New guest accounts per network, and how fast guests may pull questions.
+        RateLimiter::for('guest', fn (Request $r) => [
+            Limit::perMinute(5)->by('guest-min:'.$r->ip()),
+            Limit::perHour(30)->by('guest-hour:'.$r->ip()),
+        ]);
+        RateLimiter::for('quiz', fn (Request $r) => $r->user()?->is_guest
+            ? [Limit::perMinute(30)->by('quiz-guest:'.$r->user()->id), Limit::perMinute(60)->by('quiz-guest-ip:'.$r->ip())]
+            : Limit::perMinute(120)->by('quiz:'.($r->user()?->id ?: $r->ip())));
+        // Payment submissions and "send me a new link".
+        RateLimiter::for('payments', fn (Request $r) => [
+            Limit::perMinutes(10, 5)->by('pay:'.(session('pay_user_id') ?: $r->user()?->id ?: $r->ip())),
+            Limit::perHour(30)->by('pay-ip:'.$r->ip()),
+        ]);
+        RateLimiter::for('pay-link', fn (Request $r) => [
+            Limit::perHour(3)->by('pay-link:'.mb_strtolower(trim((string) $r->input('email')))),
+            Limit::perHour(10)->by('pay-link-ip:'.$r->ip()),
+        ]);
 
         Scramble::configure()
             ->routes(fn ($route) => str_starts_with($route->uri, 'api/v1'))

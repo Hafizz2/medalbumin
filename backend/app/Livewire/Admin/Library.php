@@ -17,7 +17,7 @@ use Livewire\Attributes\Url;
 /**
  * Smaller content types: past papers, official flashcards, lab values, drugs, universities.
  */
-#[Title('Papers, cards & tools')]
+#[Title('Past papers & flashcards')]
 class Library extends AdminPage
 {
     protected ?string $permission = 'edit content';
@@ -47,7 +47,7 @@ class Library extends AdminPage
 
     private function paperForm(?Paper $p): array
     {
-        return ['id' => $p?->id, 'category' => $p?->category ?? 'exit', 'name' => $p?->name ?? 'National Exit Exam', 'year' => $p?->year, 'ec_label' => $p?->ec_label,
+        return ['id' => $p?->id, 'category' => $p?->category ?? 'exit', 'audience' => $p?->audience ?? 'medical', 'name' => $p?->name ?? 'National Exit Exam', 'year' => $p?->year, 'ec_label' => $p?->ec_label,
             'code' => $p?->code, 'description' => $p?->description, 'department_id' => $p?->department_id, 'time_limit_minutes' => $p?->time_limit_minutes,
             'is_premium' => $p?->is_premium ?? true, 'status' => $p?->status ?? 'draft', 'sort' => $p?->sort ?? 0];
     }
@@ -92,6 +92,7 @@ class Library extends AdminPage
     {
         $this->validate([
             'form.category' => ['required', 'in:exit,qualification,block'],
+            'form.audience' => ['required', \Illuminate\Validation\Rule::in(array_keys(\App\Support\Audience::ALL))],
             'form.name' => ['required', 'string', 'max:120'],
             'form.year' => ['nullable', 'integer', 'between:1990,2100'],
             'form.ec_label' => ['nullable', 'string', 'max:20'],

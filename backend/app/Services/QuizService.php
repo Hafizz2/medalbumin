@@ -129,7 +129,7 @@ class QuizService
     {
         abort_unless($paper->status === 'published', 404);
         if (! $this->access->canOpenPaper($user, $paper)) {
-            throw new HttpException(402, 'This past paper is part of the premium plan.');
+            throw new HttpException(402, 'This past paper is not part of your free questions.');
         }
 
         // Resume an unfinished attempt instead of starting over.
@@ -140,6 +140,8 @@ class QuizService
 
         $ids = $paper->questions()->published()->pluck('id');
         abort_if($ids->isEmpty(), 422, 'This paper has no questions yet.');
+        // Without full access only the paper's free questions are served.
+        $ids = $this->allowedOnly($user, $ids, 'This past paper is not part of your free questions.');
 
         $limit = $mode === 'timed' ? ($paper->time_limit_minutes ? $paper->time_limit_minutes * 60 : (int) round($ids->count() * $this->secondsPerQuestion())) : null;
 
@@ -154,7 +156,7 @@ class QuizService
                 : 'This exam is closed.');
         }
         if (! $exam->canBeTakenBy($user)) {
-            throw new HttpException(402, 'This exam is only for '.($exam->access === 'premium' ? 'premium students.' : 'students of '.$exam->university?->name.'.'));
+            throw new HttpException(402, 'This exam is only for '.($exam->access === 'premium' ? 'students with full access.' : 'students of '.$exam->university?->name.'.'));
         }
 
         $existing = QuizSession::query()->where('user_id', $user->id)->where('exam_id', $exam->id)->latest()->first();
@@ -168,6 +170,7 @@ class QuizService
             $ids = $this->dailyMiniQuestions($user, $exam->question_count ?: 20);
         }
         abort_if($ids->isEmpty(), 422, 'This exam has no questions yet.');
+        $ids = $this->allowedOnly($user, $ids, 'This exam is not part of your free questions.');
 
         if ($exam->type === 'grand') {
             $exam->registrations()->syncWithoutDetaching([$user->id => ['created_at' => now()]]);
@@ -208,11 +211,26 @@ class QuizService
         return $this->createSession($user, 'review', 'practice', 'Retry: '.$from->title, $ids, ['retry_of' => $from->id]);
     }
 
+    /** Keeps the ids this student may open, in order; 402 when none are left. */
+    private function allowedOnly(User $user, Collection $ids, string $message): Collection
+    {
+        $allowed = $this->access->allowedIds($user);
+        if ($allowed === null) {
+            return $ids;
+        }
+        $ids = $ids->filter(fn ($id) => $allowed->contains($id))->values();
+        if ($ids->isEmpty()) {
+            throw new HttpException(402, $message);
+        }
+
+        return $ids;
+    }
+
     private function pickByIds(User $user, array $ids): Collection
     {
         $allowed = $this->access->scopeQuestions(Question::query()->published()->whereIn('id', $ids), $user)->pluck('id');
         if ($allowed->isEmpty()) {
-            throw new HttpException(402, 'These questions are part of the premium plan.');
+            throw new HttpException(402, 'These questions are not part of your free questions.');
         }
 
         return collect($ids)->filter(fn ($id) => $allowed->contains($id))->values();
@@ -269,12 +287,15 @@ class QuizService
         }
 
         $user = $session->user;
-        if ($user->is_guest && $this->access->guestQuotaLeft($user) === 0) {
-            throw new HttpException(402, 'You have used your free questions. Create a free account to keep practising.');
-        }
 
         /** @var QuizAnswer $answer */
         $answer = $session->answers()->where('question_id', $questionId)->firstOrFail();
+        // Checked on every answer: access can end mid-session, and sessions can be old.
+        if (! $this->access->canOpenQuestion($user, Question::withTrashed()->findOrFail($questionId))) {
+            throw new HttpException(402, $user->is_guest
+                ? 'You have used your free questions. Create a free account to keep practising.'
+                : 'This question is not part of your free questions.');
+        }
         $question = Question::withTrashed()->with('options')->findOrFail($questionId);
 
         if ($option !== null && ! $question->options->contains('key', $option)) {
@@ -307,7 +328,16 @@ class QuizService
             ])->save();
         });
 
+        if ($session->mode === 'practice' && $option !== null) {
+            $this->emails()->afterAnswer($user->id);
+        }
+
         return $answer->refresh();
+    }
+
+    private function emails(): \App\Services\Payments\PaymentEmails
+    {
+        return app(\App\Services\Payments\PaymentEmails::class);
     }
 
     /** Updates global question stats, the student's own stats and today's activity. */
@@ -385,6 +415,9 @@ class QuizService
                 'score_pct' => $session->question_count ? round($correct / $session->question_count * 100, 2) : 0,
                 'time_spent_seconds' => $session->time_limit_seconds ? min($elapsed, $session->time_limit_seconds) : $elapsed,
             ])->save();
+            if ($session->mode === 'timed') {
+                $this->emails()->afterAnswer($session->user_id);
+            }
 
             return $session;
         });
@@ -455,6 +488,7 @@ class QuizService
                 'score_pct' => round($correct / $valid->count() * 100, 2),
                 'time_spent_seconds' => intdiv($time, 1000),
             ])->save();
+            $this->emails()->afterAnswer($user->id);
 
             return $session;
         });

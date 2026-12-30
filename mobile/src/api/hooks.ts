@@ -1,6 +1,7 @@
 import { useInfiniteQuery, useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { api } from './client';
 import type * as T from './types';
+import { audienceQuery, useSettings } from '../store/settings';
 
 /** Query keys in one place so mutations can refresh the right screens. */
 export const qk = {
@@ -26,7 +27,6 @@ export const qk = {
   search: (q: string, type: string) => ['search', q, type] as const,
   images: ['image-bank'] as const,
   labs: ['labs'] as const,
-  drugs: ['drugs'] as const,
   comments: (qid: number, sort: string) => ['comments', qid, sort] as const,
   exams: ['exams'] as const,
   leaderboard: (id: number, scope: string) => ['leaderboard', id, scope] as const,
@@ -41,16 +41,26 @@ export const qk = {
   devices: ['devices'] as const,
   referral: ['referral'] as const,
   universities: ['universities'] as const,
+  announcements: (audience: string) => ['announcements', audience] as const,
 };
 
 // ---------- App & account ----------
 
 export const useConfig = () => useQuery({ queryKey: qk.config, queryFn: () => api<T.AppConfig>('/config'), staleTime: 10 * 60_000 });
 export const useMe = (enabled = true) => useQuery({ queryKey: qk.me, queryFn: () => api<T.User>('/me'), enabled });
+/** Home carousel cards for the current category. */
+export function useAnnouncements() {
+  const audience = useSettings((s) => s.audience);
+  return useQuery({
+    queryKey: qk.announcements(audience ?? 'all'),
+    queryFn: () => api<{ data: T.Announcement[] }>(`/announcements${audience ? `?audience=${audience}` : ''}`),
+    staleTime: 5 * 60_000,
+  });
+}
 export const useUniversities = () => useQuery({ queryKey: qk.universities, queryFn: () => api<{ data: { id: number; name: string; short_name: string | null }[] }>('/universities'), staleTime: 60 * 60_000 });
 export const useSubscription = () => useQuery({ queryKey: qk.subscription, queryFn: () => api<{ active: boolean; plan: string | null; until: string | null; pending_payment: boolean }>('/subscription') });
 export const useDevices = () => useQuery({ queryKey: qk.devices, queryFn: () => api<{ limit: number; devices: { id: number; name: string | null; platform: string; last_seen_at: string | null; current: boolean }[] }>('/me/devices') });
-export const useReferral = () => useQuery({ queryKey: qk.referral, queryFn: () => api<{ code: string; share_text: string; reward_days: number; max_rewards: number; joined: number; rewarded: number }>('/me/referral') });
+export const useReferral = () => useQuery({ queryKey: qk.referral, queryFn: () => api<{ code: string; share_text: string; rewards?: boolean; reward_days: number; max_rewards: number; joined: number; rewarded: number }>('/me/referral') });
 
 export function useUpdateMe() {
   const qc = useQueryClient();
@@ -66,14 +76,48 @@ export function useUpdateMe() {
 // ---------- Home & study ----------
 
 export const useHome = () => useQuery({ queryKey: qk.home, queryFn: () => api<T.Home>('/home') });
-export const useDepartments = () => useQuery({ queryKey: qk.departments, queryFn: () => api<{ total_questions: number; data: T.DepartmentSummary[] }>('/departments') });
-export const useDepartment = (id: number) => useQuery({ queryKey: qk.department(id), queryFn: () => api<T.DepartmentDetail>(`/departments/${id}`) });
-export const usePapers = (category: string, q = '') =>
-  useQuery({
-    queryKey: qk.papers(category, q),
-    queryFn: () => api<{ category: string; data: (T.Paper | T.PaperGroup)[] }>(`/papers?category=${category}${q ? `&q=${encodeURIComponent(q)}` : ''}`),
+/** Departments / subjects of the category picked on the hub (and the grade, for high school). */
+export function useDepartments() {
+  const audience = useSettings((s) => s.audience);
+  const grade = useSettings((s) => s.grade);
+  const qs = audienceQuery(audience, grade);
+  return useQuery({
+    queryKey: [...qk.departments, audience ?? 'all', grade ?? 0],
+    queryFn: () => api<{ total_questions: number; data: T.DepartmentSummary[] }>(`/departments${qs ? `?${qs}` : ''}`),
   });
-export const useBuilderOptions = () => useQuery({ queryKey: qk.builder, queryFn: () => api<T.BuilderOptions>('/quiz/options') });
+}
+export const useDepartment = (id: number) => useQuery({ queryKey: qk.department(id), queryFn: () => api<T.DepartmentDetail>(`/departments/${id}`) });
+export function usePapers(category: string, q = '') {
+  const audience = useSettings((s) => s.audience);
+  return useQuery({
+    queryKey: [...qk.papers(category, q), audience ?? 'medical'],
+    queryFn: () =>
+      api<{ category: string; data: (T.Paper | T.PaperGroup)[] }>(`/papers?category=${category}&audience=${audience ?? 'medical'}${q ? `&q=${encodeURIComponent(q)}` : ''}`),
+  });
+}
+export function useBuilderOptions() {
+  const audience = useSettings((s) => s.audience);
+  const grade = useSettings((s) => s.grade);
+  const qs = audienceQuery(audience, grade);
+  return useQuery({ queryKey: [...qk.builder, audience ?? 'all', grade ?? 0], queryFn: () => api<T.BuilderOptions>(`/quiz/options${qs ? `?${qs}` : ''}`) });
+}
+
+/** Version-1 feature switches from /config. Anything the server doesn't mention counts as off. */
+export function useFeatures(): T.Features {
+  const config = useConfig();
+  const f = config.data?.features ?? {};
+  return {
+    discussions: !!f.discussions,
+    leaderboard: !!f.leaderboard,
+    lab_values: !!f.lab_values,
+    search: !!f.search,
+    referral_rewards: !!f.referral_rewards,
+    // The widget is built into the app, so it shows unless the server switches it off.
+    widget: f.widget !== false,
+    quick_actions: !!f.quick_actions,
+    match: !!f.match,
+  };
+}
 
 // ---------- Quiz ----------
 
@@ -144,8 +188,13 @@ export function useCardsFromMistakes() {
 
 // ---------- Notes ----------
 
-export const useOfficialNotes = (subcategoryId?: number) =>
-  useQuery({ queryKey: qk.notes(subcategoryId), queryFn: () => api<T.Paginated<T.OfficialNoteRow>>(`/notes${subcategoryId ? `?subcategory_id=${subcategoryId}` : ''}`) });
+export function useOfficialNotes(subcategoryId?: number) {
+  const audience = useSettings((s) => s.audience);
+  const grade = useSettings((s) => s.grade);
+  // Inside a subcategory the audience is implied; the Notes tab lists the current category only.
+  const qs = subcategoryId ? `subcategory_id=${subcategoryId}` : audienceQuery(audience, grade);
+  return useQuery({ queryKey: [...qk.notes(subcategoryId), audience ?? "all", grade ?? 0], queryFn: () => api<T.Paginated<T.OfficialNoteRow>>(`/notes${qs ? `?${qs}` : ""}`) });
+}
 export const useNote = (id: number) => useQuery({ queryKey: qk.note(id), queryFn: () => api<T.NoteDetail>(`/notes/${id}`), staleTime: 30 * 60_000 });
 export const useMyNotes = () => useQuery({ queryKey: qk.myNotes, queryFn: () => api<T.Paginated<T.MyNote>>('/my-notes') });
 
@@ -186,8 +235,7 @@ export const useSearch = (q: string, type: string) =>
   });
 export const useImageBank = () =>
   useQuery({ queryKey: qk.images, queryFn: () => api<{ total: number; types: Record<string, number>; data: { question_id: number; url: string; caption: string | null; type: string | null; department: string | null; locked: boolean }[] }>('/image-bank') });
-export const useLabValues = () => useQuery({ queryKey: qk.labs, queryFn: () => api<{ data: { category: string; items: { name: string; range: string; unit: string | null }[] }[] }>('/tools/lab-values'), staleTime: 24 * 3600_000 });
-export const useDrugs = () => useQuery({ queryKey: qk.drugs, queryFn: () => api<{ disclaimer: string; data: { id: number; name: string; category: string; dose: string; watch: string | null }[] }>('/tools/drugs'), staleTime: 24 * 3600_000 });
+export const useLabValues = (enabled = true) => useQuery({ enabled, queryKey: qk.labs, queryFn: () => api<{ data: { category: string; items: { name: string; range: string; unit: string | null }[] }[] }>('/tools/lab-values'), staleTime: 24 * 3600_000 });
 
 // ---------- Discussion ----------
 

@@ -14,7 +14,7 @@ export function OptionButton({ option, state, onPress, large, disabled }: { opti
     dim: { bg: c.card, border: c.line, badgeBg: c.chip2, badgeInk: c.text },
     selected: { bg: c.card, border: c.text, badgeBg: c.navy, badgeInk: c.onNavy },
     correct: { bg: c.tealSoft, border: c.teal, badgeBg: c.teal, badgeInk: '#FFFFFF' },
-    wrong: { bg: c.dangerBg, border: c.danger, badgeBg: c.danger, badgeInk: '#FFFFFF' },
+    wrong: { bg: c.wrongBg, border: c.wrong, badgeBg: c.wrong, badgeInk: '#FFFFFF' },
   };
   const s = styles[state];
 
@@ -46,6 +46,8 @@ export function OptionButton({ option, state, onPress, large, disabled }: { opti
       <View style={{ width: 34, height: 34, borderRadius: 11, backgroundColor: s.badgeBg, alignItems: 'center', justifyContent: 'center' }}>
         {state === 'correct' ? (
           <Icon name="check" size={16} color={s.badgeInk} strokeWidth={2.8} />
+        ) : state === 'wrong' ? (
+          <Icon name="close" size={16} color={s.badgeInk} strokeWidth={2.8} />
         ) : (
           <Text style={{ fontFamily: fonts.bodySemibold, fontSize: 14 }} color={s.badgeInk}>
             {option.label}

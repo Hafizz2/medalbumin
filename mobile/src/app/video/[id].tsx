@@ -38,7 +38,7 @@ export default function VideoLesson() {
           <Skeleton height={200} />
         </>
       ) : q.data.locked ? (
-        <EmptyState icon="lock" title={t('common.premium_title', 'Premium content')} body={t('video.locked', 'This lesson is part of the premium plan. Your plan status is under Profile.')} />
+        <EmptyState icon="lock" title={t('access.locked_title', 'Not in your free questions')} body={t('video.locked_v2', 'This lesson is part of full access.')} />
       ) : (
         <Lesson v={q.data} accent={c.accent} />
       )}

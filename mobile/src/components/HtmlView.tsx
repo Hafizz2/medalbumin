@@ -8,6 +8,9 @@ import { useTheme } from '../theme';
  * Renders official-note HTML (already sanitised by the server) with the app's
  * typography, grows to fit its content, and opens links in the browser.
  */
+/** Pages of our website where plans are bought: never opened from the app. */
+const BLOCKED_LINK = /^https?:\/\/(www\.)?medalbumin\.com\/(pay|pricing|account)(\/|\?|#|$)/i;
+
 export function HtmlView({ html, dir = 'ltr', fontSize = 15 }: { html: string; dir?: 'ltr' | 'rtl'; fontSize?: number }) {
   const { c } = useTheme();
   const [height, setHeight] = useState(200);
@@ -54,12 +57,18 @@ export function HtmlView({ html, dir = 'ltr', fontSize = 15 }: { html: string; d
           const h = Number(e.nativeEvent.data);
           if (h > 0 && Math.abs(h - height) > 2) setHeight(h);
         }}
+        allowFileAccess={false}
+        allowFileAccessFromFileURLs={false}
+        allowUniversalAccessFromFileURLs={false}
+        setSupportMultipleWindows={false}
         onShouldStartLoadWithRequest={(req) => {
-          if (req.url.startsWith('http')) {
-            void WebBrowser.openBrowserAsync(req.url);
+          if (/^https?:/i.test(req.url)) {
+            // Store rules: content written in the admin never leads to buying (pricing, payment or account pages).
+            if (!BLOCKED_LINK.test(req.url)) void WebBrowser.openBrowserAsync(req.url);
             return false;
           }
-          return true;
+          // Only the note itself loads here; file:, intent:, javascript: and other schemes are refused.
+          return /^(about:blank|data:)/i.test(req.url);
         }}
       />
     </View>

@@ -3,14 +3,14 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>@yield('title', 'MedAlbumin — Past papers, mock exams & notes for Ethiopian medical students')</title>
-    <meta name="description" content="@yield('description', 'Pass your medical exit, qualification and residency exams with MedAlbumin: past exam papers with explanations, national grand mocks, flashcards, official notes, video lessons and a residency match predictor. In English, Amharic, Afaan Oromoo, Somali and Arabic.')">
+    <title>@yield('title', 'MedAlbumin — Exam questions, past papers & mock exams')</title>
+    <meta name="description" content="@yield('description', 'Exam questions with explanations, past papers, timed mock exams, notes and flashcards for residents, medical students and high school students in Ethiopia. In English and Amharic.')">
     <link rel="canonical" href="{{ url()->current() }}">
     <meta name="theme-color" content="#062A5E">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="MedAlbumin">
     <meta property="og:title" content="@yield('title', 'MedAlbumin — Connect Knowledge. Master Medicine.')">
-    <meta property="og:description" content="@yield('description', 'Past papers, mock exams, notes and flashcards for medical students — in one calm, focused place.')">
+    <meta property="og:description" content="@yield('description', 'Exam questions, past papers, mock exams and notes for residents, medical students and high school students.')">
     <meta property="og:url" content="{{ url()->current() }}">
     <meta property="og:image" content="{{ asset('images/medalbumin-mark.png') }}">
     <meta name="twitter:card" content="summary_large_image">
@@ -22,32 +22,42 @@
     @vite(['resources/css/app.css'])
     @stack('head')
 </head>
+@php
+    // ?embed=1: opened from inside the phone app (privacy, terms, delete account).
+    // No site navigation there, so the app never leads to pricing or checkout (App Store 3.1.1, Play Payments).
+    $embed = request()->boolean('embed');
+@endphp
 <body class="bg-page text-navy">
+@unless ($embed)
 <header class="sticky top-0 z-30 bg-page/90 backdrop-blur border-b border-line">
     <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
-        <a href="{{ route('home') }}" class="flex items-center gap-2.5 no-underline">
-            <span class="w-10 h-10 rounded-xl bg-white border border-line flex items-center justify-center"><img src="{{ asset('images/medalbumin-mark.png') }}" alt="" class="w-7 h-8 object-contain"></span>
-            <span class="font-display text-xl font-bold"><span class="text-navy">Med</span><span class="text-teal">Albumin</span></span>
-        </a>
+        <x-brand :href="route('home')" />
         <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
             <a href="{{ route('home') }}#features" class="text-slate hover:text-navy no-underline">Features</a>
-            <a href="{{ route('home') }}#subjects" class="text-slate hover:text-navy no-underline">Subjects</a>
+            <a href="{{ route('home') }}#paths" class="text-slate hover:text-navy no-underline">Who it’s for</a>
             <a href="{{ route('pricing') }}" class="no-underline {{ request()->routeIs('pricing') ? 'text-navy font-semibold' : 'text-slate hover:text-navy' }}">Pricing</a>
             <a href="{{ route('home') }}#faq" class="text-slate hover:text-navy no-underline">FAQ</a>
         </nav>
         <span class="flex items-center gap-2">
-            <a href="{{ route('account') }}" class="btn btn-light btn-sm">{{ auth()->check() && ! auth()->user()->is_staff ? 'My account' : 'Sign in' }}</a>
-            <a href="{{ route('home') }}#download" class="btn btn-primary btn-sm hidden sm:inline-flex">Get the app</a>
+            @if (auth()->check() && ! auth()->user()->is_staff)
+                <a href="{{ route('account') }}" class="btn btn-light btn-sm">My account</a>
+                <a href="{{ route('webapp.home') }}" class="btn btn-primary btn-sm hidden sm:inline-flex">Open the app</a>
+            @else
+                <a href="{{ route('webapp.login') }}" class="btn btn-light btn-sm">Log in</a>
+                <a href="{{ route('webapp.login', ['mode' => 'signup']) }}" class="btn btn-primary btn-sm">Sign up free</a>
+            @endif
         </span>
     </div>
 </header>
+@endunless
 
 @yield('content')
 
+@unless ($embed)
 <footer class="bg-navy text-haze-3 mt-20">
     <div class="max-w-6xl mx-auto px-4 py-12 grid gap-8 md:grid-cols-[2fr_1fr_1fr]">
         <div class="flex flex-col gap-3">
-            <span class="font-display text-2xl font-bold"><span class="text-white">Med</span><span class="text-accent">Albumin</span></span>
+            <x-brand size="lg" :dark="true" />
             <span class="text-sm text-haze">Connect Knowledge. Master Medicine.</span>
             <span class="text-xs text-haze-2 max-w-sm">For exam study only — not a substitute for clinical judgement or national treatment guidelines.</span>
         </div>
@@ -66,5 +76,6 @@
     </div>
     <div class="border-t border-navy-4 py-5 text-center text-xs text-haze-2">© {{ date('Y') }} MedAlbumin. All rights reserved.</div>
 </footer>
+@endunless
 </body>
 </html>

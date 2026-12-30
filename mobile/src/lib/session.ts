@@ -9,7 +9,7 @@ import { useSettings } from '../store/settings';
  * Finishes any sign-in: stores the token, keeps the language chosen on the
  * welcome screen, and tells the caller where to go next.
  */
-export async function completeSignIn(res: AuthResponse, queryClient: QueryClient): Promise<'/onboarding' | '/(tabs)'> {
+export async function completeSignIn(res: AuthResponse, queryClient: QueryClient): Promise<'/onboarding' | '/hub'> {
   await useAuth.getState().signIn(res.token, res.user);
   queryClient.clear();
 
@@ -24,5 +24,9 @@ export async function completeSignIn(res: AuthResponse, queryClient: QueryClient
   queryClient.setQueryData(qk.me, user);
   setContentLocaleHeader(user.content_locale);
 
-  return !user.is_guest && !user.profile_complete ? '/onboarding' : '/(tabs)';
+  // The account remembers its category (set on the phone or on the web app).
+  if (user.audience && !useSettings.getState().audience) useSettings.getState().setAudience(user.audience);
+
+  // After sign-in the three categories are always shown first.
+  return !user.is_guest && !user.profile_complete ? '/onboarding' : '/hub';
 }

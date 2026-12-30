@@ -27,8 +27,9 @@ const CHANNELS: { id: string; name: string; description: string; importance: 'hi
   { id: 'reminders', name: 'Study reminders', description: 'Daily reminder, streak, exam countdown, flashcards due', importance: 'high' },
   { id: 'exams', name: 'Exams & mocks', description: 'New grand mocks, reminders and results', importance: 'high' },
   { id: 'community', name: 'Discussions', description: 'Replies and faculty answers to your doubts', importance: 'default' },
-  { id: 'news', name: 'News & offers', description: 'New papers, announcements and promotions', importance: 'default' },
-  { id: 'account', name: 'Account & payments', description: 'Payments, plan status and security', importance: 'high' },
+  { id: 'news', name: 'News & updates', description: 'New papers, new content and announcements', importance: 'default' },
+  // Shown in the phone's system settings, so no payment wording here either (App Store 3.1.1, Play Payments).
+  { id: 'account', name: 'Account', description: 'Your access, sign-in and security', importance: 'high' },
   { id: 'default', name: 'General', description: 'Other notifications', importance: 'default' },
 ];
 

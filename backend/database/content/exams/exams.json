@@ -1,0 +1,7 @@
+{
+    "_help": "Past exam files to load into the question bank. Add a line per file and run `php artisan medalbumin:import-exams` (deploy.sh runs it). Already-imported questions are skipped, so it is safe to run again. category: exit | qualification | block. audience: medical | resident | highschool. free: how many questions of the paper are free.",
+    "papers": [
+        { "file": "2019-part-1.txt", "category": "exit", "name": "Exit Exam", "year": 2019, "description": "Part 1", "audience": "medical", "free": 10 },
+        { "file": "2023-part-1.docx", "category": "exit", "name": "Exit Exam", "year": 2023, "description": "Part 1", "audience": "medical", "free": 10 }
+    ]
+}

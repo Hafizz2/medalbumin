@@ -10,10 +10,12 @@ import type { NotificationSettings } from '../api/types';
 import { Button } from '../components/Button';
 import { Icon } from '../components/Icon';
 import { ErrorState, Header, Screen, Skeleton } from '../components/Screen';
+import { TelegramConnectCard } from '../components/TelegramConnectCard';
 import { Text } from '../components/Text';
 import { Card, Chip, ChipRow, IconTile, Switch } from '../components/ui';
 import { notificationLook } from '../lib/notificationLook';
 import { notifications, permissionState, PermissionState, requestPermission } from '../lib/notifications';
+import { useSettings } from '../store/settings';
 import { useTheme } from '../theme';
 
 type Cat = keyof NotificationSettings['categories'];
@@ -28,6 +30,9 @@ export default function NotificationSettingsScreen() {
   const [perm, setPerm] = useState<PermissionState>('undetermined');
   const [showIosTime, setShowIosTime] = useState(false);
   const [testing, setTesting] = useState(false);
+  // The daily reminder is planned on this phone (src/lib/reminders.ts), not sent by the server.
+  const reminders = useSettings((st) => st.reminders);
+  const setReminders = useSettings((st) => st.setReminders);
 
   useFocusEffect(
     useCallback(() => {
@@ -53,11 +58,19 @@ export default function NotificationSettingsScreen() {
     return d;
   };
   const fmtTime = (hhmm: string) => timeAsDate(hhmm).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' });
-  const setTime = (d?: Date) => d && save({ reminder_time: `${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}` });
+  const setTime = (d?: Date) => d && setReminders({ time: `${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}` });
+  const toggleReminder = async (on: boolean) => {
+    if (on && perm !== 'granted') {
+      const p = perm === 'denied' ? perm : await requestPermission();
+      setPerm(p);
+      if (p === 'denied') return Linking.openSettings();
+      if (p !== 'granted') return;
+    }
+    setReminders({ enabled: on });
+  };
 
   const pickTime = () => {
-    if (!s) return;
-    if (Platform.OS === 'android') DateTimePickerAndroid.open({ value: timeAsDate(s.reminder_time), mode: 'time', onChange: (_, d) => setTime(d) });
+    if (Platform.OS === 'android') DateTimePickerAndroid.open({ value: timeAsDate(reminders.time), mode: 'time', onChange: (_, d) => setTime(d) });
     else setShowIosTime((v) => !v);
   };
 
@@ -94,7 +107,7 @@ export default function NotificationSettingsScreen() {
       if (p !== 'granted') return;
     }
     await N.scheduleNotificationAsync({
-      content: { title: t('notif_msg.streak_title', 'Streak at risk'), body: t('notif_msg.streak_body', 'Answer 10 questions before midnight to keep your {days}-day streak.', { days: 7 }), data: { route: 'QuizBuilder', type: 'streak', category: 'reminders' } },
+      content: { title: t('notif_msg.streak_title', 'Keep your streak alive 🔥'), body: t('notif_msg.streak_body', '10 questions before midnight keeps your {days}-day streak going.', { days: 7 }), data: { route: 'QuizBuilder', type: 'streak', category: 'reminders' } },
       trigger: { type: N.SchedulableTriggerInputTypes.TIME_INTERVAL, seconds: 5, channelId: 'reminders' },
     });
     Alert.alert(t('notif.local_scheduled', 'Coming in 5 seconds'), t('notif.local_scheduled_body', 'Lock your phone or go to the home screen to see it.'));
@@ -149,23 +162,23 @@ export default function NotificationSettingsScreen() {
               <View style={{ flex: 1, gap: 2 }}>
                 <Text variant="bodyStrong">{t('profile.reminder', 'Daily study reminder')}</Text>
                 <Text variant="caption" muted>
-                  {t('nset.reminder_sub', 'Only if you haven’t studied yet that day')}
+                  {t('nset.reminder_sub_local', 'Only on days you haven’t studied yet, plus your exam countdown')}
                 </Text>
               </View>
-              <Switch value={s.daily_reminder} onChange={(v) => save({ daily_reminder: v })} label={t('profile.reminder', 'Daily study reminder')} />
+              <Switch value={reminders.enabled} onChange={toggleReminder} label={t('profile.reminder', 'Daily study reminder')} />
             </View>
-            {s.daily_reminder ? (
+            {reminders.enabled ? (
               <Pressable onPress={pickTime} accessibilityRole="button" style={{ flexDirection: 'row', alignItems: 'center', gap: 12, paddingHorizontal: 14, minHeight: 52, borderTopWidth: 1, borderTopColor: c.divider }}>
                 <Icon name="timer" size={18} color={c.teal} />
                 <Text variant="bodyMedium" style={{ flex: 1 }}>
                   {t('profile.reminder_time', 'Reminder time')}
                 </Text>
                 <Text variant="bodyStrong" color={c.teal}>
-                  {fmtTime(s.reminder_time)}
+                  {fmtTime(reminders.time)}
                 </Text>
               </Pressable>
             ) : null}
-            {Platform.OS === 'ios' && showIosTime ? <DateTimePicker value={timeAsDate(s.reminder_time)} mode="time" display="spinner" onChange={(_, d) => setTime(d)} /> : null}
+            {Platform.OS === 'ios' && showIosTime ? <DateTimePicker value={timeAsDate(reminders.time)} mode="time" display="spinner" onChange={(_, d) => setTime(d)} /> : null}
             <View style={{ padding: 14, gap: 10, borderTopWidth: 1, borderTopColor: c.divider }}>
               <View style={{ gap: 2 }}>
                 <Text variant="bodyStrong">{t('nset.goal', 'Daily goal')}</Text>
@@ -206,14 +219,16 @@ export default function NotificationSettingsScreen() {
               <IconTile icon="lock" bg={c.chip} ink={c.textSoft} size={36} iconSize={16} />
               <View style={{ flex: 1, gap: 2 }}>
                 <Text variant="bodyStrong" style={{ fontSize: 14 }}>
-                  {t('nset.account', 'Account & payments')}
+                  {t('nset.account_v2', 'Account')}
                 </Text>
                 <Text variant="caption" muted>
-                  {t('nset.account_sub', 'Always on — payment approvals, plan status and security')}
+                  {t('nset.account_sub_v2', 'Always on — access status and security')}
                 </Text>
               </View>
             </View>
           </Card>
+
+          <TelegramConnectCard />
 
           <Text variant="label" muted>
             {t('nset.test', 'Test')}

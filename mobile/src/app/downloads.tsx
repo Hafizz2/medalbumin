@@ -1,3 +1,4 @@
+import { audienceQuery, useSettings } from '../store/settings';
 import { useQuery } from '@tanstack/react-query';
 import { useRouter } from 'expo-router';
 import { useState } from 'react';
@@ -29,7 +30,10 @@ export default function Downloads() {
   const [busy, setBusy] = useState<Record<number, boolean>>({});
   const [syncing, setSyncing] = useState(false);
 
-  const q = useQuery({ queryKey: ['offline-packs'], queryFn: () => api<{ data: PackInfo[] }>('/offline/packs'), enabled: !isGuest });
+  const audience = useSettings((s) => s.audience);
+  const grade = useSettings((s) => s.grade);
+  const qs = audienceQuery(audience, grade);
+  const q = useQuery({ queryKey: ['offline-packs', audience ?? 'all', grade ?? 0], queryFn: () => api<{ data: PackInfo[] }>(`/offline/packs${qs ? `?${qs}` : ''}`), enabled: !isGuest });
 
   const server = q.data?.data ?? [];
   const rows: (PackInfo & { local?: (typeof local)[number] })[] = server.length

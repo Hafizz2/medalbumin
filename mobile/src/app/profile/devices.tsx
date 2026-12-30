@@ -9,7 +9,7 @@ import { Badge, Card, Row } from '../../components/ui';
 import { fmtAgo } from '../../lib/format';
 import { useTheme } from '../../theme';
 
-/** Phones signed in to this account (limit 2). */
+/** Devices signed in to this account: 1 phone and 1 computer (web app). */
 export default function Devices() {
   const { t } = useTranslation();
   const { c } = useTheme();
@@ -25,7 +25,7 @@ export default function Devices() {
     <Screen onRefresh={() => q.refetch()}>
       <Header title={t('profile.devices', 'Devices')} />
       <Text variant="small" muted>
-        {t('devices.body', 'Your account works on up to {n} phones. Sign out a phone you no longer use.', { n: q.data?.limit ?? 2 })}
+        {t('devices.body_v1', 'Your account works on 1 phone and 1 computer. Sign out a device you no longer use.')}
       </Text>
       {!q.data ? (
         <Skeleton height={140} />

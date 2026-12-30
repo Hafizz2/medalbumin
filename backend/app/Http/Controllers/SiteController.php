@@ -11,7 +11,7 @@ use App\Models\University;
 use App\Models\User;
 use App\Models\Video;
 use App\Services\AccountDeletion;
-use App\Services\OtpService;
+use App\Services\EmailCodeService;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\Http\Response;
@@ -23,7 +23,7 @@ class SiteController extends Controller
 {
     public function home(): View
     {
-        $data = Cache::remember('site.home', now()->addMinutes(15), fn () => [
+        $data = Cache::remember('site.home.v2', now()->addMinutes(15), fn () => [
             'questions' => Question::query()->published()->count(),
             'papers' => Paper::query()->published()->count(),
             'notes' => Note::query()->published()->count(),
@@ -31,7 +31,7 @@ class SiteController extends Controller
             'students' => User::query()->students()->where('is_guest', false)->count(),
             'universities' => University::query()->whereHas('users')->count(),
             'departments' => Department::query()->active()->withCount(['questions' => fn ($q) => $q->published()])->get()
-                ->map(fn ($d) => ['name' => $d->name, 'icon' => $d->icon, 'bg' => $d->color_bg, 'ink' => $d->color_ink, 'questions' => $d->questions_count])->all(),
+                ->map(fn ($d) => ['name' => $d->name, 'icon' => $d->icon, 'bg' => $d->color_bg, 'ink' => $d->color_ink, 'questions' => $d->questions_count, 'audience' => $d->audience])->all(),
             'plans' => Plan::query()->active()->where('price', '>', 0)->get()
                 ->map(fn ($p) => ['name' => $p->name, 'note' => $p->note ?: $p->durationLabel(), 'badge' => $p->badge, 'price' => (float) $p->price])->all(),
             'years' => Paper::query()->published()->whereNotNull('year')->selectRaw('MIN(year) a, MAX(year) b')->first()?->only(['a', 'b']),
@@ -82,34 +82,41 @@ class SiteController extends Controller
 
     public function deleteAccount(Request $request): View
     {
-        return view('site.delete-account', ['phone' => $request->session()->get('delete.phone'), 'done' => session('deleted')]);
+        return view('site.delete-account', ['email' => $request->session()->get('delete.email'), 'done' => session('deleted')]);
     }
 
-    public function deleteAccountCode(Request $request, OtpService $otp): RedirectResponse
+    /** The account's own email gets a 6-digit code. Same answer whether or not the email has an account. */
+    public function deleteAccountCode(Request $request, EmailCodeService $codes): RedirectResponse
     {
-        $request->validate(['phone' => ['required', 'string', 'max:20']]);
-        $phone = OtpService::normalizePhone($request->input('phone'));
-        if (! $phone || ! User::query()->where('phone', $phone)->exists()) {
-            throw ValidationException::withMessages(['phone' => 'No MedAlbumin account uses this phone number.']);
+        $request->validate(['email' => ['required', 'email', 'max:190']]);
+        $email = EmailCodeService::normalize($request->input('email'));
+        $user = $this->deletableUser($email);
+        if ($user) {
+            $codes->send($email, 'delete', null, $user->name, $request->ip());
         }
-        $otp->send($phone, $request->ip());
-        $request->session()->put('delete.phone', $phone);
+        $request->session()->put('delete.email', $email);
 
-        return back()->with('status', 'We sent a 6-digit code by SMS.');
+        return back()->with('status', 'If an account uses '.EmailCodeService::mask($email).', we have emailed it a 6-digit code. Check your spam folder too.');
     }
 
-    public function deleteAccountConfirm(Request $request, OtpService $otp, AccountDeletion $deletion): RedirectResponse
+    public function deleteAccountConfirm(Request $request, EmailCodeService $codes, AccountDeletion $deletion): RedirectResponse
     {
         $request->validate(['code' => ['required', 'digits:6'], 'confirm' => ['accepted']], ['confirm.accepted' => 'Tick the box to confirm.']);
-        $phone = $request->session()->get('delete.phone') ?? throw ValidationException::withMessages(['code' => 'Start again by entering your phone number.']);
+        $email = $request->session()->get('delete.email') ?? throw ValidationException::withMessages(['code' => 'Start again by entering your email.']);
 
-        $code = $otp->verify($phone, $request->input('code'));
-        $user = User::query()->where('phone', $phone)->firstOrFail();
-        $otp->consume($code);
+        $row = $codes->verify($email, 'delete', $request->input('code'));
+        $user = $this->deletableUser($email) ?? throw ValidationException::withMessages(['code' => 'The code is not correct.']);
+        $codes->consume($row);
         $deletion->delete($user);
-        $request->session()->forget('delete.phone');
+        $request->session()->forget('delete.email');
 
         return redirect()->route('legal.delete-account')->with('deleted', true);
+    }
+
+    /** Student accounts only; staff accounts are removed by an admin. */
+    private function deletableUser(string $email): ?User
+    {
+        return User::query()->where('email', $email)->where('is_staff', false)->first();
     }
 
     public function sitemap(): Response

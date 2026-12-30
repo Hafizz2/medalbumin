@@ -10,6 +10,7 @@ import { Icon } from '../../components/Icon';
 import { ErrorState, Header, Screen, Skeleton } from '../../components/Screen';
 import { Text } from '../../components/Text';
 import { Card } from '../../components/ui';
+import { useModeChoice } from '../../components/quiz/ModeSheet';
 import { useQuizLauncher } from '../../hooks/useQuizLauncher';
 import { fmtAgo } from '../../lib/format';
 import { fonts, useTheme } from '../../theme';
@@ -24,6 +25,7 @@ export default function NoteDetail() {
   const config = useConfig();
   const save = useSaveMyNote();
   const { launch, starting } = useQuizLauncher();
+  const mode = useModeChoice(launch);
   const [locale, setLocale] = useState<string | null>(null);
   const [draft, setDraft] = useState('');
 
@@ -57,7 +59,7 @@ export default function NoteDetail() {
           <Button
             title={t('note.practise', 'Practise {name} questions', { name: n.subcategory.name })}
             loading={starting}
-            onPress={() => launch({ source: 'subcategory', subcategory_ids: [n.subcategory!.id], size: 20, title: n.subcategory!.name })}
+            onPress={() => mode.ask({ source: 'subcategory', subcategory_ids: [n.subcategory!.id], size: 20, title: n.subcategory!.name }, n.subcategory!.name, Math.min(n.subcategory!.questions, 20))}
             trailing={
               <Text variant="mono" style={{ fontSize: 13 }} color="#A9BBD8">
                 {n.subcategory.questions} Q
@@ -138,6 +140,7 @@ export default function NoteDetail() {
           </Card>
         </>
       )}
+      {mode.sheet}
     </Screen>
   );
 }

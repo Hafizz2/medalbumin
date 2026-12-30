@@ -1,48 +1,39 @@
 import { useRouter } from 'expo-router';
+import { useState } from 'react';
 import { Image, Pressable, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
-import { useHome } from '../../api/hooks';
+import { useDepartments, useFeatures, useHome } from '../../api/hooks';
+import { AnnouncementCarousel } from '../../components/home/AnnouncementCarousel';
+import { BigLink, DepartmentGrid, HomeTopBar } from '../../components/home/HomeParts';
+import { AccessCard } from '../../components/home/AccessCard';
+import { ReminderPrompt } from '../../components/home/ReminderPrompt';
+import { ReadinessCard, ReadyHeadline, StartCards, StatTiles } from '../../components/home/Dashboard';
+import { useQuizLauncher } from '../../hooks/useQuizLauncher';
+import { useSettings } from '../../store/settings';
 import { ActionGrid } from '../../components/ActionGrid';
 import { Brand } from '../../components/Brand';
 import { IconButton } from '../../components/Button';
-import { Icon, IconName } from '../../components/Icon';
+import { Icon } from '../../components/Icon';
 import { ErrorState, Screen, Skeleton } from '../../components/Screen';
 import { Text } from '../../components/Text';
-import { Card, IconTile, Ring, SectionTitle } from '../../components/ui';
-import { fmtMinutes, fmtNumber } from '../../lib/format';
+import { Card, IconTile, SectionTitle } from '../../components/ui';
+import { fmtMinutes } from '../../lib/format';
 import { useQuickActions } from '../../hooks/useQuickActions';
 import { useAuth } from '../../store/auth';
 import { fonts, TAB_BAR_SPACE, useTheme } from '../../theme';
 
-/** 02 · Home */
-export default function Home() {
+/** 02 · Home — medical students: readiness, exams & topics, past questions, notes. */
+function MedicalHome() {
   const { t } = useTranslation();
-  const { c, dark } = useTheme();
+  const { c } = useTheme();
   const router = useRouter();
   const home = useHome();
+  const departments = useDepartments();
+  const quiz = useQuizLauncher();
   const user = useAuth((s) => s.user);
   const h = home.data;
 
-  const greeting = h
-    ? {
-        morning: t('home.good_morning', 'Good morning, {name}', { name: h.first_name ?? '' }),
-        afternoon: t('home.good_afternoon', 'Good afternoon, {name}', { name: h.first_name ?? '' }),
-        evening: t('home.good_evening', 'Good evening, {name}', { name: h.first_name ?? '' }),
-      }[h.greeting].replace(/,\s*$/, '')
-    : '';
-
-  const statusText = h
-    ? { on_track: t('home.on_track', 'On track'), needs_work: t('home.needs_focus', 'Needs focus'), getting_started: t('home.getting_started', 'Getting started') }[h.readiness.status]
-    : '';
-  const weak = h?.readiness.weak_areas ?? [];
-  const advice = !h
-    ? ''
-    : h.readiness.status === 'getting_started'
-      ? t('home.advice_start', 'Answer a few questions to see where you stand.')
-      : weak.length
-        ? t('home.advice_focus', 'Focus on {areas} next.', { areas: weak.join(t('common.and_join', ' and ')) })
-        : t('home.advice_keep', 'You’re improving. Keep going!');
-
+  const features = useFeatures();
   const tiles = useQuickActions(h?.counts).slice(0, 6);
 
   const exam = h?.next_exam;
@@ -50,23 +41,10 @@ export default function Home() {
 
   return (
     <Screen onRefresh={() => home.refetch()} bottomInset={TAB_BAR_SPACE} contentStyle={{ gap: 10 }}>
-      <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
-        <Brand size={40} onDark={dark} />
-        <View style={{ flexDirection: 'row', gap: 6, alignItems: 'center' }}>
-          <IconButton icon="bell" label={t('home.notifications', 'Notifications')} onPress={() => router.push('/notifications')} badge={!!h?.unread_notifications} />
-          <Pressable accessibilityRole="button" accessibilityLabel={t('tabs.profile', 'Profile')} onPress={() => router.push('/(tabs)/profile')}>
-            {h?.avatar_url ? (
-              <Image source={{ uri: h.avatar_url }} style={{ width: 40, height: 40, borderRadius: 20 }} />
-            ) : (
-              <View style={{ width: 40, height: 40, borderRadius: 20, backgroundColor: c.skyBg, alignItems: 'center', justifyContent: 'center' }}>
-                <Text style={{ fontFamily: fonts.bodySemibold, fontSize: 14 }} color={c.teal}>
-                  {h?.initials ?? user?.initials ?? ''}
-                </Text>
-              </View>
-            )}
-          </Pressable>
-        </View>
-      </View>
+      <HomeTopBar unread={!!h?.unread_notifications} avatarUrl={h?.avatar_url} initials={h?.initials} />
+      <AnnouncementCarousel />
+      <AccessCard />
+      <ReminderPrompt />
 
       {home.isError && !h ? (
         <ErrorState error={home.error} onRetry={() => home.refetch()} />
@@ -79,73 +57,18 @@ export default function Home() {
         </>
       ) : (
         <>
-          <View style={{ gap: 2 }}>
-            <Text variant="h1" style={{ fontSize: 24 }}>
-              {greeting}
-            </Text>
-            <Text variant="small" muted>
-              {t('home.subtitle', 'Your goal is within reach. Keep going!')}
-            </Text>
-          </View>
+          <ReadyHeadline h={h} />
 
-          {user?.is_guest ? (
-            <Card tone="teal" onPress={() => router.push('/sign-in?mode=signup')} style={{ padding: 14, flexDirection: 'row', alignItems: 'center', gap: 12 }}>
-              <Icon name="sparkle" size={20} color={c.teal} />
-              <Text variant="smallStrong" style={{ flex: 1 }} color={c.tealInk}>
-                {t('home.guest_banner', '{count} free questions left. Create a free account to save your progress.', { count: user.free_questions_left ?? 0 })}
-              </Text>
-              <Icon name="chevronRight" size={18} color={c.tealInk} />
-            </Card>
-          ) : null}
 
-          {/* Exam readiness */}
-          <View style={{ backgroundColor: '#062A5E', borderRadius: 24, paddingVertical: 15, paddingHorizontal: 16, gap: 11 }}>
-            <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
-              <Text variant="smallStrong" color="#C5D3EA">
-                {t('home.readiness', 'Exam readiness')}
-              </Text>
-              <View style={{ backgroundColor: '#12407F', borderRadius: 99, paddingHorizontal: 10, paddingVertical: 5 }}>
-                <Text style={{ fontFamily: fonts.bodyMedium, fontSize: 12 }} color="#A3E4E8">
-                  {h.readiness.days_to_exam !== null
-                    ? t('home.exam_in_days', '{exam} · {days} days', { exam: h.readiness.exam_label, days: h.readiness.days_to_exam })
-                    : h.readiness.exam_label}
-                </Text>
-              </View>
-            </View>
-            <View style={{ flexDirection: 'row', alignItems: 'center', gap: 18 }}>
-              <Ring value={h.readiness.score} size={74} color={c.accent} track="#1B4A8A" label={`${h.readiness.score}%`} />
-              <View style={{ flex: 1, gap: 5 }}>
-                <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
-                  <Text style={{ fontFamily: fonts.display, fontSize: 20 }} color={c.accent}>
-                    {statusText}
-                  </Text>
-                  {h.readiness.status === 'on_track' ? <Icon name="arrowUpRight" size={16} color={c.accent} strokeWidth={2.4} /> : null}
-                </View>
-                <Text variant="small" color="#A9BBD8">
-                  {advice}
-                </Text>
-              </View>
-            </View>
-            <View style={{ flexDirection: 'row', paddingTop: 10, borderTopWidth: 1, borderTopColor: '#1B4A8A' }}>
-              {[
-                { icon: 'check2' as IconName, v: fmtNumber(h.stats.answered), l: t('home.answered', 'answered'), ink: '#FFFFFF' },
-                { icon: 'target' as IconName, v: `${h.stats.accuracy}%`, l: t('home.accuracy', 'accuracy'), ink: '#FFFFFF' },
-                { icon: 'flame' as IconName, v: t('home.days', '{count} days', { count: h.stats.streak }), l: t('home.streak', 'streak'), ink: '#FBBF77' },
-              ].map((s) => (
-                <View key={s.l} style={{ flex: 1, gap: 3 }}>
-                  <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
-                    <Icon name={s.icon} size={14} color={s.ink} strokeWidth={2} />
-                    <Text variant="monoLarge" color={s.ink}>
-                      {s.v}
-                    </Text>
-                  </View>
-                  <Text style={{ fontSize: 11 }} color="#94A6C4">
-                    {s.l}
-                  </Text>
-                </View>
-              ))}
-            </View>
-          </View>
+          <ReadinessCard h={h} />
+          <StatTiles h={h} />
+          <StartCards
+            onResume={() => router.push('/papers')}
+            starting={quiz.starting}
+            onChallenge={() =>
+              quiz.launch({ source: 'builder', mode: 'practice', size: 20, pools: ['unused', 'wrong'], department_ids: departments.data?.data.map((d) => d.id), title: t('dash.challenge', 'Daily challenge') })
+            }
+          />
 
           {/* Study plan */}
           <Pressable
@@ -165,8 +88,23 @@ export default function Home() {
             <Icon name="chevronRight" size={18} color={c.text} strokeWidth={2} />
           </Pressable>
 
-          <SectionTitle title={t('home.quick_actions', 'Quick actions')} action={t('common.see_all', 'See all')} onAction={() => router.push('/actions')} />
-          <ActionGrid actions={tiles} />
+          <SectionTitle title={t('home.study_title', 'Study')} />
+          <View style={{ gap: 10 }}>
+            <BigLink icon="note" title={t('home.past_questions', 'Past questions')} sub={t('home.past_questions_sub', 'Real exam papers, 2018–2025')} bg={c.tealSoft} ink={c.teal} onPress={() => router.push('/papers')} />
+            <BigLink icon="book" title={t('home.exams_topics', 'Exams & topics')} sub={t('home.exams_topics_sub', 'Practise by subject and topic')} bg={c.skyBg} ink={c.sky} onPress={() => router.push('/(tabs)/study')} />
+            <BigLink icon="question" title={t('home.practice', 'Practice')} sub={t('home.practice_quiz_sub', 'Build a quiz from any subjects')} bg={c.plumBg} ink={c.plum} onPress={() => router.push('/quiz/builder')} />
+            <BigLink icon="cards" title={t('home.notes_title', 'Notes')} sub={t('home.notes_sub', 'Organised notes by subject')} bg={c.sandBg} ink={c.sand} onPress={() => router.push('/(tabs)/notes')} />
+            {features.match ? (
+              <BigLink icon="pin" title={t('home.match_title', 'Residency match')} sub={t('home.match_sub_long', 'See your chances per specialty and university')} bg={c.skyBg} ink={c.sky} onPress={() => router.push('/match')} />
+            ) : null}
+          </View>
+
+          {features.quick_actions ? (
+            <>
+              <SectionTitle title={t('home.quick_actions', 'Quick actions')} action={t('common.see_all', 'See all')} onAction={() => router.push('/actions')} />
+              <ActionGrid actions={tiles} />
+            </>
+          ) : null}
 
           {exam && examDate ? (
             <Card onPress={() => router.push('/mock')} style={{ paddingVertical: 9, paddingHorizontal: 14, flexDirection: 'row', alignItems: 'center', gap: 12, borderRadius: 18 }}>
@@ -193,4 +131,127 @@ export default function Home() {
       )}
     </Screen>
   );
+}
+
+/** Residents / specialists: a department grid; each department has its own notes, questions and videos. */
+function ResidentHome() {
+  const { t } = useTranslation();
+  const { c } = useTheme();
+  const features = useFeatures();
+  const router = useRouter();
+  const home = useHome();
+  const departments = useDepartments();
+  const h = home.data;
+
+  return (
+    <Screen onRefresh={async () => void (await Promise.all([home.refetch(), departments.refetch()]))} bottomInset={TAB_BAR_SPACE} contentStyle={{ gap: 14 }}>
+      <HomeTopBar unread={!!h?.unread_notifications} avatarUrl={h?.avatar_url} initials={h?.initials} />
+      <AnnouncementCarousel />
+      <AccessCard />
+      <ReminderPrompt />
+      {features.match ? (
+        <BigLink icon="pin" title={t('home.match_title', 'Residency match')} sub={t('home.match_sub_long', 'See your chances per specialty and university')} bg={c.skyBg} ink={c.sky} onPress={() => router.push('/match')} />
+      ) : null}
+      <View style={{ gap: 2 }}>
+        <Text variant="h1" style={{ fontSize: 24 }}>
+          {t('resident.title', 'Departments')}
+        </Text>
+        <Text variant="small" muted>
+          {t('resident.subtitle', 'Pick a department for its notes, questions and resources.')}
+        </Text>
+      </View>
+      {departments.isError && !departments.data ? (
+        <ErrorState error={departments.error} onRetry={() => departments.refetch()} />
+      ) : (
+        <DepartmentGrid items={departments.data?.data} loading={departments.isLoading} onOpen={(d) => router.push(`/department/${d.id}`)} />
+      )}
+    </Screen>
+  );
+}
+
+/** High school: pick a grade, then Notes or Questions, then a subject. */
+function HighSchoolHome() {
+  const { t } = useTranslation();
+  const { c } = useTheme();
+  const router = useRouter();
+  const home = useHome();
+  const grade = useSettings((s) => s.grade);
+  const setGrade = useSettings((s) => s.setGrade);
+  const [mode, setMode] = useState<'notes' | 'questions'>('questions');
+  const subjects = useDepartments();
+  const h = home.data;
+
+  return (
+    <Screen onRefresh={async () => void (await Promise.all([home.refetch(), subjects.refetch()]))} bottomInset={TAB_BAR_SPACE} contentStyle={{ gap: 14 }}>
+      <HomeTopBar unread={!!h?.unread_notifications} avatarUrl={h?.avatar_url} initials={h?.initials} />
+      <AnnouncementCarousel />
+      <AccessCard />
+      <ReminderPrompt />
+      <View style={{ gap: 2 }}>
+        <Text variant="h1" style={{ fontSize: 24 }}>
+          {grade ? t('highschool.title', 'Grade {grade}', { grade }) : t('highschool.pick_grade', 'Which grade are you in?')}
+        </Text>
+        <Text variant="small" muted>
+          {t('highschool.subtitle', 'Notes and exam questions for every subject.')}
+        </Text>
+      </View>
+
+      <View style={{ flexDirection: 'row', gap: 8 }} accessibilityRole="radiogroup" accessibilityLabel={t('highschool.grade', 'Grade')}>
+        {[9, 10, 11, 12].map((g) => {
+          const on = g === grade;
+          return (
+            <Pressable
+              key={g}
+              accessibilityRole="radio"
+              accessibilityState={{ checked: on }}
+              accessibilityLabel={t('highschool.title', 'Grade {grade}', { grade: g })}
+              onPress={() => setGrade(g)}
+              style={{ flex: 1, height: 56, borderRadius: 16, alignItems: 'center', justifyContent: 'center', backgroundColor: on ? c.navy : c.card, borderWidth: 1, borderColor: on ? c.navy : c.line }}
+            >
+              <Text style={{ fontFamily: fonts.displayBold, fontSize: 20 }} color={on ? c.onNavy : c.text}>
+                {g}
+              </Text>
+            </Pressable>
+          );
+        })}
+      </View>
+
+      {grade ? (
+        <>
+          <View style={{ flexDirection: 'row', backgroundColor: c.chip, borderRadius: 14, padding: 4 }} accessibilityRole="tablist">
+            {(['questions', 'notes'] as const).map((m) => (
+              <Pressable
+                key={m}
+                onPress={() => setMode(m)}
+                accessibilityRole="tab"
+                accessibilityState={{ selected: mode === m }}
+                style={{ flex: 1, height: 42, borderRadius: 11, flexDirection: 'row', gap: 6, alignItems: 'center', justifyContent: 'center', backgroundColor: mode === m ? c.card : 'transparent' }}
+              >
+                <Icon name={m === 'notes' ? 'note' : 'question'} size={16} color={mode === m ? c.text : c.textSoft} />
+                <Text style={{ fontFamily: mode === m ? fonts.bodySemibold : fonts.bodyMedium, fontSize: 14 }} color={mode === m ? c.text : c.textSoft}>
+                  {m === 'notes' ? t('highschool.notes', 'Notes') : t('highschool.questions', 'Questions')}
+                </Text>
+              </Pressable>
+            ))}
+          </View>
+          {subjects.isError && !subjects.data ? (
+            <ErrorState error={subjects.error} onRetry={() => subjects.refetch()} />
+          ) : (
+            <DepartmentGrid
+              items={subjects.data?.data}
+              loading={subjects.isLoading}
+              onOpen={(d) => (mode === 'notes' ? router.push(`/notes-list?department=${d.id}&title=${encodeURIComponent(d.name)}`) : router.push(`/department/${d.id}`))}
+            />
+          )}
+        </>
+      ) : null}
+    </Screen>
+  );
+}
+
+export default function Home() {
+  const audience = useSettings((s) => s.audience);
+  if (audience === 'resident') return <ResidentHome />;
+  if (audience === 'highschool') return <HighSchoolHome />;
+  return <MedicalHome />;
 }

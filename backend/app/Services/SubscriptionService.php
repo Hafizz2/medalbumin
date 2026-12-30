@@ -47,10 +47,7 @@ class SubscriptionService
             $sub = $this->grant($payment->user, $payment->plan, 'payment', $payment);
             $this->rewardReferral($payment->user);
 
-            $payment->user->notify(AppNotification::paymentApproved(
-                $payment->plan->name,
-                $sub->ends_at->format('j M Y'),
-            ));
+            $payment->user->notify(AppNotification::accessActive($sub->ends_at->format('j M Y')));
 
             return $sub;
         });
@@ -64,7 +61,7 @@ class SubscriptionService
             'reviewed_at' => now(),
             'reject_reason' => $reason,
         ]);
-        $payment->user->notify(AppNotification::paymentRejected($reason));
+        // No app notification: payment details stay out of the apps. The account page shows the reason.
     }
 
     /**
@@ -95,7 +92,7 @@ class SubscriptionService
     public function rewardReferral(User $user): void
     {
         $referral = Referral::query()->where('referred_id', $user->id)->where('status', 'joined')->first();
-        if (! $referral) {
+        if (! $referral || ! \App\Support\Features::on('referral_rewards')) {
             return;
         }
         $days = (int) Setting::get('referral_reward_days', 30);

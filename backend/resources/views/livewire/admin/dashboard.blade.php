@@ -5,9 +5,9 @@
             @php $h = (int) now()->format('G'); @endphp
             <h1 class="h-title">Good {{ $h < 12 ? 'morning' : ($h < 17 ? 'afternoon' : 'evening') }}, {{ explode(' ', auth()->user()->name ?? 'there')[0] }}</h1>
         </div>
-        <div class="flex flex-wrap items-center gap-2.5">
-            <div class="relative" x-data="{ open: true }" @click.outside="open = false">
-                <label class="h-11 min-w-[260px] rounded-[14px] bg-white border border-line flex items-center gap-2.5 px-3.5">
+        <div class="flex flex-wrap items-center gap-2.5 w-full sm:w-auto">
+            <div class="relative flex-1 sm:flex-none" x-data="{ open: true }" @click.outside="open = false">
+                <label class="h-11 min-w-0 sm:min-w-[260px] rounded-[14px] bg-white border border-line flex items-center gap-2.5 px-3.5">
                     <x-icon name="search" size="16" class="text-muted"/>
                     <span class="sr-only">Search</span>
                     <input type="search" wire:model.live.debounce.300ms="search" @focus="open = true" placeholder="Search users, questions, receipts" class="flex-1 border-0 outline-0 bg-transparent text-sm">
@@ -29,7 +29,7 @@
         </div>
     </header>
 
-    <section class="grid gap-3.5 grid-cols-[repeat(auto-fit,minmax(min(220px,100%),1fr))]">
+    <section class="grid gap-3.5 grid-cols-[repeat(auto-fit,minmax(min(160px,100%),1fr))]">
         @foreach ($kpis as [$label, $value, $delta, $dark])
             <div class="rounded-[22px] px-5 py-[18px] flex flex-col gap-1.5 {{ $dark ? 'bg-navy text-page' : 'bg-white border border-line' }}">
                 <span class="text-[13px] opacity-75">{{ $label }}</span>

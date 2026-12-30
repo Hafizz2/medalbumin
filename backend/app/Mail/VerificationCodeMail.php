@@ -21,9 +21,11 @@ class VerificationCodeMail extends Mailable
 
     public function envelope(): Envelope
     {
-        return new Envelope(subject: $this->purpose === 'reset'
-            ? "{$this->code} is your MedAlbumin password reset code"
-            : "{$this->code} is your MedAlbumin verification code");
+        return new Envelope(subject: match ($this->purpose) {
+            'reset' => "{$this->code} is your MedAlbumin password reset code",
+            'delete' => "{$this->code} is your code to delete your MedAlbumin account",
+            default => "{$this->code} is your MedAlbumin verification code",
+        });
     }
 
     public function content(): Content

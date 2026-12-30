@@ -1,12 +1,14 @@
 <div class="flex flex-col gap-[22px]">
     <header class="flex flex-wrap items-center justify-between gap-3.5">
         <div class="flex flex-col gap-1">
-            <span class="eyebrow">Manual receipts · online gateways · plans</span>
-            <h1 class="h-title">Payments</h1>
+            <span class="eyebrow">Students &amp; payments · new payments are reviewed in <a href="{{ route('admin.orders') }}" wire:navigate>Payment orders</a></span>
+            <h1 class="h-title">Plans</h1>
         </div>
-        <button type="button" class="btn btn-light" wire:click="export"><x-icon name="download" size="16"/>Export report</button>
+        @if ($hasLegacy)<button type="button" class="btn btn-light" wire:click="export"><x-icon name="download" size="16"/>Export report</button>@endif
     </header>
 
+    @if ($hasLegacy)
+    <h2 class="h-section -mb-2">Older payments <span class="text-sm font-sans font-medium text-muted">from the account page (Chapa and bank receipts)</span></h2>
     <section class="grid gap-3.5 grid-cols-[repeat(auto-fit,minmax(min(200px,100%),1fr))]">
         @foreach (['telebirr' => ['Telebirr', '#0E6FB8'], 'cbe_birr' => ['CBE Birr', '#6B2C91'], 'chapa' => ['Chapa', '#3F7F2A'], 'bank_transfer' => ['Bank receipts', '#475569']] as $key => [$name, $color])
             @php $g = $gateways[$key] ?? null; @endphp
@@ -41,7 +43,7 @@
             @empty
                 <p class="px-[18px] py-10 text-center text-sm text-muted border-t border-divider">Nothing here. 🎉</p>
             @endforelse
-            <div class="px-4 py-3">{{ $queue->links(data: ['scrollTo' => false]) }}</div>
+            <div class="px-4 py-3">{{ $queue->links('pagination.admin', ['scrollTo' => false]) }}</div>
         </section>
 
         <section class="card card-pad flex flex-col gap-4" aria-label="Receipt detail">
@@ -115,6 +117,7 @@
             @endif
         </section>
     </div>
+    @endif
 
     <section class="card overflow-hidden">
         <div class="flex items-center justify-between px-5 pt-4 pb-3">
