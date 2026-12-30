@@ -53,14 +53,20 @@ pick_php() {
 }
 PHP="$(pick_php)" || { echo "No PHP 8.2+ found. Set PHP_BIN=/path/to/php8.2 and rerun." >&2; exit 1; }
 
+# cPanel's PHP often has allow_url_fopen off, which Composer needs to download packages.
+COMPOSER_PHP=("$PHP" -d allow_url_fopen=On -d memory_limit=-1)
 if [[ -n "${COMPOSER_BIN:-}" ]]; then
-  COMPOSER=("$PHP" "$COMPOSER_BIN")
+  COMPOSER=("${COMPOSER_PHP[@]}" "$COMPOSER_BIN")
 elif command -v composer >/dev/null 2>&1; then
-  COMPOSER=("$PHP" "$(command -v composer)")
+  COMPOSER=("${COMPOSER_PHP[@]}" "$(command -v composer)")
 elif [[ -f "$HOME/composer.phar" ]]; then
-  COMPOSER=("$PHP" "$HOME/composer.phar")
+  COMPOSER=("${COMPOSER_PHP[@]}" "$HOME/composer.phar")
+elif [[ -f "$APP_DIR/composer.phar" ]]; then
+  COMPOSER=("${COMPOSER_PHP[@]}" "$APP_DIR/composer.phar")
 else
-  echo "Composer not found. Install it once: cd ~ && curl -sS https://getcomposer.org/installer | $PHP" >&2; exit 1
+  echo "Composer not found. Install it once:" >&2
+  echo "  cd ~ && curl -sS https://getcomposer.org/installer -o composer-setup.php && $PHP -d allow_url_fopen=On composer-setup.php && rm composer-setup.php" >&2
+  exit 1
 fi
 artisan() { (cd "$BACKEND" && "$PHP" artisan "$@"); }
 

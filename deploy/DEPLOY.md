@@ -19,8 +19,8 @@ The domain is hosted on a LiteSpeed shared-hosting account (yegara.com, nameserv
 Laravel's app code must live OUTSIDE the web root; only `public/` is served:
 
 ```
-~/medalbumin/            ← the whole backend/ folder (app, vendor, routes, …)
-~/public_html/           ← contents of backend/public (index.php edited to point at ~/medalbumin)
+~/app/                   ← the git checkout; the backend is ~/app/backend (app, vendor, routes, …)
+~/public_html/           ← contents of backend/public (index.php edited to point at ~/app/backend)
 ```
 
 `deploy.sh` uploads exactly that and rewrites `index.php` paths for you.
@@ -83,16 +83,16 @@ bash ~/app/deploy/server-update.sh
 
 Staff can also upload one file at a time in Admin → Question bank → Import questions.
 
-Add two cron jobs in cPanel → *Cron Jobs*:
+Add two cron jobs in cPanel → *Cron Jobs*. Use the PHP 8.2+ path that `server-update.sh` prints ("PHP: … (/path)"); `ls /opt/cpanel | grep php` lists them:
 
 ```
-* * * * *  cd ~/medalbumin && php artisan schedule:run >> /dev/null 2>&1
+* * * * *  cd ~/app/backend && /opt/cpanel/ea-php83/root/usr/bin/php artisan schedule:run >> /dev/null 2>&1
 ```
 
 The second one sends the queued email and push (payment links, approvals, rejections, admin alerts). It needs `QUEUE_CONNECTION=database` in `.env`:
 
 ```
-* * * * *  cd ~/medalbumin && php artisan queue:work --stop-when-empty --tries=3 --max-time=50 >> /dev/null 2>&1
+* * * * *  cd ~/app/backend && /opt/cpanel/ea-php83/root/usr/bin/php artisan queue:work --stop-when-empty --tries=3 --max-time=50 >> /dev/null 2>&1
 ```
 
 ## After the API is live
