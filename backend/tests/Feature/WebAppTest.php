@@ -101,7 +101,7 @@ class WebAppTest extends TestCase
 
         $dept = Department::query()->where('audience', 'medical')->whereHas('questions')->first();
         $this->get("/app/departments/{$dept->id}")->assertOk()->assertSee($dept->name);
-        $this->get('/app/papers')->assertOk()->assertSee('Starter practice paper');
+        $this->get('/app/papers')->assertOk()->assertSee('Mixed clinical practice');
         $this->get('/app/notes')->assertOk()->assertSee('Flashcards');
         // Flashcards, like the phone app: deck list, then a review session that can be rated.
         $this->get('/app/flashcards')->assertOk()->assertSee('Cards from my mistakes');

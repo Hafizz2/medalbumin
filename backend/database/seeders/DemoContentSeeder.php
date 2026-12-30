@@ -12,12 +12,11 @@ use App\Models\User;
 use Illuminate\Database\Seeder;
 
 /**
- * Starter content so the app can be tried end-to-end before the content team
- * imports the real question bank. Run once:
+ * Base practice content: a mixed clinical paper, an antidotes deck and a few notes.
  *   php artisan db:seed --class=DemoContentSeeder
- * Every item is marked "[Starter]" in the admin (paper description / deck title)
- * so editors can find, review and replace it. Medical content must still be
- * checked by the MedAlbumin medical team before launch.
+ * The larger library (every department and subject) is loaded by
+ * `php artisan medalbumin:import-content` from database/content/library.
+ * Medical content must still be checked by the MedAlbumin medical team before launch.
  */
 class DemoContentSeeder extends Seeder
 {
@@ -28,8 +27,8 @@ class DemoContentSeeder extends Seeder
         $this->authorId = User::query()->staff()->value('id');
 
         $paper = Paper::query()->firstOrCreate(
-            ['name' => 'Starter practice paper', 'category' => 'exit'],
-            ['year' => (int) date('Y'), 'description' => '[Starter] Mixed systems', 'is_premium' => false, 'status' => 'published'],
+            ['name' => 'Mixed clinical practice', 'category' => 'exit'],
+            ['year' => (int) date('Y'), 'description' => 'Questions across all major systems', 'is_premium' => false, 'status' => 'published'],
         );
 
         foreach ($this->questions() as $i => $q) {

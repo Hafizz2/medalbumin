@@ -19,7 +19,7 @@ class FlashcardController extends Controller
     public function decks(Request $request): JsonResponse
     {
         $user = $request->user();
-        $decks = FlashcardDeck::query()->availableTo($user)->with(['department', 'subcategory'])
+        $decks = FlashcardDeck::query()->availableTo($user)->forAudience($user)->with(['department', 'subcategory'])
             ->where('cards_count', '>', 0)->orderBy('sort')->get();
 
         $due = DB::table('flashcard_reviews as r')->join('flashcards as c', 'c.id', '=', 'r.flashcard_id')
@@ -55,7 +55,7 @@ class FlashcardController extends Controller
         $data = $request->validate(['deck_id' => ['nullable', 'integer'], 'new' => ['nullable', 'integer', 'between:0,50']]);
         $user = $request->user();
         $deckIds = FlashcardDeck::query()->availableTo($user)
-            ->when($data['deck_id'] ?? null, fn ($q, $id) => $q->whereKey($id))->pluck('id');
+            ->when($data['deck_id'] ?? null, fn ($q, $id) => $q->whereKey($id), fn ($q) => $q->forAudience($user))->pluck('id');
         abort_if(! empty($data['deck_id']) && $deckIds->isEmpty(), 404);
 
         $states = DB::table('flashcard_reviews')->where('user_id', $user->id)->get()->keyBy('flashcard_id');

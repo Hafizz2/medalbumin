@@ -1,0 +1,45 @@
+{
+  "audience": "resident",
+  "departments": [
+    {
+      "department": "Internal Medicine",
+      "decks": [
+        {
+          "title": "Classic ECG findings",
+          "sub": "Cardiology",
+          "cards": [
+            ["ST elevation in II, III, aVF", "Which territory and usual artery?", "Inferior MI: right coronary artery", "Check right-sided leads (V4R) for right ventricular involvement; avoid nitrates if the RV is involved."],
+            ["ST elevation in V1–V4", "Which territory and usual artery?", "Anterior MI: left anterior descending", "Reciprocal ST depression may appear in the inferior leads."],
+            ["Peaked T waves, wide QRS, flat P waves", "Which electrolyte problem?", "Hyperkalaemia", "Can progress to a sine-wave pattern and cardiac arrest; give IV calcium first."],
+            ["U waves, flat T waves, ST depression", "Which electrolyte problem?", "Hypokalaemia", "Replace potassium and check magnesium."],
+            ["Irregularly irregular rhythm, no P waves", "Rhythm?", "Atrial fibrillation", "Assess stroke risk with CHA₂DS₂-VASc and control rate or rhythm."],
+            ["Sawtooth flutter waves, rate about 150", "Rhythm?", "Atrial flutter with 2:1 block", "Atrial rate is about 300/min; think of it whenever the rate is fixed at 150."],
+            ["PR interval gets longer until a beat is dropped", "Which heart block?", "Second-degree, Mobitz type I (Wenckebach)", "Usually benign and at the AV node. Mobitz II (sudden dropped beats) needs pacing."],
+            ["P waves and QRS complexes unrelated", "Which heart block?", "Third-degree (complete) heart block", "Slow escape rhythm; usually needs pacing."],
+            ["Diffuse concave ST elevation with PR depression", "Diagnosis?", "Acute pericarditis", "Pain is pleuritic, better sitting forward; listen for a friction rub."],
+            ["S1Q3T3 with sinus tachycardia", "Which diagnosis should you think of?", "Pulmonary embolism", "Sinus tachycardia is the most common ECG finding in PE; S1Q3T3 is classic but uncommon."]
+          ]
+        }
+      ]
+    },
+    {
+      "department": "Surgery",
+      "decks": [
+        {
+          "title": "Surgical signs",
+          "sub": "General surgery",
+          "cards": [
+            ["Murphy's sign", "What does it suggest?", "Acute cholecystitis", "The patient stops breathing in when the examiner presses under the right costal margin."],
+            ["Rovsing's sign", "What does it suggest?", "Acute appendicitis", "Pressing the left iliac fossa causes pain in the right iliac fossa."],
+            ["Psoas sign", "What does it suggest?", "Retrocaecal appendicitis (or psoas irritation)", "Pain on extending the right hip."],
+            ["Cullen's and Grey Turner's signs", "What do they suggest?", "Retroperitoneal haemorrhage, such as severe pancreatitis", "Periumbilical (Cullen) or flank (Grey Turner) bruising."],
+            ["Charcot's triad", "What are the three features and the diagnosis?", "Fever, jaundice, right upper quadrant pain: ascending cholangitis", "Add confusion and shock for Reynolds' pentad. Needs antibiotics and biliary drainage."],
+            ["Trousseau's sign of malignancy", "What is it?", "Migratory thrombophlebitis", "Associated with pancreatic and other visceral cancers."],
+            ["Courvoisier's law", "What does it state?", "A palpable painless gallbladder with jaundice is unlikely to be due to stones", "Suggests obstruction from pancreatic head or distal bile duct cancer."],
+            ["Beck's triad", "What are the three features and the diagnosis?", "Hypotension, raised JVP, muffled heart sounds: cardiac tamponade", "Treated with pericardiocentesis or surgical drainage."]
+          ]
+        }
+      ]
+    }
+  ]
+}

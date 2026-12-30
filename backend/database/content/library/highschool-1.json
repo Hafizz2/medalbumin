@@ -1,0 +1,145 @@
+{
+  "audience": "highschool",
+  "departments": [
+    {
+      "department": "Mathematics", "grade": 9,
+      "questions": [
+        {"d": "easy", "q": "Which of the following numbers is irrational?", "o": ["√2", "0.75", "-3", "4/9"], "a": "A", "e": "√2 cannot be written as a ratio of two integers; its decimal never ends or repeats. 0.75 = 3/4, −3 = −3/1 and 4/9 are rational."},
+        {"d": "easy", "q": "If A = {1, 2, 3, 4} and B = {3, 4, 5}, what is A ∩ B?", "o": ["{3, 4}", "{1, 2, 3, 4, 5}", "{1, 2}", "{5}"], "a": "A", "e": "The intersection contains the elements found in both sets: 3 and 4."},
+        {"d": "easy", "q": "Solve for x: 3x − 7 = 11.", "o": ["6", "4/3", "18", "−6"], "a": "A", "e": "Add 7 to both sides: 3x = 18, then divide by 3: x = 6."},
+        {"d": "moderate", "q": "What is 0.272727… (repeating) written as a fraction in lowest terms?", "o": ["3/11", "27/100", "27/99", "1/4"], "a": "A", "e": "Let x = 0.2727…; then 100x = 27.2727…, so 99x = 27 and x = 27/99 = 3/11."},
+        {"d": "moderate", "q": "Simplify (2³ × 2⁵) ÷ 2⁴.", "o": ["16", "8", "32", "4"], "a": "A", "e": "Add exponents when multiplying and subtract when dividing: 2^(3+5−4) = 2⁴ = 16."},
+        {"d": "moderate", "q": "What is the solution set of |x − 2| < 3?", "o": ["−1 < x < 5", "x < 5", "x > −1", "x < −1 or x > 5"], "a": "A", "e": "|x − 2| < 3 means −3 < x − 2 < 3; add 2 throughout: −1 < x < 5."}
+      ],
+      "notes": [
+        {"title": "The real number system", "body": "<p>Numbers are grouped in sets that fit inside each other:</p><ul><li><strong>Natural numbers</strong> ℕ = {1, 2, 3, …}</li><li><strong>Integers</strong> ℤ = {…, −2, −1, 0, 1, 2, …}</li><li><strong>Rational numbers</strong> ℚ: any p/q with q ≠ 0. Their decimals end or repeat.</li><li><strong>Irrational numbers</strong>: decimals never end or repeat, such as √2, π.</li><li><strong>Real numbers</strong> ℝ = rational ∪ irrational.</li></ul><h3>Converting a repeating decimal</h3><p>For 0.4545…: let x = 0.4545…, then 100x = 45.4545…. Subtract: 99x = 45, so <mark>x = 45/99 = 5/11</mark>.</p><h3>Laws of exponents</h3><ul><li>aᵐ × aⁿ = aᵐ⁺ⁿ</li><li>aᵐ ÷ aⁿ = aᵐ⁻ⁿ</li><li>(aᵐ)ⁿ = aᵐⁿ</li><li>a⁰ = 1 (a ≠ 0), a⁻ⁿ = 1/aⁿ</li></ul>"}
+      ]
+    },
+    {
+      "department": "English", "grade": 9,
+      "questions": [
+        {"d": "easy", "q": "Choose the correct form: She ___ to school every day.", "o": ["goes", "go", "going", "gone"], "a": "A", "e": "With a third-person singular subject in the simple present, add -s/-es to the verb: she goes."},
+        {"d": "easy", "q": "Which word is a synonym of 'happy'?", "o": ["Joyful", "Angry", "Tired", "Afraid"], "a": "A", "e": "'Joyful' means feeling great happiness, so it has the same meaning."},
+        {"d": "easy", "q": "Choose the correct article: He is ___ honest man.", "o": ["an", "a", "the", "no article"], "a": "A", "e": "'Honest' begins with a vowel sound because the h is silent, so we use 'an'."},
+        {"d": "moderate", "q": "Which sentence is in the past continuous tense?", "o": ["They were playing football when it started to rain.", "They play football every Sunday.", "They have played football.", "They will play football tomorrow."], "a": "A", "e": "The past continuous is was/were + verb-ing and describes an action in progress in the past."},
+        {"d": "easy", "q": "What is the plural of 'child'?", "o": ["Children", "Childs", "Childes", "Childrens"], "a": "A", "e": "'Child' has an irregular plural: 'children'."},
+        {"d": "moderate", "q": "Choose the correct preposition: The book is ___ the table.", "o": ["on", "in", "at", "into"], "a": "A", "e": "We use 'on' for something resting on a surface."}
+      ],
+      "notes": [
+        {"title": "Present tenses at a glance", "body": "<table><thead><tr><th>Tense</th><th>Form</th><th>Use</th><th>Example</th></tr></thead><tbody><tr><td>Simple present</td><td>verb / verb + s</td><td>Habits, facts</td><td>Water boils at 100 °C.</td></tr><tr><td>Present continuous</td><td>am/is/are + verb-ing</td><td>Happening now</td><td>She is reading.</td></tr><tr><td>Present perfect</td><td>have/has + past participle</td><td>Past action linked to now</td><td>I have finished my homework.</td></tr></tbody></table><p><mark>Remember the -s</mark> after he, she and it in the simple present: <em>He plays</em>, not <em>He play</em>.</p><p>Time words help: <em>always, usually, every day</em> → simple present; <em>now, at the moment</em> → present continuous; <em>already, yet, since, for</em> → present perfect.</p>"}
+      ]
+    },
+    {
+      "department": "Biology", "grade": 9,
+      "questions": [
+        {"d": "easy", "q": "Which organelle is known as the powerhouse of the cell?", "o": ["Mitochondrion", "Nucleus", "Ribosome", "Golgi apparatus"], "a": "A", "e": "Mitochondria carry out aerobic respiration and release most of the cell's energy as ATP."},
+        {"d": "easy", "q": "Which structure is found in plant cells but not in animal cells?", "o": ["Cell wall", "Cell membrane", "Cytoplasm", "Nucleus"], "a": "A", "e": "Plant cells have a cellulose cell wall, chloroplasts and usually a large central vacuole. Animal cells do not have a cell wall."},
+        {"d": "easy", "q": "Which is NOT a characteristic of living things?", "o": ["Being made of metal", "Growth", "Reproduction", "Response to stimuli"], "a": "A", "e": "Living things move, respire, are sensitive, grow, reproduce, excrete and need nutrition."},
+        {"d": "moderate", "q": "Which food test uses iodine solution, which turns blue-black?", "o": ["Starch", "Protein", "Fat", "Glucose"], "a": "A", "e": "Iodine turns blue-black with starch. Benedict's solution tests for reducing sugars, biuret for protein and ethanol (emulsion test) for fats."},
+        {"d": "moderate", "q": "Lack of which vitamin causes scurvy?", "o": ["Vitamin C", "Vitamin A", "Vitamin D", "Vitamin K"], "a": "A", "e": "Vitamin C is needed for collagen; deficiency causes bleeding gums and poor wound healing. Fresh fruits and vegetables are good sources."},
+        {"d": "easy", "q": "Which instrument is used to see cells that are too small for the naked eye?", "o": ["Microscope", "Telescope", "Thermometer", "Barometer"], "a": "A", "e": "A light microscope magnifies cells many times. Electron microscopes show even smaller structures."}
+      ],
+      "notes": [
+        {"title": "Plant and animal cells", "body": "<table><thead><tr><th>Part</th><th>Job</th><th>Plant</th><th>Animal</th></tr></thead><tbody><tr><td>Nucleus</td><td>Controls the cell, holds DNA</td><td>✓</td><td>✓</td></tr><tr><td>Cell membrane</td><td>Controls what enters and leaves</td><td>✓</td><td>✓</td></tr><tr><td>Cytoplasm</td><td>Where most reactions happen</td><td>✓</td><td>✓</td></tr><tr><td>Mitochondria</td><td>Respiration, releases energy</td><td>✓</td><td>✓</td></tr><tr><td>Cell wall</td><td>Support, made of cellulose</td><td>✓</td><td>✗</td></tr><tr><td>Chloroplasts</td><td>Photosynthesis</td><td>✓</td><td>✗</td></tr><tr><td>Large vacuole</td><td>Stores cell sap, keeps the cell firm</td><td>✓</td><td>small or none</td></tr></tbody></table><p><mark>Cells → tissues → organs → organ systems → organism.</mark></p>"}
+      ]
+    },
+    {
+      "department": "Chemistry", "grade": 9,
+      "questions": [
+        {"d": "easy", "q": "Which particle in an atom has a negative charge?", "o": ["Electron", "Proton", "Neutron", "Nucleus"], "a": "A", "e": "Electrons are negative, protons are positive and neutrons are neutral. Protons and neutrons make up the nucleus."},
+        {"d": "easy", "q": "The atomic number of an element equals the number of:", "o": ["Protons", "Neutrons", "Protons plus neutrons", "Electron shells"], "a": "A", "e": "The atomic number (Z) is the number of protons. The mass number is protons plus neutrons."},
+        {"d": "moderate", "q": "What is the electron configuration of sodium (atomic number 11)?", "o": ["2, 8, 1", "2, 9", "2, 8, 2", "8, 2, 1"], "a": "A", "e": "Shells fill 2, then 8, then the rest: 2, 8, 1. The single outer electron makes sodium a reactive group 1 metal."},
+        {"d": "moderate", "q": "Which type of bond forms when electrons are transferred from a metal to a non-metal?", "o": ["Ionic bond", "Covalent bond", "Metallic bond", "Hydrogen bond"], "a": "A", "e": "The metal loses electrons to become a positive ion and the non-metal gains them to become a negative ion, as in NaCl."},
+        {"d": "easy", "q": "Atoms of the same element with different numbers of neutrons are called:", "o": ["Isotopes", "Ions", "Isomers", "Molecules"], "a": "A", "e": "Isotopes, such as carbon-12 and carbon-14, have the same proton number but different mass numbers."},
+        {"d": "moderate", "q": "Which group of the periodic table contains the noble gases?", "o": ["Group 18 (VIII A)", "Group 1", "Group 2", "Group 17"], "a": "A", "e": "Noble gases (He, Ne, Ar…) have full outer shells and are very unreactive. Group 17 contains the halogens."}
+      ],
+      "notes": [
+        {"title": "Atomic structure basics", "body": "<table><thead><tr><th>Particle</th><th>Charge</th><th>Relative mass</th><th>Where</th></tr></thead><tbody><tr><td>Proton</td><td>+1</td><td>1</td><td>Nucleus</td></tr><tr><td>Neutron</td><td>0</td><td>1</td><td>Nucleus</td></tr><tr><td>Electron</td><td>−1</td><td>1/1840</td><td>Shells</td></tr></tbody></table><ul><li><strong>Atomic number (Z)</strong> = protons</li><li><strong>Mass number (A)</strong> = protons + neutrons</li><li>Neutrons = A − Z</li><li>In a neutral atom, electrons = protons</li></ul><p>Example: <mark>²³₁₁Na has 11 protons, 12 neutrons and 11 electrons</mark> arranged 2, 8, 1.</p>"}
+      ]
+    },
+    {
+      "department": "Physics", "grade": 9,
+      "questions": [
+        {"d": "easy", "q": "What is the SI unit of force?", "o": ["Newton", "Joule", "Watt", "Pascal"], "a": "A", "e": "1 newton is the force that gives a 1 kg mass an acceleration of 1 m/s². Joule is energy, watt is power and pascal is pressure."},
+        {"d": "easy", "q": "Which of these is a vector quantity?", "o": ["Velocity", "Speed", "Mass", "Time"], "a": "A", "e": "Vectors have size and direction. Velocity, displacement, force and acceleration are vectors; speed, mass and time are scalars."},
+        {"d": "moderate", "q": "A car accelerates from rest to 20 m/s in 5 s. What is its acceleration?", "o": ["4 m/s²", "100 m/s²", "0.25 m/s²", "25 m/s²"], "a": "A", "e": "a = (v − u) / t = (20 − 0) / 5 = 4 m/s²."},
+        {"d": "moderate", "q": "A 2 kg ball is lifted 5 m. How much potential energy does it gain? (g = 10 m/s²)", "o": ["100 J", "10 J", "50 J", "25 J"], "a": "A", "e": "PE = mgh = 2 × 10 × 5 = 100 J."},
+        {"d": "easy", "q": "Newton's first law of motion is also called the law of:", "o": ["Inertia", "Acceleration", "Action and reaction", "Gravitation"], "a": "A", "e": "An object stays at rest or moves at constant velocity unless a net force acts on it."},
+        {"d": "moderate", "q": "A person walks 3 m east then 4 m north. What is the size of the displacement?", "o": ["5 m", "7 m", "1 m", "12 m"], "a": "A", "e": "Use Pythagoras: √(3² + 4²) = √25 = 5 m. The distance walked is 7 m."}
+      ],
+      "notes": [
+        {"title": "Equations of motion", "body": "<p>For motion in a straight line with <strong>constant acceleration</strong>:</p><ul><li>v = u + at</li><li>s = ut + ½at²</li><li>v² = u² + 2as</li><li>s = ½(u + v)t</li></ul><p>where u = initial velocity, v = final velocity, a = acceleration, t = time, s = displacement.</p><h3>Newton's laws</h3><ol><li>Inertia: no net force → no change in velocity</li><li><mark>F = ma</mark></li><li>Every action has an equal and opposite reaction</li></ol><p>Weight W = mg, where g ≈ 9.8 m/s² (often rounded to 10).</p>"}
+      ]
+    },
+    {
+      "department": "Mathematics", "grade": 10,
+      "questions": [
+        {"d": "easy", "q": "What is the degree of the polynomial 4x³ − 2x² + 7?", "o": ["3", "2", "4", "7"], "a": "A", "e": "The degree is the highest power of x with a non-zero coefficient: 3."},
+        {"d": "moderate", "q": "What is the remainder when x³ − 2x + 5 is divided by (x − 1)?", "o": ["4", "5", "2", "0"], "a": "A", "e": "By the remainder theorem, the remainder is f(1) = 1 − 2 + 5 = 4."},
+        {"d": "easy", "q": "What is log₂ 32?", "o": ["5", "16", "4", "6"], "a": "A", "e": "2⁵ = 32, so log₂ 32 = 5."},
+        {"d": "moderate", "q": "Solve 3^(x+1) = 81.", "o": ["x = 3", "x = 4", "x = 27", "x = 2"], "a": "A", "e": "81 = 3⁴, so x + 1 = 4 and x = 3."},
+        {"d": "easy", "q": "What is sin 30°?", "o": ["1/2", "√3/2", "1", "√2/2"], "a": "A", "e": "sin 30° = 1/2, cos 30° = √3/2 and tan 30° = 1/√3."},
+        {"d": "moderate", "q": "What are the roots of x² − 5x + 6 = 0?", "o": ["2 and 3", "−2 and −3", "1 and 6", "−1 and 6"], "a": "A", "e": "Factor: (x − 2)(x − 3) = 0, so x = 2 or x = 3. Check: sum 5, product 6."}
+      ],
+      "notes": [
+        {"title": "Logarithms in one page", "body": "<p><mark>log_b x = y means bʸ = x</mark> (b &gt; 0, b ≠ 1, x &gt; 0).</p><h3>Laws</h3><ul><li>log_b (MN) = log_b M + log_b N</li><li>log_b (M/N) = log_b M − log_b N</li><li>log_b (Mᵏ) = k log_b M</li><li>log_b 1 = 0, log_b b = 1</li><li>Change of base: log_b x = log x / log b</li></ul><h3>Example</h3><p>Solve 2ˣ = 10: take logs, x log 2 = log 10 = 1, so x = 1 / log 2 ≈ 3.32.</p>"}
+      ]
+    },
+    {
+      "department": "English", "grade": 10,
+      "questions": [
+        {"d": "moderate", "q": "Change to passive voice: 'The teacher marked the papers.'", "o": ["The papers were marked by the teacher.", "The papers are marked by the teacher.", "The teacher was marked by the papers.", "The papers have marked the teacher."], "a": "A", "e": "Passive = object + be (in the same tense) + past participle + by + agent. Past simple 'marked' → 'were marked'."},
+        {"d": "moderate", "q": "Choose the correct conditional: If it rains tomorrow, we ___ at home.", "o": ["will stay", "would stay", "stayed", "would have stayed"], "a": "A", "e": "The first conditional (real future possibility) uses if + present simple, will + base verb."},
+        {"d": "easy", "q": "Which word is an antonym of 'generous'?", "o": ["Selfish", "Kind", "Helpful", "Giving"], "a": "A", "e": "Generous means willing to give; selfish means caring only about oneself."},
+        {"d": "moderate", "q": "Choose the correct reported speech: He said, 'I am tired.'", "o": ["He said that he was tired.", "He said that I am tired.", "He said that he is tired yesterday.", "He says that he was tired."], "a": "A", "e": "In reported speech after a past reporting verb, the tense usually moves back (am → was) and pronouns change (I → he)."},
+        {"d": "easy", "q": "Which is a complete sentence?", "o": ["The students finished the project.", "Because the students finished.", "Finishing the project quickly.", "When the project."], "a": "A", "e": "A complete sentence needs a subject and a main verb and expresses a full idea."},
+        {"d": "moderate", "q": "Choose the correct relative pronoun: The girl ___ won the prize is my sister.", "o": ["who", "which", "whose", "whom"], "a": "A", "e": "'Who' is used for people as the subject of the relative clause."}
+      ],
+      "notes": [
+        {"title": "Active and passive voice", "body": "<p><strong>Active:</strong> the subject does the action. <strong>Passive:</strong> the subject receives the action.</p><p><mark>Passive = be (same tense) + past participle</mark></p><table><thead><tr><th>Tense</th><th>Active</th><th>Passive</th></tr></thead><tbody><tr><td>Present simple</td><td>They clean the room.</td><td>The room is cleaned.</td></tr><tr><td>Past simple</td><td>They cleaned the room.</td><td>The room was cleaned.</td></tr><tr><td>Present perfect</td><td>They have cleaned the room.</td><td>The room has been cleaned.</td></tr><tr><td>Future</td><td>They will clean the room.</td><td>The room will be cleaned.</td></tr></tbody></table><p>Use the passive when the doer is unknown or less important than the action.</p>"}
+      ]
+    },
+    {
+      "department": "Biology", "grade": 10,
+      "questions": [
+        {"d": "easy", "q": "What is the correct order of taxonomic ranks from largest to smallest?", "o": ["Kingdom, phylum, class, order, family, genus, species", "Species, genus, family, order, class, phylum, kingdom", "Kingdom, class, phylum, order, genus, family, species", "Phylum, kingdom, class, order, family, species, genus"], "a": "A", "e": "A memory aid: King Philip Came Over For Good Soup."},
+        {"d": "easy", "q": "In binomial nomenclature, the scientific name of humans is Homo sapiens. 'Homo' is the:", "o": ["Genus", "Species", "Family", "Order"], "a": "A", "e": "The first word (capitalised) is the genus; the second is the species name."},
+        {"d": "moderate", "q": "Which blood vessels carry blood away from the heart?", "o": ["Arteries", "Veins", "Capillaries", "Lymph vessels"], "a": "A", "e": "Arteries have thick muscular walls to carry blood under high pressure away from the heart. Veins return blood and have valves."},
+        {"d": "easy", "q": "Which organ produces insulin?", "o": ["Pancreas", "Liver", "Kidney", "Stomach"], "a": "A", "e": "The beta cells of the islets of Langerhans in the pancreas make insulin, which lowers blood glucose."},
+        {"d": "moderate", "q": "In a food chain grass → grasshopper → frog → snake, the frog is a:", "o": ["Secondary consumer", "Producer", "Primary consumer", "Decomposer"], "a": "A", "e": "Grass is the producer, the grasshopper is the primary consumer, the frog is the secondary consumer and the snake the tertiary consumer."},
+        {"d": "easy", "q": "What is the functional unit of the kidney?", "o": ["Nephron", "Neuron", "Alveolus", "Villus"], "a": "A", "e": "Each kidney has about a million nephrons, which filter blood and form urine."}
+      ],
+      "notes": [
+        {"title": "The human circulatory system", "body": "<p>The heart has four chambers: two atria on top and two ventricles below.</p><ol><li>Body → <strong>vena cava</strong> → right atrium → right ventricle</li><li>→ <strong>pulmonary artery</strong> → lungs (picks up oxygen)</li><li>→ <strong>pulmonary vein</strong> → left atrium → left ventricle</li><li>→ <strong>aorta</strong> → body</li></ol><p>This is a <mark>double circulation</mark>: blood passes through the heart twice in each full circuit.</p><table><thead><tr><th>Vessel</th><th>Carries blood</th><th>Wall</th></tr></thead><tbody><tr><td>Artery</td><td>Away from the heart</td><td>Thick, elastic</td></tr><tr><td>Vein</td><td>To the heart</td><td>Thin, has valves</td></tr><tr><td>Capillary</td><td>Exchange with cells</td><td>One cell thick</td></tr></tbody></table>"}
+      ]
+    },
+    {
+      "department": "Chemistry", "grade": 10,
+      "questions": [
+        {"d": "easy", "q": "What is the general formula of alkanes?", "o": ["CₙH₂ₙ₊₂", "CₙH₂ₙ", "CₙH₂ₙ₋₂", "CₙHₙ"], "a": "A", "e": "Alkanes are saturated hydrocarbons with only single bonds, such as methane CH₄ and ethane C₂H₆."},
+        {"d": "easy", "q": "A solution with pH 3 is:", "o": ["Acidic", "Neutral", "Basic", "Salt-free"], "a": "A", "e": "pH below 7 is acidic, 7 is neutral and above 7 is basic."},
+        {"d": "moderate", "q": "What are the products when an acid reacts with a base?", "o": ["Salt and water", "Hydrogen and oxygen", "Carbon dioxide only", "Metal and acid"], "a": "A", "e": "Neutralisation: acid + base → salt + water, for example HCl + NaOH → NaCl + H₂O."},
+        {"d": "moderate", "q": "What is the IUPAC name of CH₃CH₂OH?", "o": ["Ethanol", "Methanol", "Ethanoic acid", "Ethene"], "a": "A", "e": "Two carbons (eth-) with an -OH group (-ol) give ethanol."},
+        {"d": "easy", "q": "Which gas is produced when a metal like zinc reacts with dilute hydrochloric acid?", "o": ["Hydrogen", "Oxygen", "Chlorine", "Carbon dioxide"], "a": "A", "e": "Zn + 2HCl → ZnCl₂ + H₂. Hydrogen gives a 'pop' with a lit splint."},
+        {"d": "moderate", "q": "Which functional group is found in carboxylic acids?", "o": ["–COOH", "–OH", "–CHO", "–NH₂"], "a": "A", "e": "Carboxylic acids such as ethanoic acid (vinegar) contain the carboxyl group –COOH."}
+      ],
+      "notes": [
+        {"title": "Acids, bases and salts", "body": "<table><thead><tr><th></th><th>Acids</th><th>Bases</th></tr></thead><tbody><tr><td>Taste</td><td>Sour</td><td>Bitter</td></tr><tr><td>Litmus</td><td>Blue → red</td><td>Red → blue</td></tr><tr><td>pH</td><td>Below 7</td><td>Above 7</td></tr><tr><td>Ion</td><td>H⁺ (H₃O⁺)</td><td>OH⁻</td></tr></tbody></table><h3>Key reactions</h3><ul><li>Acid + base → salt + water</li><li>Acid + metal → salt + hydrogen</li><li>Acid + carbonate → salt + water + <mark>carbon dioxide</mark></li></ul>"}
+      ]
+    },
+    {
+      "department": "Physics", "grade": 10,
+      "questions": [
+        {"d": "easy", "q": "A current of 2 A flows through a 6 Ω resistor. What is the voltage across it?", "o": ["12 V", "3 V", "8 V", "0.33 V"], "a": "A", "e": "Ohm's law: V = IR = 2 × 6 = 12 V."},
+        {"d": "moderate", "q": "Two 4 Ω resistors are connected in parallel. What is the total resistance?", "o": ["2 Ω", "8 Ω", "4 Ω", "16 Ω"], "a": "A", "e": "1/R = 1/4 + 1/4 = 1/2, so R = 2 Ω. Resistors in parallel give less resistance than either one."},
+        {"d": "easy", "q": "What is the SI unit of electric charge?", "o": ["Coulomb", "Ampere", "Volt", "Ohm"], "a": "A", "e": "Charge is measured in coulombs. Current (ampere) is charge per second."},
+        {"d": "moderate", "q": "A 100 W bulb is on for 5 hours. How much energy does it use?", "o": ["0.5 kWh", "500 kWh", "20 kWh", "5 kWh"], "a": "A", "e": "E = Pt = 0.1 kW × 5 h = 0.5 kWh."},
+        {"d": "easy", "q": "Like magnetic poles:", "o": ["Repel each other", "Attract each other", "Have no effect", "Cancel each other"], "a": "A", "e": "North repels north and south repels south; opposite poles attract."},
+        {"d": "moderate", "q": "A projectile is launched horizontally. Ignoring air resistance, its horizontal velocity:", "o": ["Stays constant", "Increases", "Decreases to zero", "Doubles every second"], "a": "A", "e": "No horizontal force acts, so horizontal velocity is constant. Gravity changes only the vertical velocity."}
+      ],
+      "notes": [
+        {"title": "Electric circuits", "body": "<p><mark>Ohm's law: V = IR</mark></p><table><thead><tr><th></th><th>Series</th><th>Parallel</th></tr></thead><tbody><tr><td>Current</td><td>Same everywhere</td><td>Splits between branches</td></tr><tr><td>Voltage</td><td>Shared between parts</td><td>Same across each branch</td></tr><tr><td>Total resistance</td><td>R = R₁ + R₂ + …</td><td>1/R = 1/R₁ + 1/R₂ + …</td></tr></tbody></table><h3>Power and energy</h3><ul><li>P = VI = I²R = V²/R</li><li>Energy E = Pt (joules, or kWh for electricity bills)</li></ul>"}
+      ]
+    }
+  ]
+}

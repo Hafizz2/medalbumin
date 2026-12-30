@@ -1,0 +1,145 @@
+{
+  "audience": "highschool",
+  "departments": [
+    {
+      "department": "Mathematics", "grade": 11,
+      "questions": [
+        {"d": "easy", "q": "If f(x) = 2x + 3, what is f(4)?", "o": ["11", "9", "14", "8"], "a": "A", "e": "f(4) = 2(4) + 3 = 11."},
+        {"d": "moderate", "q": "If f(x) = x² and g(x) = x + 1, what is (f ∘ g)(2)?", "o": ["9", "5", "4", "6"], "a": "A", "e": "(f ∘ g)(2) = f(g(2)) = f(3) = 9."},
+        {"d": "moderate", "q": "What is the inverse of f(x) = 3x − 6?", "o": ["f⁻¹(x) = (x + 6)/3", "f⁻¹(x) = 3x + 6", "f⁻¹(x) = (x − 6)/3", "f⁻¹(x) = 1/(3x − 6)"], "a": "A", "e": "Write y = 3x − 6, swap x and y: x = 3y − 6, so y = (x + 6)/3."},
+        {"d": "moderate", "q": "What is the determinant of the matrix [[2, 3], [1, 4]]?", "o": ["5", "11", "8", "−5"], "a": "A", "e": "det = ad − bc = (2)(4) − (3)(1) = 5."},
+        {"d": "easy", "q": "What is the domain of f(x) = 1/(x − 2)?", "o": ["All real numbers except 2", "All real numbers", "x > 2", "x ≥ 0"], "a": "A", "e": "Division by zero is not allowed, so x cannot equal 2."},
+        {"d": "moderate", "q": "If vector a = (3, 4), what is its magnitude?", "o": ["5", "7", "25", "1"], "a": "A", "e": "|a| = √(3² + 4²) = √25 = 5."}
+      ],
+      "notes": [
+        {"title": "Functions: composition and inverses", "body": "<p><strong>Composition:</strong> (f ∘ g)(x) = f(g(x)). Work from the inside out.</p><p>Example: f(x) = x², g(x) = x + 1 → f(g(x)) = (x + 1)², but g(f(x)) = x² + 1. <mark>Order matters.</mark></p><h3>Finding an inverse</h3><ol><li>Write y = f(x)</li><li>Swap x and y</li><li>Solve for y</li></ol><p>A function has an inverse only if it is one-to-one (passes the horizontal line test). The graphs of f and f⁻¹ are reflections in the line y = x.</p><h3>2 × 2 determinant</h3><p>For [[a, b], [c, d]], det = ad − bc. If det = 0, the matrix has no inverse.</p>"}
+      ]
+    },
+    {
+      "department": "English", "grade": 11,
+      "questions": [
+        {"d": "moderate", "q": "Choose the correct second conditional: If I ___ rich, I would build a school.", "o": ["were", "am", "will be", "had been"], "a": "A", "e": "The second conditional (imaginary present) uses if + past simple, would + base verb. 'Were' is used for all persons in formal English."},
+        {"d": "moderate", "q": "Which word best completes the sentence? The results were ___ ; nobody expected them.", "o": ["surprising", "surprised", "surprise", "surprisingly"], "a": "A", "e": "-ing adjectives describe the thing causing the feeling (surprising results); -ed adjectives describe how a person feels (surprised people)."},
+        {"d": "easy", "q": "What does the idiom 'break the ice' mean?", "o": ["To start a conversation and make people feel relaxed", "To damage something cold", "To stop a friendship", "To work very hard"], "a": "A", "e": "We 'break the ice' at the start of a meeting or event to reduce shyness."},
+        {"d": "moderate", "q": "Choose the correct gerund or infinitive: She avoided ___ the question.", "o": ["answering", "to answer", "answer", "answered"], "a": "A", "e": "'Avoid' is followed by a gerund (verb-ing): avoid answering, enjoy reading, finish writing."},
+        {"d": "moderate", "q": "Which linking word shows contrast?", "o": ["However", "Moreover", "Therefore", "Furthermore"], "a": "A", "e": "'However' introduces a contrasting idea. 'Moreover' and 'furthermore' add ideas; 'therefore' shows result."},
+        {"d": "easy", "q": "In an essay, the sentence that states the main idea of a paragraph is the:", "o": ["Topic sentence", "Conclusion", "Bibliography", "Title"], "a": "A", "e": "A topic sentence usually comes first and tells the reader what the paragraph is about."}
+      ],
+      "notes": [
+        {"title": "Conditional sentences", "body": "<table><thead><tr><th>Type</th><th>Form</th><th>Use</th><th>Example</th></tr></thead><tbody><tr><td>Zero</td><td>If + present, present</td><td>Facts</td><td>If you heat ice, it melts.</td></tr><tr><td>First</td><td>If + present, will + verb</td><td>Real future</td><td>If it rains, we will stay home.</td></tr><tr><td>Second</td><td>If + past, would + verb</td><td>Imaginary present</td><td>If I were you, I would study.</td></tr><tr><td>Third</td><td>If + had + p.p., would have + p.p.</td><td>Imaginary past</td><td>If she had studied, she would have passed.</td></tr></tbody></table><p><mark>Never put 'will' or 'would' in the if-clause.</mark></p>"}
+      ]
+    },
+    {
+      "department": "Biology", "grade": 11,
+      "questions": [
+        {"d": "easy", "q": "What are the building blocks (monomers) of proteins?", "o": ["Amino acids", "Glucose molecules", "Nucleotides", "Fatty acids"], "a": "A", "e": "Amino acids join by peptide bonds to form polypeptides and proteins."},
+        {"d": "moderate", "q": "Where in the chloroplast do the light-dependent reactions of photosynthesis take place?", "o": ["Thylakoid membranes", "Stroma", "Outer membrane", "Ribosomes"], "a": "A", "e": "Light reactions (making ATP and NADPH, releasing O₂) happen on the thylakoids. The Calvin cycle happens in the stroma."},
+        {"d": "moderate", "q": "Enzymes speed up reactions by:", "o": ["Lowering the activation energy", "Raising the temperature", "Being used up in the reaction", "Increasing the activation energy"], "a": "A", "e": "Enzymes are biological catalysts. They are not used up and are specific to their substrate."},
+        {"d": "moderate", "q": "How many ATP molecules (net) does glycolysis produce from one glucose molecule?", "o": ["2", "36", "4", "0"], "a": "A", "e": "Glycolysis makes 4 ATP but uses 2, giving a net 2 ATP and 2 NADH. It happens in the cytoplasm."},
+        {"d": "easy", "q": "Which process moves water molecules across a partially permeable membrane from a dilute to a concentrated solution?", "o": ["Osmosis", "Active transport", "Phagocytosis", "Respiration"], "a": "A", "e": "Osmosis is the diffusion of water from higher water potential to lower water potential through a partially permeable membrane."},
+        {"d": "moderate", "q": "Which bases pair together in DNA?", "o": ["Adenine with thymine, guanine with cytosine", "Adenine with guanine, thymine with cytosine", "Adenine with uracil, guanine with cytosine", "Adenine with cytosine, guanine with thymine"], "a": "A", "e": "A–T (two hydrogen bonds) and G–C (three hydrogen bonds). In RNA, uracil replaces thymine."}
+      ],
+      "notes": [
+        {"title": "Photosynthesis and respiration compared", "body": "<p><strong>Photosynthesis:</strong> 6CO₂ + 6H₂O <em>(light, chlorophyll)</em> → C₆H₁₂O₆ + 6O₂</p><p><strong>Aerobic respiration:</strong> C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy (ATP)</p><table><thead><tr><th></th><th>Photosynthesis</th><th>Respiration</th></tr></thead><tbody><tr><td>Where</td><td>Chloroplasts</td><td>Cytoplasm + mitochondria</td></tr><tr><td>Energy</td><td>Stored</td><td>Released</td></tr><tr><td>Happens in</td><td>Green plants, in light</td><td>All living cells, all the time</td></tr></tbody></table><p><mark>Respiration stages:</mark> glycolysis (cytoplasm) → Krebs cycle (matrix) → electron transport chain (inner membrane).</p>"}
+      ]
+    },
+    {
+      "department": "Chemistry", "grade": 11,
+      "questions": [
+        {"d": "moderate", "q": "What is the molarity of a solution containing 4 g of NaOH in 500 mL of solution? (Molar mass NaOH = 40 g/mol)", "o": ["0.2 M", "0.1 M", "2 M", "0.4 M"], "a": "A", "e": "Moles = 4 / 40 = 0.1 mol; molarity = 0.1 mol / 0.5 L = 0.2 M."},
+        {"d": "moderate", "q": "According to Le Chatelier's principle, increasing pressure in N₂(g) + 3H₂(g) ⇌ 2NH₃(g) shifts the equilibrium:", "o": ["To the right (towards NH₃)", "To the left", "Not at all", "First right, then left"], "a": "A", "e": "Higher pressure favours the side with fewer gas moles: 4 moles on the left, 2 on the right."},
+        {"d": "easy", "q": "Which factor does NOT usually increase the rate of a reaction?", "o": ["Lowering the temperature", "Increasing concentration", "Adding a catalyst", "Increasing surface area"], "a": "A", "e": "Lower temperature gives particles less energy, so fewer collisions reach the activation energy."},
+        {"d": "moderate", "q": "Which quantum number describes the shape of an orbital?", "o": ["Azimuthal (angular momentum) quantum number, l", "Principal quantum number, n", "Magnetic quantum number, mₗ", "Spin quantum number, mₛ"], "a": "A", "e": "l = 0, 1, 2, 3 give s, p, d, f orbitals. n gives the energy level, mₗ the orientation and mₛ the spin."},
+        {"d": "moderate", "q": "What is the maximum number of electrons in a p subshell?", "o": ["6", "2", "10", "14"], "a": "A", "e": "A p subshell has 3 orbitals, each holding 2 electrons. s holds 2, d holds 10, f holds 14."},
+        {"d": "easy", "q": "A catalyst increases the rate of reaction by:", "o": ["Providing a pathway with lower activation energy", "Increasing the energy of products", "Shifting the equilibrium position", "Being consumed in the reaction"], "a": "A", "e": "A catalyst speeds up both forward and reverse reactions equally, so it does not change the equilibrium position."}
+      ],
+      "notes": [
+        {"title": "Chemical equilibrium and Le Chatelier", "body": "<p>At equilibrium, forward and reverse rates are equal and concentrations stay constant.</p><p><mark>Le Chatelier:</mark> if a change is made, the equilibrium shifts to oppose it.</p><table><thead><tr><th>Change</th><th>Shift</th></tr></thead><tbody><tr><td>Add reactant</td><td>Right (more products)</td></tr><tr><td>Increase pressure</td><td>Side with fewer gas moles</td></tr><tr><td>Raise temperature</td><td>In the endothermic direction</td></tr><tr><td>Add a catalyst</td><td>No shift; equilibrium reached faster</td></tr></tbody></table><p>For aA + bB ⇌ cC + dD: K<sub>c</sub> = [C]ᶜ[D]ᵈ / [A]ᵃ[B]ᵇ. Only temperature changes K.</p>"}
+      ]
+    },
+    {
+      "department": "Physics", "grade": 11,
+      "questions": [
+        {"d": "moderate", "q": "A 1,000 kg car moves at 20 m/s. What is its momentum?", "o": ["20,000 kg·m/s", "50 kg·m/s", "200,000 kg·m/s", "1,020 kg·m/s"], "a": "A", "e": "p = mv = 1000 × 20 = 20,000 kg·m/s."},
+        {"d": "easy", "q": "Pressure in a liquid increases with:", "o": ["Depth", "The area of the container", "The shape of the container", "Decreasing density"], "a": "A", "e": "P = ρgh: pressure rises with depth, density and gravitational field strength, not container shape."},
+        {"d": "moderate", "q": "How much heat is needed to raise 2 kg of water by 10 °C? (c = 4200 J/kg·°C)", "o": ["84,000 J", "8,400 J", "42,000 J", "840 J"], "a": "A", "e": "Q = mcΔT = 2 × 4200 × 10 = 84,000 J."},
+        {"d": "moderate", "q": "Archimedes' principle states that the buoyant force on a submerged object equals:", "o": ["The weight of the fluid displaced", "The weight of the object", "The volume of the object", "The density of the fluid"], "a": "A", "e": "An object floats when the buoyant force (weight of displaced fluid) equals its own weight."},
+        {"d": "easy", "q": "Which method of heat transfer does not need a medium?", "o": ["Radiation", "Conduction", "Convection", "Evaporation"], "a": "A", "e": "Radiation (electromagnetic waves) travels through a vacuum, which is how heat from the Sun reaches Earth."},
+        {"d": "moderate", "q": "An object moves in a circle of radius 2 m at 4 m/s. What is its centripetal acceleration?", "o": ["8 m/s²", "2 m/s²", "16 m/s²", "0.5 m/s²"], "a": "A", "e": "a = v²/r = 16 / 2 = 8 m/s², directed towards the centre."}
+      ],
+      "notes": [
+        {"title": "Heat and temperature", "body": "<ul><li><strong>Temperature</strong> measures the average kinetic energy of particles (°C or K; K = °C + 273).</li><li><strong>Heat</strong> is energy transferred because of a temperature difference (joules).</li></ul><h3>Key formulas</h3><ul><li>Q = mcΔT (heating without a change of state)</li><li>Q = mL (melting or boiling; temperature stays constant)</li></ul><h3>Heat transfer</h3><ul><li><strong>Conduction:</strong> through solids, particle to particle</li><li><strong>Convection:</strong> in liquids and gases, by currents</li><li><strong>Radiation:</strong> by infrared waves, <mark>no medium needed</mark></li></ul>"}
+      ]
+    },
+    {
+      "department": "Mathematics", "grade": 12,
+      "questions": [
+        {"d": "easy", "q": "What is the 10th term of the arithmetic sequence 3, 7, 11, 15, …?", "o": ["39", "43", "40", "35"], "a": "A", "e": "aₙ = a₁ + (n − 1)d = 3 + 9 × 4 = 39."},
+        {"d": "moderate", "q": "What is the sum of the infinite geometric series 8 + 4 + 2 + 1 + …?", "o": ["16", "15", "Infinite", "12"], "a": "A", "e": "With |r| < 1, S = a / (1 − r) = 8 / (1 − ½) = 16."},
+        {"d": "moderate", "q": "What is lim (x → 2) of (x² − 4)/(x − 2)?", "o": ["4", "0", "2", "Does not exist"], "a": "A", "e": "Factor: (x − 2)(x + 2)/(x − 2) = x + 2 for x ≠ 2, so the limit is 4."},
+        {"d": "easy", "q": "What is the derivative of f(x) = 3x⁴?", "o": ["12x³", "3x³", "12x⁴", "x⁴"], "a": "A", "e": "Power rule: d/dx(axⁿ) = anxⁿ⁻¹ = 3 × 4x³ = 12x³."},
+        {"d": "moderate", "q": "What is ∫ 2x dx?", "o": ["x² + C", "2x² + C", "2 + C", "x + C"], "a": "A", "e": "∫ xⁿ dx = xⁿ⁺¹/(n + 1) + C, so ∫ 2x dx = x² + C."},
+        {"d": "moderate", "q": "At which x does f(x) = x² − 6x + 5 have its minimum?", "o": ["x = 3", "x = −3", "x = 5", "x = 1"], "a": "A", "e": "f′(x) = 2x − 6 = 0 gives x = 3. f″(x) = 2 > 0, so it is a minimum."}
+      ],
+      "notes": [
+        {"title": "Derivative rules", "body": "<table><thead><tr><th>Rule</th><th>Formula</th></tr></thead><tbody><tr><td>Constant</td><td>d/dx(c) = 0</td></tr><tr><td>Power</td><td>d/dx(xⁿ) = nxⁿ⁻¹</td></tr><tr><td>Sum</td><td>(f + g)′ = f′ + g′</td></tr><tr><td>Product</td><td>(fg)′ = f′g + fg′</td></tr><tr><td>Quotient</td><td>(f/g)′ = (f′g − fg′)/g²</td></tr><tr><td>Chain</td><td>d/dx f(g(x)) = f′(g(x)) · g′(x)</td></tr></tbody></table><h3>Finding maxima and minima</h3><ol><li>Solve f′(x) = 0</li><li>Check f″(x): <mark>positive → minimum, negative → maximum</mark></li></ol>"}
+      ]
+    },
+    {
+      "department": "English", "grade": 12,
+      "questions": [
+        {"d": "moderate", "q": "Choose the correct third conditional: If she had studied harder, she ___ the exam.", "o": ["would have passed", "will pass", "would pass", "passed"], "a": "A", "e": "Third conditional (imaginary past): if + past perfect, would have + past participle."},
+        {"d": "moderate", "q": "Which sentence uses the subjunctive correctly?", "o": ["The doctor recommended that he rest for a week.", "The doctor recommended that he rests for a week.", "The doctor recommended that he rested for a week.", "The doctor recommended that he resting for a week."], "a": "A", "e": "After verbs like recommend, suggest and insist, formal English uses the base form: that he rest."},
+        {"d": "moderate", "q": "What is the main purpose of a persuasive essay?", "o": ["To convince the reader to accept a point of view", "To tell a story", "To describe a place", "To list facts without opinion"], "a": "A", "e": "A persuasive essay states a clear position and supports it with reasons and evidence."},
+        {"d": "easy", "q": "Choose the word closest in meaning to 'meticulous'.", "o": ["Very careful", "Careless", "Quick", "Noisy"], "a": "A", "e": "Meticulous means showing great attention to detail."},
+        {"d": "moderate", "q": "Which sentence has correct subject–verb agreement?", "o": ["Neither the teacher nor the students were late.", "Neither the teacher nor the students was late.", "The list of names are on the wall.", "Each of the boys have a book."], "a": "A", "e": "With neither…nor, the verb agrees with the nearer subject (students → were). 'The list … is' and 'Each … has' are correct singular forms."},
+        {"d": "easy", "q": "Which figure of speech is in 'The wind whispered through the trees'?", "o": ["Personification", "Simile", "Hyperbole", "Alliteration"], "a": "A", "e": "Personification gives human qualities (whispering) to something non-human (the wind)."}
+      ],
+      "notes": [
+        {"title": "Writing a strong essay", "body": "<h3>Structure</h3><ol><li><strong>Introduction:</strong> hook, background, and a clear <mark>thesis statement</mark></li><li><strong>Body paragraphs:</strong> one idea each: topic sentence → evidence → explanation → link back</li><li><strong>Conclusion:</strong> restate the thesis in new words, summarise, end with a final thought</li></ol><h3>Useful linking words</h3><ul><li>Adding: moreover, furthermore, in addition</li><li>Contrast: however, nevertheless, on the other hand</li><li>Result: therefore, as a result, consequently</li><li>Example: for instance, such as</li></ul><p>Plan for five minutes before writing, and keep time at the end to check spelling and agreement.</p>"}
+      ]
+    },
+    {
+      "department": "Biology", "grade": 12,
+      "questions": [
+        {"d": "moderate", "q": "In a cross between two heterozygous tall pea plants (Tt × Tt), what is the expected phenotype ratio?", "o": ["3 tall : 1 short", "1 tall : 1 short", "All tall", "1 tall : 2 medium : 1 short"], "a": "A", "e": "Offspring genotypes are 1 TT : 2 Tt : 1 tt. TT and Tt are tall, so 3 tall : 1 short."},
+        {"d": "moderate", "q": "Which inheritance pattern explains why haemophilia is more common in males?", "o": ["X-linked recessive", "Autosomal dominant", "Autosomal recessive", "Y-linked"], "a": "A", "e": "Males have one X chromosome, so a single recessive allele causes the disease. Females usually need two copies."},
+        {"d": "easy", "q": "Who proposed the theory of evolution by natural selection?", "o": ["Charles Darwin", "Gregor Mendel", "Louis Pasteur", "Robert Hooke"], "a": "A", "e": "Darwin (with Alfred Russel Wallace) proposed that individuals with favourable variations survive and reproduce more."},
+        {"d": "moderate", "q": "Which process produces four genetically different haploid cells?", "o": ["Meiosis", "Mitosis", "Binary fission", "Budding"], "a": "A", "e": "Meiosis makes gametes and creates variation through crossing over and independent assortment. Mitosis makes two identical diploid cells."},
+        {"d": "easy", "q": "Which microorganism causes malaria?", "o": ["Plasmodium (a protozoan)", "A bacterium", "A virus", "A fungus"], "a": "A", "e": "Plasmodium is transmitted by the female Anopheles mosquito."},
+        {"d": "moderate", "q": "During translation, which molecule brings amino acids to the ribosome?", "o": ["Transfer RNA (tRNA)", "Messenger RNA (mRNA)", "DNA", "Ribosomal RNA only"], "a": "A", "e": "Each tRNA carries a specific amino acid and has an anticodon that pairs with the mRNA codon."}
+      ],
+      "notes": [
+        {"title": "Mendelian genetics", "body": "<ul><li><strong>Gene:</strong> a section of DNA for a trait. <strong>Allele:</strong> a version of a gene.</li><li><strong>Dominant</strong> (T) shows with one copy; <strong>recessive</strong> (t) only with two.</li><li><strong>Genotype:</strong> the alleles (TT, Tt, tt). <strong>Phenotype:</strong> what you see (tall, short).</li></ul><h3>Monohybrid cross Tt × Tt</h3><table><thead><tr><th></th><th>T</th><th>t</th></tr></thead><tbody><tr><td>T</td><td>TT</td><td>Tt</td></tr><tr><td>t</td><td>Tt</td><td>tt</td></tr></tbody></table><p><mark>Genotype 1 : 2 : 1, phenotype 3 : 1.</mark></p><p>A test cross with tt shows whether a dominant-looking parent is TT or Tt.</p>"}
+      ]
+    },
+    {
+      "department": "Chemistry", "grade": 12,
+      "questions": [
+        {"d": "moderate", "q": "What is the pH of a 0.001 M HCl solution?", "o": ["3", "1", "11", "0.001"], "a": "A", "e": "HCl is a strong acid, so [H⁺] = 10⁻³ M and pH = −log(10⁻³) = 3."},
+        {"d": "moderate", "q": "In an electrochemical (galvanic) cell, oxidation occurs at the:", "o": ["Anode", "Cathode", "Salt bridge", "Voltmeter"], "a": "A", "e": "Remember 'An Ox, Red Cat': oxidation at the anode, reduction at the cathode."},
+        {"d": "moderate", "q": "A reaction with ΔH < 0 is:", "o": ["Exothermic", "Endothermic", "Always non-spontaneous", "At equilibrium"], "a": "A", "e": "Negative enthalpy change means heat is released to the surroundings."},
+        {"d": "easy", "q": "Which polymer is made from ethene monomers?", "o": ["Polyethylene (polythene)", "Nylon", "Protein", "Starch"], "a": "A", "e": "Addition polymerisation of ethene (CH₂=CH₂) gives polyethylene, used in plastic bags and bottles."},
+        {"d": "moderate", "q": "A buffer solution:", "o": ["Resists changes in pH when small amounts of acid or base are added", "Always has a pH of 7", "Contains only a strong acid", "Changes pH quickly"], "a": "A", "e": "Buffers contain a weak acid and its conjugate base (or a weak base and its conjugate acid). Blood is buffered by H₂CO₃/HCO₃⁻."},
+        {"d": "moderate", "q": "Which condition makes a reaction spontaneous at all temperatures?", "o": ["ΔH < 0 and ΔS > 0", "ΔH > 0 and ΔS < 0", "ΔH > 0 and ΔS > 0", "ΔH < 0 and ΔS < 0"], "a": "A", "e": "ΔG = ΔH − TΔS. With ΔH negative and ΔS positive, ΔG is always negative."}
+      ],
+      "notes": [
+        {"title": "Acid–base equilibria", "body": "<ul><li>pH = −log[H⁺], pOH = −log[OH⁻]</li><li>At 25 °C: <mark>pH + pOH = 14</mark>, K<sub>w</sub> = [H⁺][OH⁻] = 1.0 × 10⁻¹⁴</li></ul><h3>Strong vs weak</h3><p>Strong acids (HCl, HNO₃, H₂SO₄) ionise fully, so [H⁺] = acid concentration. Weak acids (CH₃COOH) ionise partly: K<sub>a</sub> = [H⁺][A⁻]/[HA].</p><h3>Buffers</h3><p>A weak acid with its salt resists pH change. Henderson–Hasselbalch: pH = pK<sub>a</sub> + log([A⁻]/[HA]).</p>"}
+      ]
+    },
+    {
+      "department": "Physics", "grade": 12,
+      "questions": [
+        {"d": "moderate", "q": "What is the force on a 2 m wire carrying 3 A at right angles to a 0.5 T magnetic field?", "o": ["3 N", "12 N", "0.75 N", "1.5 N"], "a": "A", "e": "F = BIL sin θ = 0.5 × 3 × 2 × 1 = 3 N."},
+        {"d": "moderate", "q": "Faraday's law states that the induced emf in a coil is proportional to:", "o": ["The rate of change of magnetic flux", "The resistance of the coil", "The mass of the magnet", "The colour of the wire"], "a": "A", "e": "ε = −N dΦ/dt. Lenz's law gives the minus sign: the induced current opposes the change."},
+        {"d": "moderate", "q": "In the photoelectric effect, increasing the light frequency above the threshold:", "o": ["Increases the maximum kinetic energy of emitted electrons", "Increases the number of electrons only", "Has no effect", "Stops emission"], "a": "A", "e": "KE max = hf − φ. Intensity changes the number of electrons, frequency changes their energy."},
+        {"d": "easy", "q": "Which radiation is stopped by a sheet of paper?", "o": ["Alpha particles", "Beta particles", "Gamma rays", "X-rays"], "a": "A", "e": "Alpha is stopped by paper, beta by a few mm of aluminium, and gamma needs thick lead or concrete."},
+        {"d": "moderate", "q": "A radioactive sample has a half-life of 5 days. What fraction remains after 15 days?", "o": ["1/8", "1/3", "1/4", "1/16"], "a": "A", "e": "15 days = 3 half-lives: ½ × ½ × ½ = 1/8."},
+        {"d": "moderate", "q": "A transformer has 100 turns on the primary and 500 on the secondary. With 20 V input, the output is:", "o": ["100 V", "4 V", "20 V", "500 V"], "a": "A", "e": "Vs/Vp = Ns/Np, so Vs = 20 × 500/100 = 100 V. This is a step-up transformer."}
+      ],
+      "notes": [
+        {"title": "Radioactivity and half-life", "body": "<table><thead><tr><th>Radiation</th><th>What it is</th><th>Stopped by</th><th>Ionising</th></tr></thead><tbody><tr><td>Alpha (α)</td><td>Helium nucleus (2p + 2n)</td><td>Paper, skin</td><td>Strongly</td></tr><tr><td>Beta (β)</td><td>Fast electron</td><td>A few mm of aluminium</td><td>Moderately</td></tr><tr><td>Gamma (γ)</td><td>Electromagnetic wave</td><td>Thick lead, concrete</td><td>Weakly</td></tr></tbody></table><h3>Half-life</h3><p>The time for half of the radioactive nuclei to decay. After n half-lives, the fraction left is <mark>(½)ⁿ</mark>.</p><p>Example: half-life 5 days, after 20 days → 4 half-lives → 1/16 remains.</p>"}
+      ]
+    }
+  ]
+}

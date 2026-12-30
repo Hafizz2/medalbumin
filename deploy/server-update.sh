@@ -156,6 +156,8 @@ fi
 step "7/10 Past exam imports (database/content/exams/exams.json)"
 # Questions already in the bank are skipped, so only new files add anything.
 artisan medalbumin:import-exams || warn "Some exam files did not import; see the messages above."
+# Question / note / flashcard library (database/content/library/*.json); only new items are added.
+artisan medalbumin:import-content || warn "Some library content did not import; see the messages above."
 
 step "8/10 App interface text (English)"
 if [[ -f "$APP_DIR/mobile/src/i18n/en.json" ]]; then

@@ -47,6 +47,21 @@ class FlashcardDeck extends Model
         });
     }
 
+    /**
+     * Official decks of the user's study category (or with no department), plus the user's own decks.
+     * Users without a category see every deck.
+     */
+    public function scopeForAudience(Builder $q, User $user): Builder
+    {
+        if (! $user->audience) {
+            return $q;
+        }
+
+        return $q->where(fn (Builder $w) => $w->where('user_id', $user->id)
+            ->orWhereNull('department_id')
+            ->orWhereHas('department', fn ($d) => $d->where('audience', $user->audience)));
+    }
+
     public function pathLabel(): string
     {
         if ($this->subcategory) {

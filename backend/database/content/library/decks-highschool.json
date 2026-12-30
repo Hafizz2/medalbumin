@@ -1,0 +1,62 @@
+{
+  "audience": "highschool",
+  "departments": [
+    {
+      "department": "Chemistry", "grade": 9,
+      "decks": [
+        {
+          "title": "Elements and their symbols",
+          "cards": [
+            ["Na", "Which element?", "Sodium", "Group 1 alkali metal, atomic number 11. Symbol from the Latin 'natrium'."],
+            ["K", "Which element?", "Potassium", "Group 1 alkali metal, atomic number 19. From the Latin 'kalium'."],
+            ["Fe", "Which element?", "Iron", "Transition metal, atomic number 26. From the Latin 'ferrum'."],
+            ["Cu", "Which element?", "Copper", "Transition metal, atomic number 29. From the Latin 'cuprum'."],
+            ["Ag", "Which element?", "Silver", "Atomic number 47. From the Latin 'argentum'."],
+            ["Au", "Which element?", "Gold", "Atomic number 79. From the Latin 'aurum'."],
+            ["Pb", "Which element?", "Lead", "Atomic number 82. From the Latin 'plumbum'."],
+            ["Hg", "Which element?", "Mercury", "The only metal that is liquid at room temperature. Atomic number 80."],
+            ["Cl", "Which element?", "Chlorine", "Group 17 halogen, atomic number 17. A yellow-green gas."],
+            ["He", "Which element?", "Helium", "Noble gas, atomic number 2. Lighter than air and unreactive."]
+          ]
+        }
+      ]
+    },
+    {
+      "department": "Physics", "grade": 9,
+      "decks": [
+        {
+          "title": "Physical quantities and SI units",
+          "cards": [
+            ["Force", "SI unit?", "Newton (N)", "1 N = 1 kg·m/s²"],
+            ["Energy and work", "SI unit?", "Joule (J)", "1 J = 1 N·m"],
+            ["Power", "SI unit?", "Watt (W)", "1 W = 1 J/s"],
+            ["Pressure", "SI unit?", "Pascal (Pa)", "1 Pa = 1 N/m²"],
+            ["Electric current", "SI unit?", "Ampere (A)", "One of the seven SI base units."],
+            ["Potential difference", "SI unit?", "Volt (V)", "1 V = 1 J/C"],
+            ["Resistance", "SI unit?", "Ohm (Ω)", "1 Ω = 1 V/A"],
+            ["Frequency", "SI unit?", "Hertz (Hz)", "1 Hz = 1 cycle per second"],
+            ["Temperature", "SI base unit?", "Kelvin (K)", "K = °C + 273"]
+          ]
+        }
+      ]
+    },
+    {
+      "department": "Biology", "grade": 10,
+      "decks": [
+        {
+          "title": "Organs and their functions",
+          "cards": [
+            ["Heart", "Main job?", "Pumps blood around the body", "Four chambers; the left ventricle has the thickest wall."],
+            ["Lungs", "Main job?", "Gas exchange", "Oxygen enters and carbon dioxide leaves the blood in the alveoli."],
+            ["Kidneys", "Main job?", "Filter blood and make urine", "Also control water and salt balance."],
+            ["Liver", "Main job?", "Processes nutrients, makes bile, breaks down toxins", "Stores glycogen and makes many blood proteins."],
+            ["Pancreas", "Two main jobs?", "Makes digestive enzymes and the hormones insulin and glucagon", "It is both an exocrine and an endocrine gland."],
+            ["Small intestine", "Main job?", "Digestion and absorption of food", "Villi increase the surface area for absorption."],
+            ["Brain", "Main job?", "Controls and coordinates the body", "Part of the central nervous system with the spinal cord."],
+            ["Skin", "Main jobs?", "Protection, temperature control and sensation", "The largest organ of the body."]
+          ]
+        }
+      ]
+    }
+  ]
+}

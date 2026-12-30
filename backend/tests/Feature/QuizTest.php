@@ -95,7 +95,7 @@ class QuizTest extends TestCase
         $this->getJson('/api/v1/departments?audience=medical')->assertOk()->assertJsonPath('data.0.audience', 'medical');
         $this->getJson('/api/v1/departments?audience=nurses')->assertUnprocessable();
         $this->getJson("/api/v1/departments/{$dept->id}")->assertOk()->assertJsonStructure(['subcategories' => [['id', 'name', 'questions', 'topics']]]);
-        $this->getJson('/api/v1/papers?category=exit')->assertOk()->assertJsonPath('data.0.name', 'Starter practice paper');
+        $this->getJson('/api/v1/papers?category=exit')->assertOk()->assertJsonPath('data.0.name', 'Mixed clinical practice');
         $this->getJson('/api/v1/progress/overview')->assertOk()->assertJsonCount(12, 'trend');
         $this->getJson('/api/v1/progress/mocks')->assertOk();
     }
