@@ -1,8 +1,7 @@
 import { useQueryClient } from '@tanstack/react-query';
 import { useRouter } from 'expo-router';
 import { Image, ImageSource } from 'expo-image';
-import { Pressable, StyleSheet, View } from 'react-native';
-import Svg, { Defs, LinearGradient, Rect, Stop } from 'react-native-svg';
+import { Pressable, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
 import { api } from '../api/client';
 import { qk } from '../api/hooks';
@@ -19,7 +18,7 @@ type Category = { key: Audience; title: string; sub: string; bg: string; ink: st
 
 /**
  * Main category selection — shown right after sign-in, and whenever the student taps
- * "Switch category". Each category has its own colour and photo.
+ * "Switch category". Each category has its own colour and a cut-out photo of students.
  */
 export default function Hub() {
   const { t } = useTranslation();
@@ -38,7 +37,7 @@ export default function Hub() {
       bg: '#062A5E',
       ink: '#F3F6FA',
       soft: '#A9BBD8',
-      photo: require('../../assets/images/hub-resident.jpg'),
+      photo: require('../../assets/images/hub-resident.png'),
     },
     {
       key: 'medical',
@@ -47,7 +46,7 @@ export default function Hub() {
       bg: '#017F8E',
       ink: '#FFFFFF',
       soft: '#C8ECEF',
-      photo: require('../../assets/images/hub-medical.jpg'),
+      photo: require('../../assets/images/hub-medical.png'),
     },
     {
       key: 'highschool',
@@ -56,7 +55,7 @@ export default function Hub() {
       bg: '#FFF3D6',
       ink: '#062A5E',
       soft: '#7A5A12',
-      photo: require('../../assets/images/hub-highschool.jpg'),
+      photo: require('../../assets/images/hub-highschool.png'),
     },
   ];
 
@@ -135,8 +134,7 @@ export default function Hub() {
               elevation: 4,
             })}
           >
-            <Photo source={cat.photo} bg={cat.bg} />
-            <View style={{ width: '62%', paddingVertical: 18, paddingLeft: 18, gap: 6 }}>
+            <View style={{ flex: 1, paddingVertical: 18, paddingLeft: 18, paddingRight: 2, gap: 6 }}>
               <Text style={{ fontFamily: fonts.display, fontSize: 20, lineHeight: 24, letterSpacing: -0.4 }} color={cat.ink}>
                 {cat.title}
               </Text>
@@ -150,6 +148,8 @@ export default function Hub() {
                 <Icon name="arrowRight" size={16} color={cat.ink} strokeWidth={2.2} />
               </View>
             </View>
+            {/* Cut-out group with books and props, sitting on the bottom edge like the old illustrations. */}
+            <Image source={cat.photo} style={{ width: '50%', aspectRatio: 720 / 460, alignSelf: 'flex-end', marginRight: -4 }} contentFit="contain" accessible={false} />
           </Pressable>
         );
       })}
@@ -157,22 +157,3 @@ export default function Hub() {
   );
 }
 
-/** The category photo on the right of the card, fading into the card colour so the text stays readable. */
-function Photo({ source, bg }: { source: ImageSource; bg: string }) {
-  const id = 'fade' + bg.replace('#', '');
-  return (
-    <View style={{ position: 'absolute', top: 0, right: 0, bottom: 0, width: '52%' }} pointerEvents="none">
-      <Image source={source} style={{ width: '100%', height: '100%' }} contentFit="cover" contentPosition="top" accessible={false} />
-      <Svg style={StyleSheet.absoluteFill} viewBox="0 0 100 100" preserveAspectRatio="none">
-        <Defs>
-          <LinearGradient id={id} x1="0" y1="0" x2="1" y2="0">
-            <Stop offset="0" stopColor={bg} stopOpacity={1} />
-            <Stop offset="0.45" stopColor={bg} stopOpacity={0.35} />
-            <Stop offset="1" stopColor={bg} stopOpacity={0} />
-          </LinearGradient>
-        </Defs>
-        <Rect x="0" y="0" width="100" height="100" fill={`url(#${id})`} />
-      </Svg>
-    </View>
-  );
-}
