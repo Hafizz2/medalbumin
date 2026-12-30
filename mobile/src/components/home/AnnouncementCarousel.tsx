@@ -2,6 +2,7 @@ import { Image } from 'expo-image';
 import { useRouter } from 'expo-router';
 import { useEffect, useRef, useState } from 'react';
 import { FlatList, NativeScrollEvent, NativeSyntheticEvent, Pressable, useWindowDimensions, View } from 'react-native';
+import { useTranslation } from 'react-i18next';
 import { useAnnouncements } from '../../api/hooks';
 import type { Announcement } from '../../api/types';
 import { routeForNotification } from '../../lib/notificationRoutes';
@@ -25,14 +26,15 @@ const TONES: Record<Announcement['tone'], { bg: string; line: string }> = {
 
 /**
  * Swipeable row of announcement cards from Admin → Home announcements.
- * Nothing renders when there are no cards, so Home looks the same as before.
+ * Sits below each Home's main content, not at the top. Nothing renders when there are no cards.
  */
 export function AnnouncementCarousel() {
+  const { t } = useTranslation();
   const q = useAnnouncements();
   const { width } = useWindowDimensions();
   const cards = q.data?.data ?? [];
-  // Screen padding is 20 on each side; a single card fills the row, several leave the next one peeking.
-  const cardW = cards.length > 1 ? width - 40 - 28 : width - 40;
+  // Compact rail: one card fills the row; several show at about three quarters width with the next one peeking.
+  const cardW = Math.min(cards.length > 1 ? Math.round((width - 40) * 0.8) : width - 40, 420);
   const [index, setIndex] = useState(0);
   const list = useRef<FlatList<Announcement>>(null);
   const touched = useRef(false);
@@ -57,6 +59,7 @@ export function AnnouncementCarousel() {
 
   return (
     <View style={{ gap: 8 }}>
+      <Text variant="h3">{t('home.whats_new', 'What’s new')}</Text>
       <FlatList
         ref={list}
         horizontal
@@ -104,7 +107,7 @@ function Card({ a, width }: { a: Announcement; width: number }) {
       style={({ pressed }) => ({
         width,
         height,
-        borderRadius: 20,
+        borderRadius: 18,
         overflow: 'hidden',
         backgroundColor: tone.bg,
         borderWidth: 1,
@@ -133,7 +136,7 @@ function Card({ a, width }: { a: Announcement; width: number }) {
           left: 10,
           right: 10,
           bottom: 10,
-          minHeight: 42,
+          minHeight: 36,
           flexDirection: 'row',
           alignItems: 'center',
           gap: 10,
@@ -145,11 +148,11 @@ function Card({ a, width }: { a: Announcement; width: number }) {
           borderColor: 'rgba(255,255,255,0.14)',
         }}
       >
-        <Text variant="bodyStrong" color="#FFFFFF" numberOfLines={1} style={{ flex: 1, fontSize: 15 }}>
+        <Text variant="bodyStrong" color="#FFFFFF" numberOfLines={1} style={{ flex: 1, fontSize: 14 }}>
           {a.title}
         </Text>
         {href ? (
-          <View style={{ width: 30, height: 30, borderRadius: 15, alignItems: 'center', justifyContent: 'center', backgroundColor: 'rgba(255,255,255,0.18)' }}>
+          <View style={{ width: 26, height: 26, borderRadius: 13, alignItems: 'center', justifyContent: 'center', backgroundColor: 'rgba(255,255,255,0.18)' }}>
             <Icon name="arrowRight" size={15} color="#FFFFFF" />
           </View>
         ) : null}

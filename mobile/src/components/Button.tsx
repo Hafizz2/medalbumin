@@ -89,6 +89,7 @@ export function IconButton({
   tone = 'card',
   badge,
   children,
+  size = 44,
 }: {
   icon?: IconName;
   onPress?: () => void;
@@ -97,6 +98,8 @@ export function IconButton({
   tone?: 'card' | 'navy';
   badge?: boolean;
   children?: ReactNode;
+  /** Square size; 44 by default, smaller in dense bars such as the quiz header. */
+  size?: number;
 }) {
   const { c } = useTheme();
   const bg = active ? c.navy : tone === 'navy' ? c.navy2 : c.card;
@@ -110,9 +113,9 @@ export function IconButton({
       hitSlop={6}
       onPress={onPress}
       style={({ pressed }) => ({
-        width: 44,
-        height: 44,
-        borderRadius: radius.md,
+        width: size,
+        height: size,
+        borderRadius: size < 44 ? 12 : radius.md,
         backgroundColor: bg,
         borderWidth: tone === 'card' && !active ? 1 : 0,
         borderColor: c.line,
@@ -121,7 +124,7 @@ export function IconButton({
         opacity: pressed ? 0.75 : 1,
       })}
     >
-      {children ?? (icon ? <Icon name={icon} size={18} color={fg} strokeWidth={2} fill={active && icon === 'bookmark' ? fg : 'none'} /> : null)}
+      {children ?? (icon ? <Icon name={icon} size={size < 44 ? 16 : 18} color={fg} strokeWidth={2} fill={active && icon === 'bookmark' ? fg : 'none'} /> : null)}
       {badge ? <View style={{ position: 'absolute', top: 9, right: 10, width: 8, height: 8, borderRadius: 4, backgroundColor: c.dot, borderWidth: 2, borderColor: c.card }} /> : null}
     </Pressable>
   );

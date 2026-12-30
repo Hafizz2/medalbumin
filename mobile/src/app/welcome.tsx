@@ -1,4 +1,5 @@
 import { useQueryClient } from '@tanstack/react-query';
+import { Image } from 'expo-image';
 import { useRouter } from 'expo-router';
 import * as Updates from 'expo-updates';
 import { useEffect, useState } from 'react';
@@ -14,16 +15,17 @@ import { Icon } from '../components/Icon';
 import { Text } from '../components/Text';
 import { applyLanguage, needsDirectionChange } from '../i18n';
 import { deviceInfo } from '../lib/device';
-import { fmtNumber } from '../lib/format';
 import { completeSignIn } from '../lib/session';
 import { useAuth } from '../store/auth';
 import { useSettings } from '../store/settings';
 import { fonts, useTheme } from '../theme';
 
 /**
- * 01 · Welcome — who we are, then "Create a free account" or "Log in".
+ * 01 · Welcome — kept minimal: logo, one line about us, then try free / create an account / log in.
  * The app language is picked here too (only live languages from Admin → Languages).
  */
+const FACES = [require('../../assets/images/hub-resident.jpg'), require('../../assets/images/hub-medical.jpg'), require('../../assets/images/hub-highschool.jpg')];
+
 export default function Welcome() {
   const { t, i18n } = useTranslation();
   const { c } = useTheme();
@@ -37,7 +39,6 @@ export default function Welcome() {
   const qc = useQueryClient();
 
   const languages: Language[] = config.data?.languages ?? [{ code: 'en', name: 'English', native_name: 'English', direction: 'ltr', ui_version: '' }];
-  const counts = config.data?.counts;
   const dir = languages.find((l) => l.code === picked)?.direction ?? 'ltr';
 
   // Show the screen in the language being chosen.
@@ -80,13 +81,6 @@ export default function Welcome() {
   };
   const freeCount = config.data?.guest_free_questions ?? 10;
 
-  const stats = [
-    { v: counts?.questions ? `${fmtNumber(counts.questions)}+` : '—', l: t('welcome.stat_questions', 'Practice questions') },
-    { v: counts?.exam_years ? String(counts.exam_years) : '—', l: t('welcome.stat_years', 'Exam years') },
-    { v: counts?.subjects ? String(counts.subjects) : '—', l: t('welcome.stat_subjects', 'Departments & subjects') },
-  ];
-  const chips = [t('welcome.chip_explained', 'Every answer explained'), t('welcome.chip_weak', 'Find your weak areas'), t('welcome.chip_offline', 'Works offline')];
-
   return (
     <View style={{ flex: 1, backgroundColor: c.page }}>
       <ScrollView contentContainerStyle={{ paddingTop: insets.top + 20, paddingHorizontal: 24, paddingBottom: insets.bottom + 20, gap: 20, flexGrow: 1 }} showsVerticalScrollIndicator={false}>
@@ -115,39 +109,26 @@ export default function Welcome() {
           ) : null}
         </View>
 
-        <View style={{ gap: 10, marginTop: 8 }}>
-          <Text style={{ fontFamily: fonts.display, fontSize: 36, lineHeight: 40, letterSpacing: -1, writingDirection: dir }}>
+        <View style={{ flex: 1, minHeight: 24 }} />
+
+        {/* Three faces, one per category: residents, medical students, high school. */}
+        <View style={{ flexDirection: 'row' }} accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
+          {FACES.map((src, i) => (
+            <Image key={i} source={src} style={{ width: 58, height: 58, borderRadius: 29, borderWidth: 3, borderColor: c.page, marginLeft: i ? -14 : 0 }} contentFit="cover" contentPosition="top" />
+          ))}
+        </View>
+
+        <View style={{ gap: 10 }}>
+          <Text style={{ fontFamily: fonts.display, fontSize: 32, lineHeight: 36, letterSpacing: -0.8, writingDirection: dir }}>
             {t('welcome.title_1', 'Study with focus.')}
             {'\n'}
-            <Text style={{ fontFamily: fonts.display, fontSize: 36, lineHeight: 40, letterSpacing: -1 }} color={c.teal}>
+            <Text style={{ fontFamily: fonts.display, fontSize: 32, lineHeight: 36, letterSpacing: -0.8 }} color={c.teal}>
               {t('welcome.title_2', 'Pass with confidence.')}
             </Text>
           </Text>
           <Text style={{ fontSize: 15, lineHeight: 22, writingDirection: dir }} color={c.textSoft}>
             {t('welcome.subtitle_v2', 'Questions, notes and past exams for residents, medical students and high school students in Ethiopia.')}
           </Text>
-        </View>
-
-        <View style={{ flexDirection: 'row', backgroundColor: c.card, borderRadius: 20, borderWidth: 1, borderColor: c.line, paddingVertical: 14 }}>
-          {stats.map((s, i) => (
-            <View key={s.l} style={{ flex: 1, alignItems: 'center', gap: 3, borderLeftWidth: i ? 1 : 0, borderLeftColor: c.divider, paddingHorizontal: 4 }}>
-              <Text style={{ fontFamily: fonts.displayBold, fontSize: 22 }}>{s.v}</Text>
-              <Text variant="caption" muted align="center" numberOfLines={2}>
-                {s.l}
-              </Text>
-            </View>
-          ))}
-        </View>
-
-        <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
-          {chips.map((chip) => (
-            <View key={chip} style={{ flexDirection: 'row', alignItems: 'center', gap: 6, backgroundColor: c.tealSoft, borderRadius: 99, paddingHorizontal: 12, height: 32 }}>
-              <Icon name="check" size={14} color={c.teal} strokeWidth={2.4} />
-              <Text style={{ fontFamily: fonts.bodyMedium, fontSize: 13 }} color={c.tealInk}>
-                {chip}
-              </Text>
-            </View>
-          ))}
         </View>
 
         <View style={{ flex: 1, minHeight: 12 }} />

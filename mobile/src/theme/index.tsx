@@ -15,7 +15,7 @@ export const fonts = {
 
 export const radius = { sm: 10, md: 14, lg: 16, xl: 18, card: 22, sheet: 28, pill: 99 };
 /** Bottom space on tab screens so content clears the floating tab bar. */
-export const TAB_BAR_SPACE = 110;
+export const TAB_BAR_SPACE = 100;
 export const space = { xs: 4, sm: 8, md: 12, lg: 16, xl: 20, xxl: 28 };
 
 type Theme = { c: Palette; dark: boolean };

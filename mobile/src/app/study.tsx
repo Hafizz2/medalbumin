@@ -1,21 +1,21 @@
-import { useSettings } from '../../store/settings';
+import { useSettings } from '../store/settings';
 import { useRouter } from 'expo-router';
 import { useState } from 'react';
 import { View } from 'react-native';
 import { useTranslation } from 'react-i18next';
-import { useDepartments, useFeatures } from '../../api/hooks';
-import { IconButton } from '../../components/Button';
-import { Icon } from '../../components/Icon';
-import { EmptyState, ErrorState, Screen, Skeleton } from '../../components/Screen';
-import { Text } from '../../components/Text';
-import { Card, Chip, ChipRow, IconTile, ProgressBar } from '../../components/ui';
-import { tileColors } from '../../lib/colors';
-import { fmtNumber } from '../../lib/format';
-import { fonts, TAB_BAR_SPACE, useTheme } from '../../theme';
+import { useDepartments, useFeatures } from '../api/hooks';
+import { IconButton } from '../components/Button';
+import { Icon } from '../components/Icon';
+import { EmptyState, ErrorState, Header, Screen, Skeleton } from '../components/Screen';
+import { Text } from '../components/Text';
+import { Card, Chip, ChipRow, IconTile, ProgressBar } from '../components/ui';
+import { tileColors } from '../lib/colors';
+import { fmtNumber } from '../lib/format';
+import { fonts, useTheme } from '../theme';
 
 type Filter = 'all' | 'prog' | 'new' | 'done';
 
-/** 11 · Study — departments */
+/** 11 · Study — departments (opened from Home → Exams & topics; no longer a tab). */
 export default function Study() {
   const { t } = useTranslation();
   const features = useFeatures();
@@ -30,7 +30,8 @@ export default function Study() {
   const list = all.filter((d) => filter === 'all' || d.status === filter);
 
   return (
-    <Screen onRefresh={() => q.refetch()} bottomInset={TAB_BAR_SPACE}>
+    <Screen onRefresh={() => q.refetch()}>
+      <Header />
       <View style={{ flexDirection: 'row', alignItems: 'flex-start', justifyContent: 'space-between' }}>
         <View style={{ gap: 2, flex: 1 }}>
           <Text variant="h1">{t('study.title', 'Study')}</Text>

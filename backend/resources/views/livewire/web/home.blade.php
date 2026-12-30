@@ -2,45 +2,30 @@
 <div class="flex flex-col gap-5">
     @if ($error)<div class="rounded-2xl bg-warn-bg text-warn px-4 py-3 text-sm" role="alert">{{ $error }}</div>@endif
 
+    {{-- Greeting first, on one line, for every category. --}}
+    <h1 class="font-display text-2xl md:text-3xl font-semibold">{{ ['morning' => 'Good morning', 'afternoon' => 'Good afternoon', 'evening' => 'Good evening'][$h['greeting']] ?? 'Hello' }}{{ $h['first_name'] ? ', '.$h['first_name'] : '' }}</h1>
+
     @if ($plan['tier'] !== 'full')
-        <section class="card p-5 flex flex-col md:flex-row md:items-center gap-4" aria-label="Your free questions">
-            <div class="flex-1 min-w-0">
-                <span class="text-[11px] font-semibold uppercase tracking-[0.08em] text-teal">{{ $plan['tier'] === 'guest' ? 'Trying MedAlbumin' : 'Free account' }}</span>
-                <h2 class="font-display text-xl font-semibold mt-1">{{ $plan['left'] }} of {{ $plan['total'] }} free questions left</h2>
-                <p class="text-sm text-muted mt-1">
+        {{-- Slim free-questions row: ring, how many are left, Start. --}}
+        @php $used = max(0, $plan['total'] - $plan['left']); $pct = $plan['total'] ? round($used / $plan['total'] * 100) : 0; $fc = 2 * M_PI * 16; @endphp
+        <section class="card px-3 py-2.5 flex flex-wrap items-center gap-3 max-w-3xl" aria-label="Your free questions">
+            <svg width="40" height="40" viewBox="0 0 40 40" class="shrink-0" aria-hidden="true">
+                <circle cx="20" cy="20" r="16" fill="none" stroke="#E3F4F6" stroke-width="5"/>
+                @if ($pct > 0)<circle cx="20" cy="20" r="16" fill="none" stroke="#017F8E" stroke-width="5" stroke-linecap="round" stroke-dasharray="{{ round($fc * $pct / 100, 1) }} {{ round($fc, 1) }}" transform="rotate(-90 20 20)"/>@endif
+                <text x="20" y="24" text-anchor="middle" class="font-display" font-size="11" font-weight="700" fill="#062A5E">{{ $plan['left'] }}</text>
+            </svg>
+            <div class="flex-1 min-w-[150px]">
+                <p class="text-sm font-semibold text-navy">{{ $plan['left'] > 0 ? $plan['left'].' free questions left' : 'Free questions done' }}</p>
+                <p class="text-xs text-muted">
                     @if ($plan['tier'] === 'guest')
-                        Create a free account to save your progress and get {{ $plan['more'] }} more free questions.
+                        <a href="{{ route('webapp.login', ['mode' => 'signup']) }}" class="font-semibold text-teal">Create a free account</a>{{ $plan['more'] ? ' for '.$plan['more'].' more' : ' to save progress' }}
                     @else
-                        Full access opens every question, past paper and note, here and in the app.
+                        {{ $used }} of {{ $plan['total'] }} answered · <a href="{{ route('pay.show') }}" class="font-semibold text-teal">Get full access</a>
                     @endif
                 </p>
             </div>
-            <div class="flex flex-wrap gap-2">
-                @if ($plan['left'] > 0)<button type="button" wire:click="startFree" class="btn btn-primary">Start free questions</button>@endif
-                @if ($plan['tier'] === 'guest')
-                    <a href="{{ route('webapp.login', ['mode' => 'signup']) }}" class="btn btn-light no-underline">Create a free account</a>
-                @else
-                    <a href="{{ route('pay.show') }}" class="btn btn-light no-underline">Get full access</a>
-                @endif
-            </div>
+            @if ($plan['left'] > 0)<button type="button" wire:click="startFree" class="btn btn-primary h-9 px-4 rounded-full text-sm">Start →</button>@endif
         </section>
-    @endif
-    <div @class(['hidden' => $audience !== 'resident' && $audience !== 'highschool'])>
-        <h1 class="font-display text-3xl font-semibold">{{ ['morning' => 'Good morning', 'afternoon' => 'Good afternoon', 'evening' => 'Good evening'][$h['greeting']] ?? 'Hello' }}{{ $h['first_name'] ? ', '.$h['first_name'] : '' }}</h1>
-        <p class="text-sm text-muted mt-1">
-            {{ number_format($h['stats']['answered']) }} answered · {{ $h['stats']['accuracy'] }}% accuracy · {{ $h['stats']['streak'] }}-day streak
-        </p>
-    </div>
-
-    @if ($announcements)
-        @php $webLinks = ['PastPapers' => 'webapp.papers', 'Notes' => 'webapp.notes', 'Progress' => 'webapp.progress', 'QuizBuilder' => 'webapp.study']; @endphp
-        <div class="flex gap-3 overflow-x-auto snap-x snap-mandatory pb-1 -mx-1 px-1" aria-label="Announcements">
-            @foreach ($announcements as $a)
-                <x-announcement-card class="snap-start shrink-0 w-[88%] sm:w-[440px]"
-                    :title="$a['title']" :body="$a['body']" :action="$a['action_label']" :image="$a['image_url']" :tone="$a['tone']"
-                    :href="isset($webLinks[$a['link'] ?? '']) ? route($webLinks[$a['link']]) : null" />
-            @endforeach
-        </div>
     @endif
 
     @if ($audience === 'resident')
@@ -78,7 +63,6 @@
         @php
             $r = $h['readiness'];
             $started = $r['status'] !== 'getting_started';
-            $hello = ['morning' => 'Good morning', 'afternoon' => 'Good afternoon', 'evening' => 'Good evening'][$h['greeting']] ?? 'Hello';
             $circ = 2 * M_PI * 42;
             $perDay = collect($h['week'])->map(fn ($d) => $d['answered'] ?? ($d['studied'] ? 1 : 0))->values();
             $max = max(1, $perDay->max());
@@ -88,8 +72,7 @@
         @endphp
 
         <header class="flex flex-col gap-2 max-w-3xl">
-            <span class="text-xs font-semibold uppercase tracking-[0.08em] text-muted">{{ $hello }}{{ $h['first_name'] ? ', '.$h['first_name'] : '' }}</span>
-            <h1 class="font-display text-[clamp(28px,3.2vw,40px)] leading-[1.12] font-semibold tracking-[-0.01em]">
+            <h1 class="font-display text-[clamp(22px,2.6vw,32px)] leading-[1.12] font-semibold tracking-[-0.01em]">
                 @if ($started)
                     You’re <span class="text-teal">{{ $r['score'] }}% ready</span> for {{ $r['exam_label'] ?: 'your exam' }}.
                 @else
@@ -197,6 +180,18 @@
                 </a>
             @endforeach
         </section>
+    @endif
+
+    @if ($announcements)
+        <h2 class="h-section -mb-2">What’s new</h2>
+        @php $webLinks = ['PastPapers' => 'webapp.papers', 'Notes' => 'webapp.notes', 'Progress' => 'webapp.progress', 'QuizBuilder' => 'webapp.study']; @endphp
+        <div class="flex gap-3 overflow-x-auto snap-x snap-mandatory pb-1 -mx-1 px-1" aria-label="Announcements">
+            @foreach ($announcements as $a)
+                <x-announcement-card class="snap-start shrink-0 w-[80%] sm:w-[380px]"
+                    :title="$a['title']" :body="$a['body']" :action="$a['action_label']" :image="$a['image_url']" :tone="$a['tone']"
+                    :href="isset($webLinks[$a['link'] ?? '']) ? route($webLinks[$a['link']]) : null" />
+            @endforeach
+        </div>
     @endif
     @include('livewire.web._mode-picker')
 </div>

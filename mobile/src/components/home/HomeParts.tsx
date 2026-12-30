@@ -7,7 +7,6 @@ import { fmtNumber } from '../../lib/format';
 import { useAuth } from '../../store/auth';
 import { useSettings } from '../../store/settings';
 import { fonts, useTheme } from '../../theme';
-import { Brand } from '../Brand';
 import { IconButton } from '../Button';
 import { Icon, IconName } from '../Icon';
 import { Skeleton } from '../Screen';
@@ -21,53 +20,59 @@ export function useAudienceLabel(a: Audience | null): string {
   return t('hub.medical', 'Medical students');
 }
 
-/** Brand, a "switch category" chip (back to the hub), notifications and the profile picture. */
+/** Greeting by the phone's clock: morning until 12, afternoon until 17, then evening. */
+export function useGreeting(): string {
+  const { t } = useTranslation();
+  const h = new Date().getHours();
+  if (h < 12) return t('dash.hello_morning', 'Good morning');
+  if (h < 17) return t('dash.hello_afternoon', 'Good afternoon');
+  return t('dash.hello_evening', 'Good evening');
+}
+
+/**
+ * One compact row at the top of every Home: greeting and name, the category switch underneath,
+ * then notifications and the profile picture on the right.
+ */
 export function HomeTopBar({ unread, avatarUrl, initials }: { unread?: boolean; avatarUrl?: string | null; initials?: string }) {
   const { t } = useTranslation();
-  const { c, dark } = useTheme();
+  const { c } = useTheme();
   const router = useRouter();
   const user = useAuth((s) => s.user);
   const audience = useSettings((s) => s.audience);
   const label = useAudienceLabel(audience);
+  const hello = useGreeting();
+  const first = user && !user.is_guest ? (user.name ?? '').trim().split(/\s+/)[0] : '';
 
   return (
-    <View style={{ gap: 12 }}>
-      <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
-        <Brand size={40} onDark={dark} tagline={false} />
-        <View style={{ flexDirection: 'row', gap: 6, alignItems: 'center' }}>
-          <IconButton icon="bell" label={t('home.notifications', 'Notifications')} onPress={() => router.push('/notifications')} badge={!!unread} />
-          <Pressable accessibilityRole="button" accessibilityLabel={t('tabs.profile', 'Profile')} onPress={() => router.push('/(tabs)/profile')}>
-            {avatarUrl ? (
-              <Image source={{ uri: avatarUrl }} style={{ width: 40, height: 40, borderRadius: 20 }} />
-            ) : (
-              <View style={{ width: 40, height: 40, borderRadius: 20, backgroundColor: c.skyBg, alignItems: 'center', justifyContent: 'center' }}>
-                <Text style={{ fontFamily: fonts.bodySemibold, fontSize: 14 }} color={c.teal}>
-                  {initials ?? user?.initials ?? ''}
-                </Text>
-              </View>
-            )}
-          </Pressable>
-        </View>
+    <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+      <View style={{ flex: 1, gap: 4 }}>
+        <Text style={{ fontFamily: fonts.display, fontSize: 22, lineHeight: 27, letterSpacing: -0.3 }} numberOfLines={1}>
+          {first ? `${hello}, ${first}` : hello}
+        </Text>
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel={t('hub.switch_a11y', 'Category: {name}. Switch category', { name: label })}
+          onPress={() => router.push('/hub')}
+          hitSlop={8}
+          style={({ pressed }) => ({ alignSelf: 'flex-start', flexDirection: 'row', alignItems: 'center', gap: 4, opacity: pressed ? 0.6 : 1 })}
+        >
+          <Text style={{ fontFamily: fonts.bodySemibold, fontSize: 13 }} color={c.teal} numberOfLines={1}>
+            {label}
+          </Text>
+          <Icon name="chevronDown" size={14} color={c.teal} strokeWidth={2.2} />
+        </Pressable>
       </View>
-      <Pressable
-        accessibilityRole="button"
-        accessibilityLabel={t('hub.switch_a11y', 'Category: {name}. Switch category', { name: label })}
-        onPress={() => router.push('/hub')}
-        style={({ pressed }) => ({
-          alignSelf: 'flex-start',
-          flexDirection: 'row',
-          alignItems: 'center',
-          gap: 6,
-          height: 34,
-          paddingHorizontal: 12,
-          borderRadius: 99,
-          backgroundColor: c.chip,
-          opacity: pressed ? 0.8 : 1,
-        })}
-      >
-        <Icon name="refresh" size={14} color={c.textSoft} strokeWidth={2} />
-        <Text style={{ fontFamily: fonts.bodySemibold, fontSize: 13 }}>{label}</Text>
-        <Icon name="chevronDown" size={14} color={c.textSoft} strokeWidth={2} />
+      <IconButton icon="bell" label={t('home.notifications', 'Notifications')} onPress={() => router.push('/notifications')} badge={!!unread} />
+      <Pressable accessibilityRole="button" accessibilityLabel={t('tabs.profile', 'Profile')} onPress={() => router.push('/(tabs)/profile')} hitSlop={4}>
+        {avatarUrl ? (
+          <Image source={{ uri: avatarUrl }} style={{ width: 42, height: 42, borderRadius: 21 }} />
+        ) : (
+          <View style={{ width: 42, height: 42, borderRadius: 21, backgroundColor: c.skyBg, alignItems: 'center', justifyContent: 'center' }}>
+            <Text style={{ fontFamily: fonts.bodySemibold, fontSize: 14 }} color={c.teal}>
+              {initials ?? user?.initials ?? ''}
+            </Text>
+          </View>
+        )}
       </Pressable>
     </View>
   );

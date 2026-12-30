@@ -5,7 +5,6 @@
     $audienceLabel = \App\Support\Audience::ALL[$audience ?? ''] ?? null;
     $nav = [
         ['webapp.home', 'Home', 'home'],
-        ['webapp.study', 'Study', 'book'],
         ['webapp.progress', 'Progress', 'chart'],
         ['webapp.notes', 'Notes', 'note'],
         ['webapp.profile', 'Profile', 'user'],
@@ -77,10 +76,13 @@
         </main>
 
         {{-- Bottom tabs (phone-size browsers) --}}
-        <nav class="md:hidden fixed bottom-3 inset-x-3 h-16 rounded-3xl bg-navy flex items-center justify-around shadow-lg z-40">
+        {{-- Floating pill, icons only (labels stay for screen readers), like the phone app. --}}
+        <nav class="md:hidden fixed left-1/2 -translate-x-1/2 bottom-[max(14px,env(safe-area-inset-bottom))] h-[60px] px-2 gap-1.5 rounded-full bg-white border border-navy/5 flex items-center shadow-[0_8px_24px_rgba(6,42,94,0.16)] z-40" aria-label="Main">
             @foreach ($nav as [$route, $label, $icon])
-                <a href="{{ route($route) }}" wire:navigate class="flex flex-col items-center gap-0.5 no-underline text-[11px] {{ request()->routeIs($route.'*') ? 'text-accent' : 'text-haze' }}">
-                    <x-icon :name="$icon" class="w-5 h-5"/>{{ $label }}
+                @php $on = request()->routeIs($route.'*'); @endphp
+                <a href="{{ route($route) }}" wire:navigate aria-label="{{ $label }}" @if ($on) aria-current="page" @endif
+                   class="w-14 h-11 rounded-full flex items-center justify-center no-underline transition active:scale-90 {{ $on ? 'bg-navy text-white' : 'text-slate' }}">
+                    <x-icon :name="$icon" class="w-[22px] h-[22px]"/>
                 </a>
             @endforeach
         </nav>

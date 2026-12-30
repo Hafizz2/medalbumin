@@ -16,33 +16,24 @@ import { Ring } from '../ui';
 export function ReadyHeadline({ h }: { h: Home }) {
   const { t } = useTranslation();
   const { c } = useTheme();
-  const name = h.first_name ?? '';
-  const hello = {
-    morning: t('dash.hello_morning', 'Good morning'),
-    afternoon: t('dash.hello_afternoon', 'Good afternoon'),
-    evening: t('dash.hello_evening', 'Good evening'),
-  }[h.greeting];
   const r = h.readiness;
   const weak = r.weak_areas[0];
   const started = r.status !== 'getting_started';
 
   return (
-    <View style={{ gap: 6 }}>
-      <Text variant="overline" muted>
-        {name ? `${hello}, ${name}` : hello}
-      </Text>
+    <View style={{ gap: 4 }}>
       {started ? (
-        <Text style={{ fontFamily: fonts.display, fontSize: 28, lineHeight: 33, letterSpacing: -0.4 }}>
+        <Text style={{ fontFamily: fonts.display, fontSize: 23, lineHeight: 28, letterSpacing: -0.4 }}>
           {t('dash.ready_pre', 'You’re ')}
-          <Text style={{ fontFamily: fonts.display, fontSize: 28, lineHeight: 33 }} color={c.teal}>
+          <Text style={{ fontFamily: fonts.display, fontSize: 23, lineHeight: 28 }} color={c.teal}>
             {t('dash.ready_pct', '{n}% ready', { n: r.score })}
           </Text>
           {t('dash.ready_post', ' for {exam}.', { exam: r.exam_label || t('dash.your_exam', 'your exam') })}
         </Text>
       ) : (
-        <Text style={{ fontFamily: fonts.display, fontSize: 28, lineHeight: 33, letterSpacing: -0.4 }}>
+        <Text style={{ fontFamily: fonts.display, fontSize: 23, lineHeight: 28, letterSpacing: -0.4 }}>
           {t('dash.start_pre', 'Let’s find out ')}
-          <Text style={{ fontFamily: fonts.display, fontSize: 28, lineHeight: 33 }} color={c.teal}>
+          <Text style={{ fontFamily: fonts.display, fontSize: 23, lineHeight: 28 }} color={c.teal}>
             {t('dash.start_hl', 'where you stand')}
           </Text>
           .

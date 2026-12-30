@@ -68,11 +68,11 @@
                     @endif
                 </div>
 
-                <article class="card card-pad flex flex-col gap-4">
+                <article class="card p-4 md:p-6 flex flex-col gap-3">
                     <span class="text-xs text-muted">{{ $question['breadcrumb'] }}</span>
-                    <div class="text-lg leading-relaxed">{!! nl2br(e($question['stem'])) !!}</div>
+                    <div class="text-[15px] md:text-base leading-relaxed">{!! nl2br(e($question['stem'])) !!}</div>
                     @if ($question['image'])<img src="{{ $question['image']['url'] }}" alt="{{ $question['image']['caption'] }}" class="rounded-2xl max-h-80 object-contain bg-page">@endif
-                    <div class="flex flex-col gap-2" role="radiogroup" aria-label="Answers">
+                    <div class="flex flex-col gap-1.5" role="radiogroup" aria-label="Answers">
                         @foreach ($question['options'] as $o)
                             @php
                                 $isRight = $revealed && $o['key'] === $question['correct_option'];
@@ -85,8 +85,8 @@
                             <button type="button" role="radio" aria-checked="{{ $isPicked ? 'true' : 'false' }}" wire:key="opt-{{ $question['id'] }}-{{ $o['key'] }}"
                                     @if ($canPick) wire:click="choose({{ $question['id'] }}, '{{ $o['key'] }}')" @else disabled @endif
                                     aria-label="{{ $o['label'] }}. {{ strip_tags($o['text']) }}{{ $isRight ? ', correct answer' : ($isWrongPick ? ', your answer, wrong' : ($isPicked ? ', your answer' : '')) }}"
-                                    class="text-left rounded-2xl border-2 px-4 py-3 flex gap-3 items-center transition-colors {{ $tone }}">
-                                <span class="w-8 h-8 shrink-0 rounded-lg flex items-center justify-center font-semibold text-sm {{ $badge }}">
+                                    class="text-left rounded-xl border-[1.5px] px-2.5 py-2 flex gap-2.5 items-center text-sm transition-colors {{ $tone }}">
+                                <span class="w-7 h-7 shrink-0 rounded-lg flex items-center justify-center font-semibold text-xs {{ $badge }}">
                                     @if ($isRight)<x-icon name="check" size="16" stroke="2.8"/>@elseif ($isWrongPick)<x-icon name="x" size="16" stroke="2.8"/>@else{{ $o['label'] }}@endif
                                 </span>
                                 <span class="flex-1">{{ $o['text'] }}</span>

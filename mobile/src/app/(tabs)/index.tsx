@@ -42,7 +42,6 @@ function MedicalHome() {
   return (
     <Screen onRefresh={() => home.refetch()} bottomInset={TAB_BAR_SPACE} contentStyle={{ gap: 10 }}>
       <HomeTopBar unread={!!h?.unread_notifications} avatarUrl={h?.avatar_url} initials={h?.initials} />
-      <AnnouncementCarousel />
       <AccessCard />
       <ReminderPrompt />
 
@@ -70,6 +69,8 @@ function MedicalHome() {
             }
           />
 
+          <AnnouncementCarousel />
+
           {/* Study plan */}
           <Pressable
             accessibilityRole="button"
@@ -91,7 +92,7 @@ function MedicalHome() {
           <SectionTitle title={t('home.study_title', 'Study')} />
           <View style={{ gap: 10 }}>
             <BigLink icon="note" title={t('home.past_questions', 'Past questions')} sub={t('home.past_questions_sub', 'Real exam papers, 2018–2025')} bg={c.tealSoft} ink={c.teal} onPress={() => router.push('/papers')} />
-            <BigLink icon="book" title={t('home.exams_topics', 'Exams & topics')} sub={t('home.exams_topics_sub', 'Practise by subject and topic')} bg={c.skyBg} ink={c.sky} onPress={() => router.push('/(tabs)/study')} />
+            <BigLink icon="book" title={t('home.exams_topics', 'Exams & topics')} sub={t('home.exams_topics_sub', 'Practise by subject and topic')} bg={c.skyBg} ink={c.sky} onPress={() => router.push('/study')} />
             <BigLink icon="question" title={t('home.practice', 'Practice')} sub={t('home.practice_quiz_sub', 'Build a quiz from any subjects')} bg={c.plumBg} ink={c.plum} onPress={() => router.push('/quiz/builder')} />
             <BigLink icon="cards" title={t('home.notes_title', 'Notes')} sub={t('home.notes_sub', 'Organised notes by subject')} bg={c.sandBg} ink={c.sand} onPress={() => router.push('/(tabs)/notes')} />
             {features.match ? (
@@ -146,7 +147,6 @@ function ResidentHome() {
   return (
     <Screen onRefresh={async () => void (await Promise.all([home.refetch(), departments.refetch()]))} bottomInset={TAB_BAR_SPACE} contentStyle={{ gap: 14 }}>
       <HomeTopBar unread={!!h?.unread_notifications} avatarUrl={h?.avatar_url} initials={h?.initials} />
-      <AnnouncementCarousel />
       <AccessCard />
       <ReminderPrompt />
       {features.match ? (
@@ -165,6 +165,7 @@ function ResidentHome() {
       ) : (
         <DepartmentGrid items={departments.data?.data} loading={departments.isLoading} onOpen={(d) => router.push(`/department/${d.id}`)} />
       )}
+      <AnnouncementCarousel />
     </Screen>
   );
 }
@@ -184,7 +185,6 @@ function HighSchoolHome() {
   return (
     <Screen onRefresh={async () => void (await Promise.all([home.refetch(), subjects.refetch()]))} bottomInset={TAB_BAR_SPACE} contentStyle={{ gap: 14 }}>
       <HomeTopBar unread={!!h?.unread_notifications} avatarUrl={h?.avatar_url} initials={h?.initials} />
-      <AnnouncementCarousel />
       <AccessCard />
       <ReminderPrompt />
       <View style={{ gap: 2 }}>
@@ -245,6 +245,7 @@ function HighSchoolHome() {
           )}
         </>
       ) : null}
+      <AnnouncementCarousel />
     </Screen>
   );
 }

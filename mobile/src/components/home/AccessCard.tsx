@@ -6,10 +6,9 @@ import { useQuizLauncher } from '../../hooks/useQuizLauncher';
 import { useAuth } from '../../store/auth';
 import { useSettings } from '../../store/settings';
 import { fonts, useTheme } from '../../theme';
-import { Button } from '../Button';
 import { Icon } from '../Icon';
 import { Text } from '../Text';
-import { Card, IconTile } from '../ui';
+import { Card, IconTile, Ring } from '../ui';
 
 /**
  * Home card about what the student can open.
@@ -60,34 +59,45 @@ export function AccessCard() {
   const start = () =>
     quiz.launch({ source: 'builder', mode: 'practice', size: Math.max(5, Math.min(200, left || total)), pools: left > 0 ? ['unused'] : ['all'], title: t('access.free_title', 'Free questions') });
 
+  const pct = total ? Math.round(((total - left) / total) * 100) : 0;
+  const canStart = left > 0 || !guest;
+
+  // One slim row: progress ring, how many are left, and a small Start pill. Guests get a one-line sign-up link.
   return (
-    <Card style={{ padding: 16, gap: 12 }}>
-      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
-        <IconTile icon="sparkle" bg={c.tealSoft} ink={c.teal} />
-        <View style={{ flex: 1, gap: 2 }}>
-          <Text style={{ fontFamily: fonts.bodySemibold, fontSize: 12, letterSpacing: 0.6, textTransform: 'uppercase' }} color={c.teal}>
-            {guest ? t('access.guest_label', 'No account needed') : t('access.free_label', 'Free account')}
+    <View style={{ backgroundColor: c.card, borderRadius: 18, borderWidth: 1, borderColor: c.line, paddingVertical: 10, paddingLeft: 10, paddingRight: 10, gap: 8 }}>
+      <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+        <Ring value={pct} size={38} stroke={4.5} color={c.teal} track={c.tealSoft} label={String(left)} labelColor={c.text} />
+        <View style={{ flex: 1, gap: 1 }}>
+          <Text style={{ fontFamily: fonts.bodySemibold, fontSize: 14, lineHeight: 18 }} numberOfLines={1}>
+            {left > 0 ? t('access.left_short', '{left} free questions left', { left }) : t('access.done_short', 'Free questions done')}
           </Text>
-          <Text variant="bodyStrong">
-            {left > 0
-              ? t('access.left', '{left} of {total} free questions left', { left, total })
-              : t('access.done', 'You answered all {total} free questions', { total })}
+          <Text variant="caption" muted numberOfLines={1}>
+            {guest ? t('access.guest_label', 'No account needed') : t('access.of_total', '{used} of {total} answered', { used: total - left, total })}
           </Text>
-          {guest ? (
-            <Text variant="caption" muted>
-              {more > 0
-                ? t('access.guest_more', 'Create a free account to save your progress and get {count} more free questions.', { count: more })
-                : t('access.guest_save', 'Create a free account to save your progress.')}
-            </Text>
-          ) : null}
         </View>
-      </View>
-      <View style={{ flexDirection: 'row', gap: 8 }}>
-        {left > 0 || !guest ? (
-          <Button size="md" style={{ flex: 1 }} title={left > 0 ? t('access.start', 'Start free questions') : t('access.practise_again', 'Practise them again')} loading={quiz.starting} onPress={start} variant={guest && left === 0 ? 'light' : 'primary'} />
+        {canStart ? (
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel={left > 0 ? t('access.start', 'Start free questions') : t('access.practise_again', 'Practise them again')}
+            onPress={start}
+            disabled={quiz.starting}
+            style={({ pressed }) => ({ height: 34, paddingHorizontal: 14, borderRadius: 99, backgroundColor: c.navy, flexDirection: 'row', alignItems: 'center', gap: 4, opacity: pressed || quiz.starting ? 0.75 : 1 })}
+          >
+            <Text style={{ fontFamily: fonts.bodySemibold, fontSize: 13 }} color={c.onNavy}>
+              {left > 0 ? t('access.start_short', 'Start') : t('access.again_short', 'Again')}
+            </Text>
+            <Icon name="arrowRight" size={14} color={c.onNavy} strokeWidth={2.2} />
+          </Pressable>
         ) : null}
-        {guest ? <Button size="md" style={{ flex: 1 }} variant={left > 0 ? 'light' : 'primary'} title={t('access.create', 'Create a free account')} onPress={() => router.push('/sign-in?mode=signup')} /> : null}
       </View>
-    </Card>
+      {guest ? (
+        <Pressable accessibilityRole="button" onPress={() => router.push('/sign-in?mode=signup')} hitSlop={6} style={{ flexDirection: 'row', alignItems: 'center', gap: 6, paddingLeft: 4 }}>
+          <Icon name="sparkle" size={13} color={c.teal} />
+          <Text variant="caption" color={c.teal} style={{ fontFamily: fonts.bodySemibold, flex: 1 }} numberOfLines={1}>
+            {more > 0 ? t('access.guest_more_short', 'Create a free account for {count} more', { count: more }) : t('access.guest_save_short', 'Create a free account to save progress')}
+          </Text>
+        </Pressable>
+      ) : null}
+    </View>
   );
 }

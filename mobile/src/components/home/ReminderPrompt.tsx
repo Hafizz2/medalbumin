@@ -1,14 +1,13 @@
 import { useFocusEffect } from 'expo-router';
 import { useCallback, useState } from 'react';
-import { View } from 'react-native';
+import { Pressable, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
 import { registerPushToken } from '../../hooks/usePushNotifications';
 import { permissionState, PermissionState, requestPermission } from '../../lib/notifications';
 import { useSettings } from '../../store/settings';
-import { useTheme } from '../../theme';
-import { Button } from '../Button';
+import { fonts, useTheme } from '../../theme';
+import { Icon } from '../Icon';
 import { Text } from '../Text';
-import { Card, IconTile } from '../ui';
 
 /**
  * Asks, in our own words first, whether the student wants study reminders. Only a "Turn on"
@@ -44,27 +43,30 @@ export function ReminderPrompt() {
     if (p === 'granted') void registerPushToken();
   };
 
+  // One slim row: bell, a short question, a Turn on pill and a close button.
   return (
-    <Card tone="navy" style={{ padding: 16, gap: 12 }}>
-      <View style={{ flexDirection: 'row', gap: 12, alignItems: 'center' }}>
-        <IconTile icon="bell" bg="rgba(255,255,255,0.1)" ink={c.accent} />
-        <View style={{ flex: 1, gap: 2 }}>
-          <Text variant="bodyStrong" color={c.onNavy}>
-            {t('remind.prompt_title', 'Get a daily study reminder?')}
-          </Text>
-          <Text variant="caption" color={c.onNavySoft}>
-            {t('remind.prompt_body_v2', 'One reminder at {time} on days you haven’t studied, your exam countdown, and updates about your account. Change it any time in Profile → Notifications.', { time: label })}
-          </Text>
-        </View>
+    <View style={{ backgroundColor: c.navy, borderRadius: 18, paddingVertical: 10, paddingLeft: 12, paddingRight: 8, flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+      <Icon name="bell" size={18} color={c.accent} />
+      <View style={{ flex: 1, gap: 1 }}>
+        <Text style={{ fontFamily: fonts.bodySemibold, fontSize: 14, lineHeight: 18 }} color={c.onNavy} numberOfLines={1}>
+          {t('remind.prompt_title_short', 'Daily study reminder?')}
+        </Text>
+        <Text variant="caption" color={c.onNavySoft} numberOfLines={2}>
+          {t('remind.prompt_body_short', 'At {time} on days you haven’t studied.', { time: label })}
+        </Text>
       </View>
-      <View style={{ flexDirection: 'row', gap: 8 }}>
-        <View style={{ flex: 1 }}>
-          <Button title={t('remind.turn_on', 'Turn on')} variant="accent" size="md" onPress={turnOn} />
-        </View>
-        <View style={{ flex: 1 }}>
-          <Button title={t('remind.not_now', 'Not now')} variant="light" size="md" onPress={() => setDone(true)} />
-        </View>
-      </View>
-    </Card>
+      <Pressable
+        accessibilityRole="button"
+        onPress={turnOn}
+        style={({ pressed }) => ({ height: 34, paddingHorizontal: 14, borderRadius: 99, backgroundColor: c.accent, justifyContent: 'center', opacity: pressed ? 0.8 : 1 })}
+      >
+        <Text style={{ fontFamily: fonts.bodySemibold, fontSize: 13 }} color="#062A5E">
+          {t('remind.turn_on', 'Turn on')}
+        </Text>
+      </Pressable>
+      <Pressable accessibilityRole="button" accessibilityLabel={t('remind.not_now', 'Not now')} onPress={() => setDone(true)} hitSlop={8} style={{ padding: 4 }}>
+        <Icon name="close" size={16} color={c.onNavySoft} />
+      </Pressable>
+    </View>
   );
 }

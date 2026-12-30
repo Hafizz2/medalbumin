@@ -29,32 +29,32 @@ export function OptionButton({ option, state, onPress, large, disabled }: { opti
         onPress();
       }}
       style={({ pressed }) => ({
-        minHeight: 52,
-        borderRadius: 16,
-        paddingVertical: 8,
-        paddingLeft: 8,
-        paddingRight: 14,
+        minHeight: 46,
+        borderRadius: 14,
+        paddingVertical: 7,
+        paddingLeft: 7,
+        paddingRight: 12,
         flexDirection: 'row',
         alignItems: 'center',
-        gap: 12,
+        gap: 10,
         backgroundColor: s.bg,
-        borderWidth: 1.5,
+        borderWidth: 1.2,
         borderColor: s.border,
         opacity: state === 'dim' ? 0.7 : pressed ? 0.85 : 1,
       })}
     >
-      <View style={{ width: 34, height: 34, borderRadius: 11, backgroundColor: s.badgeBg, alignItems: 'center', justifyContent: 'center' }}>
+      <View style={{ width: 28, height: 28, borderRadius: 9, backgroundColor: s.badgeBg, alignItems: 'center', justifyContent: 'center' }}>
         {state === 'correct' ? (
-          <Icon name="check" size={16} color={s.badgeInk} strokeWidth={2.8} />
+          <Icon name="check" size={14} color={s.badgeInk} strokeWidth={2.8} />
         ) : state === 'wrong' ? (
-          <Icon name="close" size={16} color={s.badgeInk} strokeWidth={2.8} />
+          <Icon name="close" size={14} color={s.badgeInk} strokeWidth={2.8} />
         ) : (
-          <Text style={{ fontFamily: fonts.bodySemibold, fontSize: 14 }} color={s.badgeInk}>
+          <Text style={{ fontFamily: fonts.bodySemibold, fontSize: 13 }} color={s.badgeInk}>
             {option.label}
           </Text>
         )}
       </View>
-      <Text style={{ flex: 1, fontFamily: fonts.bodyMedium, fontSize: large ? 17 : 15, lineHeight: large ? 23 : 21 }}>{option.text}</Text>
+      <Text style={{ flex: 1, fontFamily: fonts.bodyMedium, fontSize: large ? 16 : 14, lineHeight: large ? 22 : 19 }}>{option.text}</Text>
       {option.pick_pct !== null ? (
         <Text variant="mono" style={{ fontSize: 12 }} color={c.textSoft}>
           {option.pick_pct}%

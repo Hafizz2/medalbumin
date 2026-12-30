@@ -1,18 +1,16 @@
 import * as Haptics from 'expo-haptics';
 import { Redirect, Tabs } from 'expo-router';
 import type { ComponentProps } from 'react';
-import { Pressable, View } from 'react-native';
+import { Image, Pressable, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useTranslation } from 'react-i18next';
 import { Icon, IconName } from '../../components/Icon';
-import { Text } from '../../components/Text';
 import { useAuth } from '../../store/auth';
 import { useSettings } from '../../store/settings';
-import { fonts, useTheme } from '../../theme';
+import { useTheme } from '../../theme';
 
 const TABS: { name: string; icon: IconName; key: string; label: string }[] = [
   { name: 'index', icon: 'home', key: 'tabs.home', label: 'Home' },
-  { name: 'study', icon: 'book', key: 'tabs.study', label: 'Study' },
   { name: 'progress', icon: 'chart', key: 'tabs.progress', label: 'Progress' },
   { name: 'notes', icon: 'note', key: 'tabs.notes', label: 'Notes' },
   { name: 'profile', icon: 'user', key: 'tabs.profile', label: 'Profile' },
@@ -20,14 +18,18 @@ const TABS: { name: string; icon: IconName; key: string; label: string }[] = [
 
 type TabBarProps = Parameters<NonNullable<ComponentProps<typeof Tabs>['tabBar']>>[0];
 
-/** Floating navy tab bar from the design. */
+/**
+ * Floating pill tab bar, icons only (like the current Instagram / Pinterest bars).
+ * The active tab gets a filled navy bubble; Profile shows the student's photo when there is one.
+ * Labels stay for screen readers.
+ */
 function TabBar({ state, emitter, navigateToTab }: TabBarProps) {
-  const { c } = useTheme();
+  const { c, dark } = useTheme();
   const { t } = useTranslation();
   const insets = useSafeAreaInsets();
+  const user = useAuth((s) => s.user);
   const labels: Record<string, string> = {
     index: t('tabs.home', 'Home'),
-    study: t('tabs.study', 'Study'),
     progress: t('tabs.progress', 'Progress'),
     notes: t('tabs.notes', 'Notes'),
     profile: t('tabs.profile', 'Profile'),
@@ -37,21 +39,22 @@ function TabBar({ state, emitter, navigateToTab }: TabBarProps) {
     <View
       style={{
         position: 'absolute',
-        left: 12,
-        right: 12,
-        bottom: Math.max(insets.bottom, 12) + 4,
-        height: 68,
-        borderRadius: 24,
-        backgroundColor: '#062A5E',
+        alignSelf: 'center',
+        bottom: Math.max(insets.bottom, 10) + 6,
+        height: 62,
+        borderRadius: 99,
+        paddingHorizontal: 8,
+        gap: 6,
+        backgroundColor: c.card,
+        borderWidth: 1,
+        borderColor: dark ? 'rgba(255,255,255,0.08)' : 'rgba(6,42,94,0.06)',
         flexDirection: 'row',
         alignItems: 'center',
-        justifyContent: 'space-around',
-        paddingHorizontal: 6,
         shadowColor: '#062A5E',
-        shadowOpacity: 0.25,
-        shadowRadius: 16,
+        shadowOpacity: dark ? 0.4 : 0.16,
+        shadowRadius: 20,
         shadowOffset: { width: 0, height: 8 },
-        elevation: 10,
+        elevation: 12,
       }}
     >
       {state.routes.map((route, i) => {
@@ -59,12 +62,14 @@ function TabBar({ state, emitter, navigateToTab }: TabBarProps) {
         if (!tab) return null;
         const focused = state.index === i;
         const label = labels[tab.name] ?? tab.label;
+        const ink = focused ? '#FFFFFF' : dark ? '#94A6C4' : '#6B7A90';
         return (
           <Pressable
             key={route.key}
             accessibilityRole="tab"
             accessibilityState={{ selected: focused }}
             accessibilityLabel={label}
+            hitSlop={4}
             onPress={() => {
               const event = emitter.emit({ type: 'tabPress', target: route.key, canPreventDefault: true });
               if (!focused && !event.defaultPrevented) {
@@ -72,12 +77,21 @@ function TabBar({ state, emitter, navigateToTab }: TabBarProps) {
                 navigateToTab(route.key);
               }
             }}
-            style={{ minWidth: 56, height: 52, paddingHorizontal: 6, borderRadius: 16, alignItems: 'center', justifyContent: 'center', gap: 3, backgroundColor: focused ? '#12407F' : 'transparent' }}
+            style={({ pressed }) => ({
+              width: 58,
+              height: 46,
+              borderRadius: 99,
+              alignItems: 'center',
+              justifyContent: 'center',
+              backgroundColor: focused ? (dark ? c.teal : '#062A5E') : 'transparent',
+              transform: [{ scale: pressed ? 0.92 : 1 }],
+            })}
           >
-            <Icon name={tab.icon} size={20} color={focused ? c.accent : '#94A6C4'} />
-            <Text style={{ fontFamily: focused ? fonts.bodySemibold : fonts.bodyMedium, fontSize: 11, lineHeight: 13 }} color={focused ? c.accent : '#94A6C4'} numberOfLines={1}>
-              {label}
-            </Text>
+            {tab.name === 'profile' && user?.avatar_url ? (
+              <Image source={{ uri: user.avatar_url }} style={{ width: 26, height: 26, borderRadius: 13, borderWidth: 2, borderColor: focused ? c.accent : 'transparent' }} />
+            ) : (
+              <Icon name={tab.icon} size={22} color={ink} strokeWidth={focused ? 2.3 : 1.9} />
+            )}
           </Pressable>
         );
       })}

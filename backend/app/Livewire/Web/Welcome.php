@@ -2,9 +2,7 @@
 
 namespace App\Livewire\Web;
 
-use App\Http\Controllers\Api\V1\CatalogController;
 use App\Services\ContentAccess;
-use App\Web\ApiBridge;
 use App\Web\WebSession;
 use Livewire\Attributes\Layout;
 use Livewire\Attributes\Title;
@@ -40,9 +38,6 @@ class Welcome extends Component
 
     public function render(ContentAccess $access)
     {
-        // The same numbers as the phone app's welcome (GET /config → counts).
-        $counts = ApiBridge::call(CatalogController::class, 'config')['counts'] ?? [];
-
-        return view('livewire.web.welcome', ['free' => $access->guestQuestionLimit(), 'counts' => $counts]);
+        return view('livewire.web.welcome', ['free' => $access->guestQuestionLimit()]);
     }
 }

@@ -38,7 +38,7 @@ class WebAppTest extends TestCase
         $this->seed(AudienceSeeder::class);
         $this->get('/app/welcome')->assertOk()
             ->assertSee('Try 10 free questions')->assertSee('Create a free account')->assertSee('Log in')
-            ->assertSee('Residents &amp; specialists', false)->assertSee('Medical students')->assertSee('High school students')
+            ->assertSee('residents, medical students and high school students')
             ->assertDontSee('ETB')->assertDontSee('/pay');
 
         Livewire::test(Web\Welcome::class)->call('tryFree')->assertRedirect(route('webapp.hub'));

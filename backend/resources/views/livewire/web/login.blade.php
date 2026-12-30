@@ -20,7 +20,7 @@
     {{-- Right: the form --}}
     <section class="flex items-center justify-center p-6">
         <div class="w-full max-w-sm flex flex-col gap-5">
-            <x-brand class="md:hidden" :href="route('webapp.welcome')" />
+            <x-brand class="md:hidden" :href="url('/')" />
 
             @if (session('status'))
                 <div class="rounded-2xl bg-warn-bg text-warn text-sm p-3">{{ session('status') }}</div>

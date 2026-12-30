@@ -241,11 +241,11 @@ export default function Quiz() {
 
   return (
     <View style={{ flex: 1, backgroundColor: c.page }}>
-      <ScrollView ref={scroll} contentContainerStyle={{ paddingTop: insets.top + 10, paddingHorizontal: 20, paddingBottom: sheet ? 380 : insets.bottom + 120, gap: 14 }} showsVerticalScrollIndicator={false}>
+      <ScrollView ref={scroll} contentContainerStyle={{ paddingTop: insets.top + 10, paddingHorizontal: 20, paddingBottom: sheet ? 360 : insets.bottom + 100, gap: 12 }} showsVerticalScrollIndicator={false}>
         {/* Top bar */}
-        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
-          <IconButton icon="close" label={t('quiz.end_session', 'End session')} onPress={close} />
-          <View style={{ flex: 1, gap: 6 }}>
+        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
+          <IconButton size={36} icon="close" label={t('quiz.end_session', 'End session')} onPress={close} />
+          <View style={{ flex: 1, gap: 5, paddingHorizontal: 4 }}>
             <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
               <Text style={{ fontFamily: fonts.bodySemibold, fontSize: 12 }}>
                 {index + 1} <Text style={{ fontFamily: fonts.bodyMedium, fontSize: 12 }} muted>/ {items.length}</Text>
@@ -256,27 +256,27 @@ export default function Quiz() {
                 </Text>
               ) : null}
             </View>
-            <View style={{ height: 6, borderRadius: 99, backgroundColor: c.line, overflow: 'hidden' }}>
-              <View style={{ width: `${progress}%`, height: '100%', backgroundColor: c.text, borderRadius: 99 }} />
+            <View style={{ height: 4, borderRadius: 99, backgroundColor: c.line, overflow: 'hidden' }}>
+              <View style={{ width: `${progress}%`, height: '100%', backgroundColor: c.teal, borderRadius: 99 }} />
             </View>
           </View>
-          <IconButton label={t('quiz.text_size', 'Text size')} active={largeText} onPress={() => setLargeText(!largeText)}>
-            <Text style={{ fontFamily: fonts.displayBold, fontSize: 15 }} color={largeText ? c.accent : c.text}>
+          <IconButton size={36} label={t('quiz.text_size', 'Text size')} active={largeText} onPress={() => setLargeText(!largeText)}>
+            <Text style={{ fontFamily: fonts.displayBold, fontSize: 13 }} color={largeText ? c.accent : c.text}>
               Aa
             </Text>
           </IconButton>
-          <IconButton icon="flask" label={features.lab_values ? t('quiz.tools', 'Lab values and calculators') : t('quiz.tools_calc', 'Calculators')} onPress={() => router.push('/tools')} />
-          <IconButton icon="bookmark" label={t('quiz.bookmark', 'Bookmark question')} active={!!question.bookmarked} onPress={bookmark} />
+          <IconButton size={36} icon="flask" label={features.lab_values ? t('quiz.tools', 'Lab values and calculators') : t('quiz.tools_calc', 'Calculators')} onPress={() => router.push('/tools')} />
+          <IconButton size={36} icon="bookmark" label={t('quiz.bookmark', 'Bookmark question')} active={!!question.bookmarked} onPress={bookmark} />
         </View>
 
         {/* Tags */}
         <View style={{ flexDirection: 'row', gap: 6, flexWrap: 'wrap' }}>
           {question.breadcrumb ? <Tag label={question.breadcrumb} bg={c.tealSoft} ink={c.teal} /> : null}
-          {question.source ? <Tag label={question.source} bg={c.chip} ink={c.textSoft} /> : null}
+                    {question.source ? <Tag label={question.source} bg={c.chip} ink={c.textSoft} /> : null}
           <Tag label={{ easy: t('quiz.easy', 'Easy'), moderate: t('quiz.moderate', 'Moderate'), hard: t('quiz.hard', 'Hard') }[question.difficulty]} bg={c.chip} ink={c.textSoft} />
         </View>
 
-        <Text style={{ fontSize: largeText ? 18 : 16, lineHeight: largeText ? 27 : 23 }} selectable>
+        <Text style={{ fontSize: largeText ? 17 : 15, lineHeight: largeText ? 25 : 22 }} selectable>
           {question.stem}
         </Text>
 
@@ -294,20 +294,20 @@ export default function Quiz() {
           </Pressable>
         ) : null}
 
-        <View style={{ gap: 8 }} accessibilityRole="radiogroup">
+        <View style={{ gap: 7 }} accessibilityRole="radiogroup">
           {question.options.map((o) => (
             <OptionButton key={o.key} option={o} state={optionState(o.key)} large={largeText} disabled={review || (revealed && !timed) || sending} onPress={() => pick(o.key)} />
           ))}
         </View>
 
         {revealed && !sheet ? (
-          <Button title={t('quiz.show_explanation', 'Show explanation')} variant="light" size="md" onPress={() => setSheet(true)} />
+          <Button title={t('quiz.show_explanation', 'Show explanation')} variant="soft" size="sm" icon="book" onPress={() => setSheet(true)} />
         ) : null}
       </ScrollView>
 
       {/* Timed / review navigation */}
       {!sheet ? (
-        <View style={{ position: 'absolute', left: 0, right: 0, bottom: 0, paddingHorizontal: 20, paddingTop: 10, paddingBottom: insets.bottom + 12, backgroundColor: c.page, borderTopWidth: 1, borderTopColor: c.divider, gap: 10 }}>
+        <View style={{ position: 'absolute', left: 0, right: 0, bottom: 0, paddingHorizontal: 20, paddingTop: 8, paddingBottom: insets.bottom + 10, backgroundColor: c.page, borderTopWidth: 1, borderTopColor: c.divider, gap: 8 }}>
           {timed || review ? (
             <Pressable accessibilityRole="button" accessibilityLabel={t('quiz.open_map', 'All questions')} onPress={() => setMap(true)} hitSlop={8} style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 6 }}>
               <Icon name="grid" size={15} color={c.textSoft} />
@@ -319,23 +319,24 @@ export default function Quiz() {
             </Pressable>
           ) : null}
           <View style={{ flexDirection: 'row', gap: 8 }}>
-            {canBack ? <Button title="←" variant="light" style={{ width: 64 }} disabled={index === 0} onPress={() => go(index - 1)} accessibilityHint={t('quiz.previous', 'Previous question')} /> : null}
+            {canBack ? <Button title="←" variant="light" size="md" style={{ width: 52 }} disabled={index === 0} onPress={() => go(index - 1)} accessibilityHint={t('quiz.previous', 'Previous question')} /> : null}
             {timed ? (
               <Pressable
                 accessibilityRole="button"
                 accessibilityState={{ selected: item.is_flagged }}
                 accessibilityLabel={item.is_flagged ? t('quiz.flagged', 'Flagged') : t('quiz.flag', 'Flag for review')}
                 onPress={toggleFlag}
-                style={{ width: 56, borderRadius: 16, alignItems: 'center', justifyContent: 'center', backgroundColor: item.is_flagged ? c.amberSoft : c.chip }}
+                style={{ width: 48, height: 48, borderRadius: 16, alignItems: 'center', justifyContent: 'center', backgroundColor: item.is_flagged ? c.amberSoft : c.chip }}
               >
-                <Icon name="flag" size={20} color={item.is_flagged ? c.amberInk : c.textSoft} />
+                <Icon name="flag" size={18} color={item.is_flagged ? c.amberInk : c.textSoft} />
               </Pressable>
             ) : null}
             {timed && index === items.length - 1 ? (
-              <Button title={t('quiz.submit', 'Submit exam')} variant="teal" style={{ flex: 1 }} loading={finish.isPending} onPress={confirmFinish} />
+              <Button title={t('quiz.submit', 'Submit exam')} variant="teal" size="md" style={{ flex: 1 }} loading={finish.isPending} onPress={confirmFinish} />
             ) : (
               <Button
                 title={review && index === items.length - 1 ? t('quiz.done_review', 'Done') : t('quiz.next', 'Next →')}
+                size="md"
                 style={{ flex: 1 }}
                 disabled={!timed && !review && !item.answered}
                 onPress={() => go(index + 1)}
@@ -392,7 +393,7 @@ export default function Quiz() {
             <View style={{ width: 40, height: 4, borderRadius: 99, backgroundColor: '#3D63A0' }} />
           </Pressable>
           <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 8 }}>
-            <Text style={{ fontFamily: fonts.display, fontSize: 20, flex: 1 }} color={item.is_correct ? c.accent : '#FF8A80'} accessibilityLiveRegion="polite">
+            <Text style={{ fontFamily: fonts.display, fontSize: 18, flex: 1 }} color={item.is_correct ? c.accent : '#FF8A80'} accessibilityLiveRegion="polite">
               {review && !item.answered ? t('quiz.not_answered', 'Not answered · Answer is {key}', { key: question.options.find((o) => o.key === question.correct_option)?.label ?? '' }) : verdict}
             </Text>
             {expCodes.length > 1 ? (
@@ -425,7 +426,7 @@ export default function Quiz() {
               accessibilityRole="button"
               accessibilityState={{ selected: !!saved[question.id] }}
               onPress={() => saveToNotes(question)}
-              style={{ height: 52, paddingHorizontal: 12, borderRadius: 16, backgroundColor: '#12407F', flexDirection: 'row', alignItems: 'center', gap: 6 }}
+              style={{ height: 46, paddingHorizontal: 12, borderRadius: 14, backgroundColor: '#12407F', flexDirection: 'row', alignItems: 'center', gap: 6 }}
             >
               <Icon name="bookmark" size={16} color={saved[question.id] ? c.accent : '#F3F6FA'} fill={saved[question.id] ? c.accent : 'none'} strokeWidth={2} />
               <Text style={{ fontFamily: fonts.bodySemibold, fontSize: 13 }} color={saved[question.id] ? c.accent : '#F3F6FA'}>
@@ -436,7 +437,7 @@ export default function Quiz() {
               <Pressable
                 accessibilityRole="button"
                 onPress={() => router.push(`/discussion/${question.id}`)}
-                style={{ height: 52, paddingHorizontal: 12, borderRadius: 16, backgroundColor: '#12407F', flexDirection: 'row', alignItems: 'center', gap: 8 }}
+                style={{ height: 46, paddingHorizontal: 12, borderRadius: 14, backgroundColor: '#12407F', flexDirection: 'row', alignItems: 'center', gap: 8 }}
               >
                 <Icon name="chat" size={16} color="#F3F6FA" strokeWidth={2} />
                 <Text style={{ fontFamily: fonts.bodySemibold, fontSize: 14 }} color="#F3F6FA">
@@ -448,7 +449,7 @@ export default function Quiz() {
             <Pressable
               accessibilityRole="button"
               onPress={() => go(index + 1)}
-              style={({ pressed }) => ({ flex: 1, height: 52, borderRadius: 16, backgroundColor: c.accent, alignItems: 'center', justifyContent: 'center', opacity: pressed ? 0.85 : 1 })}
+              style={({ pressed }) => ({ flex: 1, height: 46, borderRadius: 14, backgroundColor: c.accent, alignItems: 'center', justifyContent: 'center', opacity: pressed ? 0.85 : 1 })}
             >
               <Text style={{ fontFamily: fonts.bodySemibold, fontSize: 15 }} color="#062A5E">
                 {index === items.length - 1 ? (review ? t('quiz.done_review', 'Done') : t('quiz.see_results', 'See results')) : t('quiz.next', 'Next →')}
@@ -484,8 +485,8 @@ export default function Quiz() {
 
 function Tag({ label, bg, ink }: { label: string; bg: string; ink: string }) {
   return (
-    <View style={{ backgroundColor: bg, borderRadius: 99, paddingHorizontal: 10, paddingVertical: 5 }}>
-      <Text style={{ fontFamily: fonts.bodyMedium, fontSize: 12 }} color={ink} numberOfLines={1}>
+    <View style={{ backgroundColor: bg, borderRadius: 99, paddingHorizontal: 9, paddingVertical: 3, maxWidth: '100%' }}>
+      <Text style={{ fontFamily: fonts.bodyMedium, fontSize: 11 }} color={ink} numberOfLines={1}>
         {label}
       </Text>
     </View>

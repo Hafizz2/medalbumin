@@ -1,22 +1,32 @@
 <div class="flex flex-col gap-5">
-    <div class="flex items-center gap-4">
-        <span class="w-16 h-16 rounded-full bg-sky-bg text-teal flex items-center justify-center font-display text-xl font-bold overflow-hidden">
-            @if ($user->avatarUrl())<img src="{{ $user->avatarUrl() }}" alt="" class="w-full h-full object-cover">@else{{ $user->initials() }}@endif
-        </span>
-        <div>
-            <h1 class="font-display text-2xl font-semibold">{{ $user->name ?? 'Student' }}</h1>
-            <p class="text-sm text-muted">{{ $user->email }}</p>
+    {{-- Header card: photo, name, category and plan status, like the phone app. --}}
+    @php $cat = \App\Support\Audience::ALL[$user->audience ?? ''] ?? null; @endphp
+    <section class="relative overflow-hidden rounded-[26px] bg-navy text-white p-5 md:p-6 flex flex-col gap-5">
+        <span class="absolute -right-10 -top-12 w-44 h-44 rounded-full bg-teal/20" aria-hidden="true"></span>
+        <span class="absolute right-10 -bottom-16 w-32 h-32 rounded-full bg-accent/10" aria-hidden="true"></span>
+        <div class="relative flex items-center gap-4">
+            <span class="p-[3px] rounded-full ring-2 ring-accent shrink-0">
+                <span class="w-16 h-16 rounded-full bg-navy-2 flex items-center justify-center font-display text-xl font-bold overflow-hidden">
+                    @if ($user->avatarUrl())<img src="{{ $user->avatarUrl() }}" alt="" class="w-full h-full object-cover">@else{{ $user->initials() }}@endif
+                </span>
+            </span>
+            <div class="min-w-0 flex flex-col gap-1">
+                <h1 class="font-display text-2xl font-semibold truncate">{{ $user->name ?? 'Student' }}</h1>
+                <p class="text-sm text-haze truncate">{{ $user->email }}</p>
+                @if ($cat)<a href="{{ route('webapp.hub') }}" wire:navigate class="self-start text-[11px] font-semibold rounded-full bg-white/10 text-accent px-2.5 py-1 no-underline">{{ $cat }} ⇄</a>@endif
+            </div>
         </div>
-    </div>
-
-    <section class="card card-pad flex flex-col gap-2">
-        <h2 class="h-section">Plan</h2>
-        @if ($plan['active'])
-            <p class="text-sm">{{ $plan['plan'] }} · active until {{ \Illuminate\Support\Carbon::parse($plan['until'])->toFormattedDateString() }}</p>
-        @else
-            <p class="text-sm text-slate">Free plan.{{ $plan['pending_payment'] ? ' A payment is being checked.' : '' }}</p>
-        @endif
-        <a href="{{ route('pay.show') }}" class="btn btn-light btn-sm self-start no-underline">{{ $plan['active'] ? 'Extend full access' : 'Get full access' }}</a>
+        <div class="relative flex flex-wrap items-center gap-3 rounded-2xl bg-white/8 px-4 py-3">
+            <x-icon :name="$plan['active'] ? 'shield' : 'check'" size="18" class="text-accent"/>
+            <p class="flex-1 min-w-[160px] text-sm">
+                @if ($plan['active'])
+                    <strong>Full access</strong> <span class="text-haze">· until {{ \Illuminate\Support\Carbon::parse($plan['until'])->toFormattedDateString() }}</span>
+                @else
+                    <strong>Free account</strong>{!! $plan['pending_payment'] ? ' <span class="text-haze">· a payment is being checked</span>' : '' !!}
+                @endif
+            </p>
+            <a href="{{ route('pay.show') }}" class="btn btn-sm bg-accent text-navy hover:bg-accent no-underline">{{ $plan['active'] ? 'Extend full access' : 'Get full access' }}</a>
+        </div>
     </section>
 
     <section class="card overflow-hidden">
