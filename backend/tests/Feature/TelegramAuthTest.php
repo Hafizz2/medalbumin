@@ -173,11 +173,13 @@ class TelegramAuthTest extends TestCase
         $this->assertSame('widget', app(TelegramLogin::class)->mode());
         $this->getJson('/api/v1/config')->assertJsonPath('auth.telegram_login', true);
 
-        // The redirect shows Telegram's widget for our bot, returning to the callback with a state.
+        // The redirect shows our Telegram button (Telegram.Login.auth for bot 777, asking to message
+        // the student), returning to the callback with a state.
         $page = $this->get('/auth/telegram/redirect?intent=webapp')->assertOk()
-            ->assertSee('telegram-widget.js', false)->assertSee('data-telegram-login="MedAlbuminBot"', false)->assertSee('data-request-access="write"', false);
-        preg_match('/data-auth-url="([^"]+)"/', $page->getContent(), $m);
-        parse_str(parse_url(html_entity_decode($m[1]), PHP_URL_QUERY), $q);
+            ->assertSee('telegram-widget.js', false)->assertSee('var botId = "777"', false)->assertSee("request_access: 'write'", false)
+            ->assertDontSee('777:widget-token', false);
+        preg_match('/var authUrl = ("[^"]+");/', $page->getContent(), $m);
+        parse_str(parse_url(json_decode($m[1]), PHP_URL_QUERY), $q);
 
         $fields = $this->widgetFields(['id' => '424242', 'first_name' => 'Liya', 'last_name' => 'Kebede', 'username' => 'liya_k', 'auth_date' => (string) time()]);
         $this->get('/auth/telegram/callback?'.http_build_query($fields + ['state' => $q['state']]))->assertRedirect(route('webapp.hub'));

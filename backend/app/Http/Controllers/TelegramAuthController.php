@@ -64,6 +64,8 @@ class TelegramAuthController extends Controller
 
             return response()->view('auth.telegram-widget', [
                 'bot' => $this->telegram->botUsername(),
+                // The public numeric part of the bot token, for Telegram.Login.auth (our own button).
+                'botId' => strstr((string) config('services.telegram.bot_token'), ':', true) ?: '',
                 'authUrl' => route('auth.telegram.callback', ['state' => $state]),
                 'cancelUrl' => route('auth.telegram.callback', ['state' => $state, 'cancel' => 1]),
                 'intent' => $intent,

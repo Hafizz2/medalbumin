@@ -168,6 +168,13 @@ fi
 step "9/10 Web root ($WEB_DIR)"
 mkdir -p "$WEB_DIR"
 rm -rf "$WEB_DIR/build"                       # old hashed CSS/JS
+# /app is the web app (a Laravel route). A real folder with that name in the web root makes
+# LiteSpeed answer 403 instead, so move any such folder aside (kept in the backups folder).
+if [[ -d "$WEB_DIR/app" && ! -L "$WEB_DIR/app" ]]; then
+  stray="$BACKUP_DIR/public_html-app-$(date +%Y%m%d-%H%M%S)"
+  mv "$WEB_DIR/app" "$stray"
+  warn "Moved the folder $WEB_DIR/app to $stray (it blocked https://medalbumin.com/app)."
+fi
 cp -a "$BACKEND/public/." "$WEB_DIR/"
 rm -rf "$WEB_DIR/storage"
 ln -sfn "$BACKEND/storage/app/public" "$WEB_DIR/storage"
