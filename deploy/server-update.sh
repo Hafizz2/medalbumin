@@ -41,11 +41,25 @@ step() { printf '\n\033[1;36m==> %s\033[0m\n' "$*"; }
 warn() { printf '\033[1;33m!! %s\033[0m\n' "$*"; }
 
 # ---- PHP 8.2+ (cPanel's default "php" can be older than the site's PHP) --------------------
+# Prefers PHP 8.4 → 8.3 → 8.2: every locked package supports those (openspout, used by the admin
+# Excel import, does not allow 8.5 yet). PHP_BIN always wins. A newer PHP is the last resort.
 pick_php() {
-  local candidates=("${PHP_BIN:-}" php /opt/cpanel/ea-php84/root/usr/bin/php /opt/cpanel/ea-php83/root/usr/bin/php /opt/cpanel/ea-php82/root/usr/bin/php /usr/local/bin/ea-php84 /usr/local/bin/ea-php83 /usr/local/bin/ea-php82)
+  local p
+  if [[ -n "${PHP_BIN:-}" ]]; then
+    command -v "$PHP_BIN" >/dev/null 2>&1 && { echo "$PHP_BIN"; return 0; }
+    echo "PHP_BIN=$PHP_BIN not found." >&2; return 1
+  fi
+  local candidates=(/opt/cpanel/ea-php84/root/usr/bin/php /usr/local/bin/ea-php84 ea-php84
+                    /opt/cpanel/ea-php83/root/usr/bin/php /usr/local/bin/ea-php83 ea-php83
+                    /opt/cpanel/ea-php82/root/usr/bin/php /usr/local/bin/ea-php82 ea-php82 php)
   for p in "${candidates[@]}"; do
-    [[ -z "$p" ]] && continue
+    if command -v "$p" >/dev/null 2>&1 && "$p" -r 'exit(PHP_VERSION_ID >= 80200 && PHP_VERSION_ID < 80500 ? 0 : 1);' 2>/dev/null; then
+      echo "$p"; return 0
+    fi
+  done
+  for p in php /opt/cpanel/ea-php85/root/usr/bin/php ea-php85; do
     if command -v "$p" >/dev/null 2>&1 && "$p" -r 'exit(PHP_VERSION_ID >= 80200 ? 0 : 1);' 2>/dev/null; then
+      echo "!! Only PHP $("$p" -r 'echo PHP_VERSION;') found; some packages may refuse it. Set PHP_BIN to PHP 8.4." >&2
       echo "$p"; return 0
     fi
   done
