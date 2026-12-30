@@ -1,6 +1,6 @@
 import { useQueryClient } from '@tanstack/react-query';
 import { useRouter } from 'expo-router';
-import { Image, ImageSource } from 'expo-image';
+import type { ReactNode } from 'react';
 import { Pressable, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
 import { api } from '../api/client';
@@ -8,17 +8,18 @@ import { qk } from '../api/hooks';
 import type { Audience, SessionPayload, User } from '../api/types';
 import { Brand } from '../components/Brand';
 import { Icon } from '../components/Icon';
+import { DoctorArt, HighSchoolArt, MedStudentArt } from '../components/Illustrations';
 import { Screen } from '../components/Screen';
 import { Text } from '../components/Text';
 import { useAuth } from '../store/auth';
 import { useSettings } from '../store/settings';
 import { fonts, useTheme } from '../theme';
 
-type Category = { key: Audience; title: string; sub: string; bg: string; ink: string; soft: string; photo: ImageSource };
+type Category = { key: Audience; title: string; sub: string; bg: string; ink: string; soft: string; art: ReactNode };
 
 /**
  * Main category selection — shown right after sign-in, and whenever the student taps
- * "Switch category". Each category has its own colour and a cut-out photo of students.
+ * "Switch category". Each category has its own colour and illustration.
  */
 export default function Hub() {
   const { t } = useTranslation();
@@ -37,7 +38,7 @@ export default function Hub() {
       bg: '#062A5E',
       ink: '#F3F6FA',
       soft: '#A9BBD8',
-      photo: require('../../assets/images/hub-resident.png'),
+      art: <DoctorArt width={132} />,
     },
     {
       key: 'medical',
@@ -46,7 +47,7 @@ export default function Hub() {
       bg: '#017F8E',
       ink: '#FFFFFF',
       soft: '#C8ECEF',
-      photo: require('../../assets/images/hub-medical.png'),
+      art: <MedStudentArt width={132} />,
     },
     {
       key: 'highschool',
@@ -55,7 +56,7 @@ export default function Hub() {
       bg: '#FFF3D6',
       ink: '#062A5E',
       soft: '#7A5A12',
-      photo: require('../../assets/images/hub-highschool.png'),
+      art: <HighSchoolArt width={132} />,
     },
   ];
 
@@ -120,7 +121,7 @@ export default function Hub() {
             style={({ pressed }) => ({
               backgroundColor: cat.bg,
               borderRadius: 26,
-              minHeight: 144,
+              minHeight: 150,
               flexDirection: 'row',
               alignItems: 'center',
               overflow: 'hidden',
@@ -134,7 +135,7 @@ export default function Hub() {
               elevation: 4,
             })}
           >
-            <View style={{ flex: 1, paddingVertical: 18, paddingLeft: 18, paddingRight: 2, gap: 6 }}>
+            <View style={{ flex: 1, paddingVertical: 18, paddingLeft: 18, paddingRight: 4, gap: 6 }}>
               <Text style={{ fontFamily: fonts.display, fontSize: 20, lineHeight: 24, letterSpacing: -0.4 }} color={cat.ink}>
                 {cat.title}
               </Text>
@@ -148,12 +149,10 @@ export default function Hub() {
                 <Icon name="arrowRight" size={16} color={cat.ink} strokeWidth={2.2} />
               </View>
             </View>
-            {/* Cut-out group with books and props, sitting on the bottom edge like the old illustrations. */}
-            <Image source={cat.photo} style={{ width: '50%', aspectRatio: 720 / 460, alignSelf: 'flex-end', marginRight: -4 }} contentFit="contain" accessible={false} />
+            <View style={{ alignSelf: 'flex-end', marginRight: -6 }}>{cat.art}</View>
           </Pressable>
         );
       })}
     </Screen>
   );
 }
-

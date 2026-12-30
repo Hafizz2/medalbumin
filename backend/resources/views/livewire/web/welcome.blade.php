@@ -7,12 +7,6 @@
     </header>
 
     <main class="flex-1 w-full max-w-md mx-auto px-5 py-10 flex flex-col justify-center gap-7">
-        <div class="flex" aria-hidden="true">
-            @foreach (['hub-resident', 'hub-medical', 'hub-highschool'] as $i => $img)
-                <img src="{{ asset('images/'.$img.'.jpg') }}" alt="" class="w-14 h-14 rounded-full object-cover object-top ring-[3px] ring-page {{ $i ? '-ml-3.5' : '' }}">
-            @endforeach
-        </div>
-
         <div class="flex flex-col gap-3">
             <h1 class="font-display text-4xl leading-[1.08] tracking-tight text-navy">Study with focus.<br><span class="text-teal">Pass with confidence.</span></h1>
             <p class="text-slate">Questions, notes and past exams for residents, medical students and high school students in Ethiopia.</p>

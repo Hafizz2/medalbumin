@@ -27,9 +27,9 @@
     // One card per study category instead of the full department list.
     $byAudience = collect($departments)->groupBy(fn ($d) => $d['audience'] ?? 'medical');
     $paths = [
-        ['resident', 'Residents', 'Specialty and residency exam prep', '10 specialties — internal medicine to radiology — each with its own questions, notes and videos.', 'hub-resident.png', 'specialties'],
-        ['medical', 'Medical students', 'Exit and qualification exams', 'Past national papers with explanations, topic practice and a readiness score that tells you where you stand.', 'hub-medical.png', 'departments'],
-        ['highschool', 'High school', 'Grade 9–12 and national exams', 'Pick your grade, then practise each subject with questions and short notes.', 'hub-highschool.png', 'subjects'],
+        ['resident', 'Residents', 'Specialty and residency exam prep', '10 specialties — internal medicine to radiology — each with its own questions, notes and videos.', 'hub-resident.svg', 'specialties'],
+        ['medical', 'Medical students', 'Exit and qualification exams', 'Past national papers with explanations, topic practice and a readiness score that tells you where you stand.', 'hub-medical.svg', 'departments'],
+        ['highschool', 'High school', 'Grade 9–12 and national exams', 'Pick your grade, then practise each subject with questions and short notes.', 'hub-highschool.svg', 'subjects'],
     ];
     $minPrice = $plans ? min(array_column($plans, 'price')) : null;
 @endphp
@@ -92,7 +92,7 @@
         @foreach ($paths as [$key, $title, $tag, $text, $img, $unit])
             @php $group = $byAudience->get($key, collect())->where('questions', '>', 0); @endphp
             <a href="{{ $signup }}" class="group card overflow-hidden flex flex-col no-underline text-navy hover:text-navy hover:border-teal transition-colors">
-                <div class="bg-page h-44 flex items-end justify-center overflow-hidden"><img src="{{ asset('images/'.$img) }}" alt="" class="h-40 w-auto object-contain object-bottom" loading="lazy"></div>
+                <div class="bg-page flex items-center justify-center h-44"><img src="{{ asset('images/'.$img) }}" alt="" class="h-36 w-auto" loading="lazy"></div>
                 <div class="p-6 flex flex-col gap-2 flex-1">
                     <span class="text-xs font-semibold text-teal uppercase tracking-wide">{{ $tag }}</span>
                     <h3 class="font-display text-xl font-semibold">{{ $title }}</h3>

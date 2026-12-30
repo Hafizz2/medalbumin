@@ -1,5 +1,4 @@
 import { useQueryClient } from '@tanstack/react-query';
-import { Image } from 'expo-image';
 import { useRouter } from 'expo-router';
 import * as Updates from 'expo-updates';
 import { useEffect, useState } from 'react';
@@ -21,11 +20,9 @@ import { useSettings } from '../store/settings';
 import { fonts, useTheme } from '../theme';
 
 /**
- * 01 · Welcome — kept minimal: logo, one line about us, then try free / create an account / log in.
+ * 01 · Welcome — kept minimal: logo, a short title, then try free / create an account / log in.
  * The app language is picked here too (only live languages from Admin → Languages).
  */
-const FACES = [require('../../assets/images/hub-resident.jpg'), require('../../assets/images/hub-medical.jpg'), require('../../assets/images/hub-highschool.jpg')];
-
 export default function Welcome() {
   const { t, i18n } = useTranslation();
   const { c } = useTheme();
@@ -110,13 +107,6 @@ export default function Welcome() {
         </View>
 
         <View style={{ flex: 1, minHeight: 24 }} />
-
-        {/* Three faces, one per category: residents, medical students, high school. */}
-        <View style={{ flexDirection: 'row' }} accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
-          {FACES.map((src, i) => (
-            <Image key={i} source={src} style={{ width: 58, height: 58, borderRadius: 29, borderWidth: 3, borderColor: c.page, marginLeft: i ? -14 : 0 }} contentFit="cover" contentPosition="top" />
-          ))}
-        </View>
 
         <View style={{ gap: 10 }}>
           <Text style={{ fontFamily: fonts.display, fontSize: 32, lineHeight: 36, letterSpacing: -0.8, writingDirection: dir }}>
