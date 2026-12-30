@@ -83,6 +83,7 @@ Route::prefix('app')->name('webapp.')->group(function () {
         Route::get('/quiz/{session}', App\Livewire\Web\Quiz::class)->whereNumber('session')->name('quiz');
         Route::get('/notes', App\Livewire\Web\Notes::class)->name('notes');
         Route::get('/notes/{note}', App\Livewire\Web\Note::class)->name('note');
+        Route::get('/flashcards', App\Livewire\Web\Flashcards::class)->name('flashcards');
         Route::get('/progress', App\Livewire\Web\Progress::class)->name('progress');
         Route::get('/profile', App\Livewire\Web\Profile::class)->name('profile');
         Route::get('/telegram/connect', [App\Http\Controllers\TelegramBotController::class, 'connect'])->middleware('throttle:10,1')->name('telegram.connect');

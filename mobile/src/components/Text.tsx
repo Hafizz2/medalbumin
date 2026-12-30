@@ -1,4 +1,4 @@
-import { Text as RNText, TextProps, TextStyle } from 'react-native';
+import { Text as RNText, StyleSheet, TextProps, TextStyle } from 'react-native';
 import { fonts, useTheme } from '../theme';
 
 type Variant = 'title' | 'h1' | 'h2' | 'h3' | 'body' | 'bodyMedium' | 'bodyStrong' | 'small' | 'smallStrong' | 'caption' | 'label' | 'mono' | 'monoLarge' | 'overline';
@@ -25,11 +25,16 @@ type Props = TextProps & { variant?: Variant; color?: string; muted?: boolean; a
 /** Text using the design's type scale (Outfit headings, Geist body, Geist Mono numbers). */
 export function Text({ variant = 'body', color, muted, align, style, ...rest }: Props) {
   const { c } = useTheme();
+  // A bigger fontSize than the variant's without its own lineHeight would be clipped at the top
+  // (Android cuts big numbers in half), so give it a line height that fits.
+  const own = StyleSheet.flatten(style) as TextStyle | undefined;
+  const base = variants[variant];
+  const fit = own?.fontSize && !own.lineHeight && own.fontSize > (base.lineHeight ?? 0) * 0.8 ? { lineHeight: Math.round(own.fontSize * 1.25) } : null;
   return (
     <RNText
       maxFontSizeMultiplier={1.4}
       {...rest}
-      style={[variants[variant], { color: color ?? (muted ? c.muted : c.text), textAlign: align }, style]}
+      style={[base, { color: color ?? (muted ? c.muted : c.text), textAlign: align }, style, fit]}
     />
   );
 }

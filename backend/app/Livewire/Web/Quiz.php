@@ -103,6 +103,13 @@ class Quiz extends Component
         $res['ok'] ? $this->result = $res['data']['result'] : $this->error = $res['message'];
     }
 
+    /** Mock exam "Save and leave": the timer stops; the student continues later as a mock or in study mode. */
+    public function saveAndLeave(): void
+    {
+        ApiBridge::attempt(QuizController::class, 'pause', args: ['session' => $this->sessionId], verb: 'POST');
+        $this->redirectRoute('webapp.home', navigate: true);
+    }
+
     /** Called by the countdown when it reaches zero. The server also stops answers after the deadline. */
     public function timeUp(): void
     {

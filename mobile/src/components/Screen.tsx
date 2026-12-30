@@ -63,8 +63,20 @@ export function Screen({ children, onRefresh, scroll = true, bottomInset = 24, c
         <View style={[{ flex: 1 }, padding, contentStyle]}>{children}</View>
       )}
       {footer ? <View style={{ paddingHorizontal: 20, paddingTop: 10, paddingBottom: insets.bottom + 12, backgroundColor: background ?? c.page }}>{footer}</View> : null}
+      {!showBar ? <StatusBarShield color={background ?? c.page} /> : null}
     </KeyboardAvoidingView>
   );
+}
+
+/**
+ * Solid strip behind the phone's status bar (clock, battery, notification icons), so scrolling
+ * content stops below it instead of running underneath.
+ */
+export function StatusBarShield({ color }: { color?: string }) {
+  const { c } = useTheme();
+  const insets = useSafeAreaInsets();
+  if (!insets.top) return null;
+  return <View pointerEvents="none" style={{ position: 'absolute', top: 0, left: 0, right: 0, height: insets.top, backgroundColor: color ?? c.page, zIndex: 10 }} />;
 }
 
 /** "You're offline" strip — saved content keeps working; tap to open downloads. */

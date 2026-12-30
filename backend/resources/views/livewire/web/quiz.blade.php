@@ -3,7 +3,23 @@
         @if ($review)
             <button type="button" class="text-sm text-teal" wire:click="backToResult">← Result</button>
         @else
-            <a href="{{ route('webapp.home') }}" wire:navigate class="text-sm text-teal no-underline" @if ($live && $mock) wire:confirm="Leave the exam? The timer keeps running; you can come back to it." @endif>← Leave</a>
+            @if ($live && $mock && ($session['can_pause'] ?? false))
+                {{-- Your own mock exam: save it for later (timer stops) or end it now. --}}
+                <div x-data="{ open: false }" class="relative">
+                    <button type="button" class="text-sm text-teal" @click="open = true">← Leave</button>
+                    <div x-show="open" x-cloak class="fixed inset-0 z-50 bg-navy/40 flex items-end md:items-center justify-center p-4" @click.self="open = false" @keydown.escape.window="open = false">
+                        <div class="card p-5 w-full max-w-sm flex flex-col gap-3" role="dialog" aria-modal="true" aria-labelledby="leave-title">
+                            <h2 id="leave-title" class="font-display text-lg font-semibold">Leave the mock exam?</h2>
+                            <p class="text-sm text-slate">Save it to continue later: the timer stops and your answers are kept. You can come back to it as a mock exam or in study mode.</p>
+                            <button type="button" class="btn btn-primary" wire:click="saveAndLeave">Save and leave</button>
+                            <button type="button" class="btn btn-light" wire:click="finish" @click="open = false">End exam and see my score</button>
+                            <button type="button" class="text-sm text-muted" @click="open = false">Keep going</button>
+                        </div>
+                    </div>
+                </div>
+            @else
+                <a href="{{ route('webapp.home') }}" wire:navigate class="text-sm text-teal no-underline" @if ($live && $mock) wire:confirm="Leave the exam? The timer keeps running; you can come back to it." @endif>← Leave</a>
+            @endif
         @endif
         <span class="flex items-center gap-2 min-w-0">
             @if ($mock)<span class="text-[11px] font-semibold rounded-full bg-navy text-white px-2 py-0.5 shrink-0">Mock exam</span>@endif
@@ -68,6 +84,9 @@
                     @endif
                 </div>
 
+                @if ($live && ! $mock && ($session['started_as'] ?? null) === 'timed')
+                    <p class="rounded-2xl bg-amber-soft text-amber-ink text-sm px-4 py-2.5 flex items-center gap-2" role="status"><x-icon name="timer" size="16"/>You started this as a mock exam. It’s now in study mode: answers show after each question.</p>
+                @endif
                 <article class="card p-4 md:p-6 flex flex-col gap-3">
                     <span class="text-xs text-muted">{{ $question['breadcrumb'] }}</span>
                     <div class="text-[15px] md:text-base leading-relaxed">{!! nl2br(e($question['stem'])) !!}</div>

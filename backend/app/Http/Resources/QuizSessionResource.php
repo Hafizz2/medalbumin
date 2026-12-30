@@ -11,7 +11,8 @@ class QuizSessionResource extends JsonResource
 {
     public function toArray(Request $request): array
     {
-        $deadline = $this->deadline();
+        $paused = isset($this->config['paused_remaining']);
+        $deadline = $paused ? null : $this->deadline();
 
         return [
             'id' => $this->id,
@@ -29,7 +30,12 @@ class QuizSessionResource extends JsonResource
             'time_spent_seconds' => $this->time_spent_seconds,
             'started_at' => $this->started_at?->toIso8601String(),
             'deadline' => $deadline?->toIso8601String(),
-            'seconds_left' => $deadline ? max(0, (int) now()->diffInSeconds($deadline, false)) : null,
+            'seconds_left' => $paused ? (int) $this->config['paused_remaining'] : ($deadline ? max(0, (int) now()->diffInSeconds($deadline, false)) : null),
+            // Saved mock exam waiting to be continued (timer stopped).
+            'paused' => $paused,
+            // 'timed' when a mock exam was carried over into study mode, so the app can remind the student.
+            'started_as' => $this->config['started_as'] ?? null,
+            'can_pause' => $this->status === 'in_progress' && $this->mode === 'timed' && $this->exam_id === null && (bool) $this->time_limit_seconds,
             'completed_at' => $this->completed_at?->toIso8601String(),
             'allow_back' => $this->exam ? $this->exam->rule('allow_back') : true,
         ];

@@ -30,7 +30,9 @@ class CatalogController extends Controller
 
         return response()->json([
             // Only live languages. `ui_version` changes whenever that language's app text changes.
-            'languages' => Language::active()->map(fn (Language $l) => [
+            // With the picker off (Admin → Languages) only the default language is listed, which hides
+            // the picker in every app version.
+            'languages' => Language::active()->filter(fn (Language $l) => \App\Support\LanguagePicker::on() || $l->code === Language::DEFAULT)->map(fn (Language $l) => [
                 'code' => $l->code,
                 'name' => $l->name,
                 'native_name' => $l->native_name,
@@ -38,6 +40,7 @@ class CatalogController extends Controller
                 'ui_version' => $ui->version($l->code),
             ])->values(),
             'default_language' => Language::DEFAULT,
+            'language_picker' => \App\Support\LanguagePicker::on(),
             'min_app_version' => config('medalbumin.min_app_version'),
             'auth' => [
                 'telegram_login' => $telegram->isConfigured(),

@@ -57,6 +57,8 @@ export default function Profile() {
 
   const user = me.data ?? useAuth.getState().user;
   const languages = config.data?.languages ?? [];
+  // Admin → Languages can turn the choice off while only English is ready.
+  const showLanguages = config.data?.language_picker !== false && languages.length > 1;
   const langName = (code?: string) => languages.find((l) => l.code === code)?.native_name ?? code ?? '';
 
   const setAppLanguage = async (code: string) => {
@@ -239,9 +241,9 @@ export default function Profile() {
       </Group>
 
       <Group title={t('profile.group_prefs', 'Preferences')}>
-        <Row first left={tile('lang', c.skyBg, c.sky)} title={t('profile.app_language', 'App language')} right={<Value text={langName(user.app_locale)} />} onPress={() => setPicker('app')} />
-        <Row left={tile('globe', c.tealSoft, c.teal)} title={t('profile.content_language', 'Content language')} subtitle={t('profile.content_language_sub', 'Questions, explanations and notes')} right={<Value text={langName(user.content_locale)} />} onPress={() => setPicker('content')} />
-        <Row left={tile('eye', c.plumBg, c.plum)} title={t('profile.dark_mode', 'Dark mode')} right={<Switch value={themeMode === 'dark'} onChange={toggleDark} label={t('profile.dark_mode', 'Dark mode')} />} />
+        {showLanguages ? <Row first left={tile('lang', c.skyBg, c.sky)} title={t('profile.app_language', 'App language')} right={<Value text={langName(user.app_locale)} />} onPress={() => setPicker('app')} /> : null}
+        {showLanguages ? <Row left={tile('globe', c.tealSoft, c.teal)} title={t('profile.content_language', 'Content language')} subtitle={t('profile.content_language_sub', 'Questions, explanations and notes')} right={<Value text={langName(user.content_locale)} />} onPress={() => setPicker('content')} /> : null}
+        <Row first={!showLanguages} left={tile('eye', c.plumBg, c.plum)} title={t('profile.dark_mode', 'Dark mode')} right={<Switch value={themeMode === 'dark'} onChange={toggleDark} label={t('profile.dark_mode', 'Dark mode')} />} />
         {!user.is_guest ? (
           <Row
             left={tile('bell', c.amberSoft, c.amberInk)}

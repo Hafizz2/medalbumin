@@ -5,7 +5,7 @@ import { Pressable, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
 import { api } from '../api/client';
 import { qk } from '../api/hooks';
-import type { Audience, SessionPayload, User } from '../api/types';
+import type { Audience, User } from '../api/types';
 import { Brand } from '../components/Brand';
 import { Icon } from '../components/Icon';
 import { DoctorArt, HighSchoolArt, MedStudentArt } from '../components/Illustrations';
@@ -67,24 +67,15 @@ export default function Hub() {
       if (user) void api('/me', { method: 'PATCH', body: { audience: key } }).catch(() => {});
       return router.replace('/(tabs)');
     }
-    // Guests can try all three categories: each has its own free questions (the server
-    // picks the set from the category saved on the account). The first visit to a
-    // category goes straight into them; coming back opens that Home with its card.
+    // Guests can try all three categories, each with its own free questions (the server picks the set
+    // from the category saved on the account). Picking one always opens that category's Home; the free
+    // questions start from its card, never straight from here.
     try {
       const me = await api<User>('/me', { method: 'PATCH', body: { audience: key } });
       useAuth.getState().setUser(me);
       qc.setQueryData(qk.me, me);
-      const left = me.access?.free_left ?? 0;
-      if (left > 0 && left === me.access?.free_total) {
-        const s = await api<SessionPayload>('/quiz-sessions', {
-          body: { source: 'builder', mode: 'practice', size: Math.max(5, left), pools: ['unused'], title: t('access.free_title', 'Free questions') },
-        });
-        qc.setQueryData(qk.session(s.session.id), s);
-        router.replace('/(tabs)');
-        return router.push(`/quiz/${s.session.id}`);
-      }
     } catch {
-      // Offline or no questions yet: Home shows the free questions card.
+      // Offline: Home still opens; the card refreshes when the connection is back.
     }
     router.replace('/(tabs)');
   };

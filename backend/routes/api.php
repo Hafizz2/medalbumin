@@ -68,6 +68,7 @@ Route::prefix('v1')->middleware('throttle:api')->group(function () {
         Route::get('quiz-sessions/{session}', [V1\QuizController::class, 'show'])->whereNumber('session')->middleware('throttle:quiz');
         Route::post('quiz-sessions/{session}/answers', [V1\QuizController::class, 'answer'])->whereNumber('session')->middleware('throttle:quiz');
         Route::post('quiz-sessions/{session}/finish', [V1\QuizController::class, 'finish'])->whereNumber('session');
+        Route::post('quiz-sessions/{session}/pause', [V1\QuizController::class, 'pause'])->whereNumber('session');
         Route::post('quiz-sessions/{session}/abandon', [V1\QuizController::class, 'abandon'])->whereNumber('session');
         Route::get('quiz-sessions/{session}/result', [V1\QuizController::class, 'result'])->whereNumber('session');
 

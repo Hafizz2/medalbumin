@@ -68,6 +68,8 @@ class QuizController extends Controller
     {
         $model = $this->owned($request, $session);
         $this->assertCanOpen($request, $model);
+        // Opening a paused mock exam restarts its timer.
+        $model = $this->quiz->resumeIfPaused($model);
         if ($model->status === 'in_progress' && $model->isTimed() && $model->isExpired()) {
             $model = $this->quiz->finish($model);
         }
@@ -170,6 +172,14 @@ class QuizController extends Controller
                     ->latest()->limit(30)->get()
             ),
         ]);
+    }
+
+    /** "Save and leave" on a mock exam: keeps the answers and stops the timer until the student comes back. */
+    public function pause(Request $request, int $session): JsonResponse
+    {
+        $model = $this->quiz->pause($this->owned($request, $session));
+
+        return response()->json(['session' => new QuizSessionResource($model)]);
     }
 
     public function abandon(Request $request, int $session): JsonResponse

@@ -7,6 +7,17 @@
         @if ($canManage)<button type="button" class="btn btn-primary" wire:click="startAdd"><x-icon name="plus" size="16" stroke="2.4"/>Add language</button>@endif
     </header>
 
+    {{-- One switch for the phone app and the web app: while only English is ready, hide the choice. --}}
+    <section class="card overflow-hidden">
+        <button type="button" role="switch" aria-checked="{{ $pickerOn ? 'true' : 'false' }}" @if ($canManage) wire:click="togglePicker" @else disabled @endif class="w-full flex items-center justify-between gap-4 px-5 min-h-[64px] text-left">
+            <span class="flex flex-col">
+                <span class="text-sm font-semibold">Let students choose a language</span>
+                <span class="text-xs text-muted">{{ $pickerOn ? 'On: live languages show on the welcome screen and in Profile.' : 'Off: everyone sees English and no language picker is shown.' }}{{ $canManage ? '' : ' Only a super admin can change this.' }}</span>
+            </span>
+            <span class="switch" aria-checked="{{ $pickerOn ? 'true' : 'false' }}"><span></span></span>
+        </button>
+    </section>
+
     <section class="card overflow-hidden">
         <div class="overflow-x-auto">
             <table class="table">

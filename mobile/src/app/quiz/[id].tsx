@@ -5,14 +5,14 @@ import { ComponentRef, useEffect, useMemo, useRef, useState } from 'react';
 import { Alert, Modal, Pressable, ScrollView, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useTranslation } from 'react-i18next';
-import { ApiError } from '../../api/client';
+import { api, ApiError } from '../../api/client';
 import { answerQuestion, qk, toggleBookmark, useConfig, useFeatures, useFinishQuiz, useSaveMyNote, useSession } from '../../api/hooks';
 import type { Question, SessionPayload } from '../../api/types';
 import { Button, IconButton } from '../../components/Button';
 import { Icon } from '../../components/Icon';
 import { OptionButton } from '../../components/quiz/OptionButton';
 import { ReportSheet } from '../../components/quiz/ReportSheet';
-import { ErrorState, Loading } from '../../components/Screen';
+import { ErrorState, Loading, StatusBarShield } from '../../components/Screen';
 import { Text } from '../../components/Text';
 import { fmtDuration } from '../../lib/format';
 import { useAuth } from '../../store/auth';
@@ -164,8 +164,27 @@ export default function Quiz() {
     );
   };
 
+  /** Mock exam "Save and leave": stops the timer on the server, then goes back. */
+  const saveAndLeave = async () => {
+    await api(`/quiz-sessions/${sessionId}/pause`, { method: 'POST' }).catch(() => {});
+    void qc.invalidateQueries({ queryKey: qk.session(sessionId) });
+    router.back();
+  };
+
   const close = () => {
     if (review || !s) return router.back();
+    // Your own mock exam: end it now, or save it and come back later (as a mock, or in study mode).
+    if (timed && s.can_pause) {
+      return Alert.alert(
+        t('quiz.leave_mock_title', 'Leave the mock exam?'),
+        t('quiz.leave_mock_body', 'Save it to continue later: the timer stops and your answers are kept. You can come back to it as a mock exam or in study mode.'),
+        [
+          { text: t('quiz.keep_going', 'Keep going'), style: 'cancel' },
+          { text: t('quiz.save_leave', 'Save and leave'), onPress: () => void saveAndLeave() },
+          { text: t('quiz.end_mock', 'End exam and see my score'), style: 'destructive', onPress: done },
+        ],
+      );
+    }
     if (!items.some((q) => q.answered)) return router.back();
     Alert.alert(t('quiz.end_title', 'End session?'), t('quiz.end_body', 'Your answers are saved. You can finish now to see results, or continue later.'), [
       { text: t('quiz.keep_going', 'Keep going'), style: 'cancel' },
@@ -269,6 +288,16 @@ export default function Quiz() {
           <IconButton size={36} icon="bookmark" label={t('quiz.bookmark', 'Bookmark question')} active={!!question.bookmarked} onPress={bookmark} />
         </View>
 
+        {/* Reminder: this session began as a mock exam and was carried over into study mode. */}
+        {s?.started_as === 'timed' && !timed && !review ? (
+          <View accessibilityRole="text" style={{ flexDirection: 'row', alignItems: 'center', gap: 8, backgroundColor: c.amberSoft, borderRadius: 12, paddingVertical: 8, paddingHorizontal: 10 }}>
+            <Icon name="timer" size={15} color={c.amberInk} />
+            <Text variant="caption" color={c.amberInk} style={{ flex: 1 }}>
+              {t('quiz.started_as_mock', 'You started this as a mock exam. It’s now in study mode: answers show after each question.')}
+            </Text>
+          </View>
+        ) : null}
+
         {/* Tags */}
         <View style={{ flexDirection: 'row', gap: 6, flexWrap: 'wrap' }}>
           {question.breadcrumb ? <Tag label={question.breadcrumb} bg={c.tealSoft} ink={c.teal} /> : null}
@@ -304,6 +333,7 @@ export default function Quiz() {
           <Button title={t('quiz.show_explanation', 'Show explanation')} variant="soft" size="sm" icon="book" onPress={() => setSheet(true)} />
         ) : null}
       </ScrollView>
+      <StatusBarShield />
 
       {/* Timed / review navigation */}
       {!sheet ? (

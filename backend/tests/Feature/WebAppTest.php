@@ -45,11 +45,9 @@ class WebAppTest extends TestCase
         $guest = auth()->user();
         $this->assertTrue($guest->is_guest);
 
-        // First visit to a category opens its free questions straight away.
-        $first = Livewire::test(Web\Hub::class)->call('pick', 'medical');
-        $session = \App\Models\QuizSession::query()->where('user_id', $guest->id)->latest('id')->first();
-        $this->assertNotNull($session);
-        $first->assertRedirect(route('webapp.quiz', $session->id));
+        // Picking a category opens its Home (free questions start from there), never a quiz straight away.
+        Livewire::test(Web\Hub::class)->call('pick', 'medical')->assertRedirect(route('webapp.home'));
+        $this->assertSame(0, \App\Models\QuizSession::query()->where('user_id', $guest->id)->count());
 
         // Every category can be opened by the guest, and the home page renders for each.
         foreach (['resident', 'highschool', 'medical'] as $audience) {
@@ -104,7 +102,13 @@ class WebAppTest extends TestCase
         $dept = Department::query()->where('audience', 'medical')->whereHas('questions')->first();
         $this->get("/app/departments/{$dept->id}")->assertOk()->assertSee($dept->name);
         $this->get('/app/papers')->assertOk()->assertSee('Starter practice paper');
-        $this->get('/app/notes')->assertOk();
+        $this->get('/app/notes')->assertOk()->assertSee('Flashcards');
+        // Flashcards, like the phone app: deck list, then a review session that can be rated.
+        $this->get('/app/flashcards')->assertOk()->assertSee('Cards from my mistakes');
+        $this->get('/app/flashcards?study=1')->assertOk();
+        if ($deck = \App\Models\FlashcardDeck::query()->where('cards_count', '>', 0)->first()) {
+            \Livewire\Livewire::test(Web\Flashcards::class)->call('start', $deck->id)->assertSet('study', true)->call('rate', 3)->assertSet('reviewed', 1);
+        }
         $this->get('/app/progress')->assertOk()->assertSee('By subject');
         $this->get('/app/profile')->assertOk()->assertSee('this computer');
         if ($note = Note::query()->where('status', 'published')->where('visibility', 'all')->first()) {

@@ -52,6 +52,8 @@ export type Language = { code: string; name: string; native_name: string; direct
 export type AppConfig = {
   languages: Language[];
   default_language: string;
+  /** Admin → Languages switch; off = no language picker anywhere. */
+  language_picker?: boolean;
   min_app_version: string;
   auth: { telegram_login: boolean; telegram_login_url: string; phone_code_via: 'telegram' | 'log'; apple: boolean; email?: boolean };
   support: { telegram: string; email: string };
@@ -189,6 +191,12 @@ export type QuizSession = {
   seconds_left: number | null;
   completed_at: string | null;
   allow_back: boolean;
+  /** Saved mock exam: timer stopped until the student comes back. */
+  paused?: boolean;
+  /** 'timed' when a mock exam was carried over into study mode. */
+  started_as?: 'timed' | null;
+  /** Mock exam that can be saved and continued later (not a scheduled or ranked exam). */
+  can_pause?: boolean;
 };
 
 export type SessionQuestion = { position: number; answered: boolean; is_correct: boolean | null; is_flagged: boolean; question: Question };

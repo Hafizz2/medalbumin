@@ -2,10 +2,8 @@
 
 namespace App\Livewire\Web;
 
-use App\Http\Controllers\Api\V1\QuizController;
 use App\Services\ContentAccess;
 use App\Support\Audience;
-use App\Web\ApiBridge;
 use Livewire\Attributes\Layout;
 use Livewire\Attributes\Title;
 use Livewire\Component;
@@ -21,20 +19,10 @@ class Hub extends Component
         $user = auth()->user();
         $user->forceFill(['audience' => $audience])->save();
 
-        // Guests can try all three categories, each with its own free questions.
-        // The first visit to a category opens them right away, like the phone app.
+        // Guests can try all three categories, each with its own free questions. Picking one always
+        // opens that category's Home; its free-questions row has the Start button.
         if ($user->is_guest) {
-            $access = app(ContentAccess::class);
-            $access->forget($user);
-            $left = $access->freeLeft($user);
-            if ($left > 0 && $left === $access->allowedIds($user)?->count()) {
-                $res = ApiBridge::attempt(QuizController::class, 'start', ['source' => 'builder', 'mode' => 'practice', 'size' => $left, 'pools' => ['unused'], 'title' => 'Free questions'], verb: 'POST');
-                if ($res['ok']) {
-                    $this->redirectRoute('webapp.quiz', ['session' => $res['data']['session']['id']], navigate: true);
-
-                    return;
-                }
-            }
+            app(ContentAccess::class)->forget($user);
         }
         $this->redirectRoute('webapp.home', navigate: true);
     }

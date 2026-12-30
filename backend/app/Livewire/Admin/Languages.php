@@ -127,6 +127,18 @@ class Languages extends AdminPage
         Language::flush();
     }
 
+    /**
+     * Turns the language picker on or off for students (phone app welcome + Profile).
+     * Off: /config lists only the default language, so older app versions hide the picker too.
+     */
+    public function togglePicker(): void
+    {
+        $this->authorizeManage();
+        $on = ! \App\Support\LanguagePicker::on();
+        \App\Models\Setting::put('language_picker', $on);
+        activity()->causedBy(auth()->user())->log($on ? 'Language picker turned on' : 'Language picker turned off');
+    }
+
     public function render(UiTranslationService $ui)
     {
         $q = Question::query()->published();
@@ -162,6 +174,7 @@ class Languages extends AdminPage
             'uiTotal' => $coverage['total'],
             'available' => collect(config('languages'))->except($existing)->sortBy(fn ($m) => $m[0]),
             'canManage' => auth()->user()->hasRole('Super admin'),
+            'pickerOn' => \App\Support\LanguagePicker::on(),
             'pending' => $this->confirming ? Language::query()->find($this->confirming) : null,
         ]);
     }

@@ -132,10 +132,20 @@ class QuizService
             throw new HttpException(402, 'This past paper is not part of your free questions.');
         }
 
-        // Resume an unfinished attempt instead of starting over.
-        $open = QuizSession::query()->where('user_id', $user->id)->where('paper_id', $paper->id)->where('status', 'in_progress')->latest()->first();
-        if ($open && ! $open->isExpired()) {
-            return $open;
+        // Resume an unfinished attempt of the same paper instead of starting over, in the mode asked for:
+        //  - mock exam asked: resume an open mock exam (its paused timer restarts);
+        //  - study mode asked: resume an open study session, or carry an open mock exam over into
+        //    study mode (answers kept, marked started_as = timed so the app can say so).
+        // An open study session never turns into a mock exam: a new mock starts instead.
+        $open = QuizSession::query()->where('user_id', $user->id)->where('paper_id', $paper->id)->where('status', 'in_progress')
+            ->latest()->get()
+            ->map(fn (QuizSession $s) => $this->resumeIfPaused($s))
+            ->reject(fn (QuizSession $s) => $s->isTimed() && $s->isExpired());
+        if ($same = $open->firstWhere('mode', $mode)) {
+            return $same;
+        }
+        if ($mode === 'practice' && ($mock = $open->firstWhere('mode', 'timed'))) {
+            return $this->switchToPractice($mock);
         }
 
         $ids = $paper->questions()->published()->pluck('id');
@@ -246,6 +256,7 @@ class QuizService
                 'user_id' => $user->id,
                 'type' => $type,
                 'mode' => $mode,
+                'status' => 'in_progress',
                 'title' => mb_strimwidth($title, 0, 250),
                 'exam_id' => $examId,
                 'paper_id' => $paperId,
@@ -281,6 +292,7 @@ class QuizService
         if ($session->status !== 'in_progress') {
             throw ValidationException::withMessages(['session' => 'This session has already ended.']);
         }
+        $session = $this->resumeIfPaused($session);
         if ($session->isTimed() && $session->isExpired()) {
             $this->finish($session);
             throw ValidationException::withMessages(['session' => 'Time is up. Your answers were submitted.']);
@@ -383,6 +395,68 @@ class QuizService
             DB::table('daily_activities')->where($key)->update($updates);
         }
         User::query()->whereKey($userId)->update(['last_active_at' => now()]);
+    }
+
+    /** Mock exams you may pause and continue later: your own practice mocks, not scheduled or ranked exams. */
+    public function canPause(QuizSession $session): bool
+    {
+        return $session->status === 'in_progress' && $session->isTimed() && $session->exam_id === null && $session->time_limit_seconds;
+    }
+
+    /** "Save and leave" on a mock exam: the timer stops until the student comes back. */
+    public function pause(QuizSession $session): QuizSession
+    {
+        if (! $this->canPause($session) || isset($session->config['paused_remaining']) || $session->isExpired()) {
+            return $session;
+        }
+        $remaining = max(0, (int) now()->diffInSeconds($session->deadline(), false));
+        $session->forceFill(['config' => array_merge($session->config ?? [], ['paused_remaining' => $remaining, 'paused_at' => now()->toIso8601String()])])->save();
+
+        return $session;
+    }
+
+    /** Restarts a paused mock exam's timer with the time it had left. */
+    public function resumeIfPaused(QuizSession $session): QuizSession
+    {
+        $config = $session->config ?? [];
+        if (! isset($config['paused_remaining']) || $session->status !== 'in_progress') {
+            return $session;
+        }
+        $used = max(0, (int) $session->time_limit_seconds - (int) $config['paused_remaining']);
+        unset($config['paused_remaining'], $config['paused_at']);
+        $session->forceFill(['started_at' => now()->subSeconds($used), 'config' => $config])->save();
+
+        return $session;
+    }
+
+    /**
+     * Turns an unfinished mock exam into a study-mode session: answers so far are kept and counted
+     * in the student's statistics, the timer goes, and answers show after each question from now on.
+     */
+    public function switchToPractice(QuizSession $session): QuizSession
+    {
+        if (! $this->canPause($session)) {
+            return $session;
+        }
+
+        return DB::transaction(function () use ($session) {
+            $session = QuizSession::query()->lockForUpdate()->findOrFail($session->id);
+            if (! $this->canPause($session)) {
+                return $session;
+            }
+            foreach ($session->answers()->with('question')->whereNotNull('selected_option')->get() as $a) {
+                $a->question && $this->recordStats($session->user_id, $a->question, $a->selected_option, $a->time_spent_ms);
+            }
+            $config = $session->config ?? [];
+            unset($config['paused_remaining'], $config['paused_at']);
+            $session->forceFill([
+                'mode' => 'practice',
+                'time_limit_seconds' => null,
+                'config' => array_merge($config, ['started_as' => 'timed']),
+            ])->save();
+
+            return $session;
+        });
     }
 
     public function finish(QuizSession $session): QuizSession

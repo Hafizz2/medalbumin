@@ -6,6 +6,11 @@
         </div>
         <input type="search" class="field max-w-xs" placeholder="Search notes" wire:model.live.debounce.400ms="q">
     </div>
+    <a href="{{ route('webapp.flashcards') }}" wire:navigate class="card p-4 flex items-center gap-3 no-underline hover:border-teal transition-colors">
+        <span class="w-11 h-11 rounded-2xl bg-chip flex items-center justify-center shrink-0"><x-icon name="cards" size="20"/></span>
+        <span class="flex-1 min-w-0"><span class="block font-semibold text-navy">Flashcards</span><span class="block text-xs text-muted">Review cards with spaced repetition, like in the phone app</span></span>
+        <x-icon name="chevron-right" size="16" class="text-muted"/>
+    </a>
     <div class="card overflow-hidden">
         @forelse ($notes as $n)
             <a href="{{ $n['locked'] ? '#' : route('webapp.note', $n['id']) }}" @unless ($n['locked']) wire:navigate @endunless class="flex items-center gap-3 px-5 min-h-[64px] border-t border-divider first:border-t-0 no-underline hover:bg-page">
