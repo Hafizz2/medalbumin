@@ -53,6 +53,9 @@ class HomeController extends Controller
                 'streak' => $totals['streak'],
                 // Published questions in the student's category ("384 of 1,512").
                 'bank' => Question::query()->published()->when($user->audience, fn ($q, $a) => $q->whereHas('department', fn ($d) => $d->where('audience', $a)))->count(),
+                // Different questions answered in that category (retries count once), for "Done 384 of 1,512".
+                'done' => Question::query()->published()->when($user->audience, fn ($q, $a) => $q->whereHas('department', fn ($d) => $d->where('audience', $a)))
+                    ->whereIn('id', DB::table('user_question_stats')->where('user_id', $user->id)->select('question_id'))->count(),
             ],
             'today' => [
                 'answered' => (int) ($todayRow->questions_answered ?? 0),

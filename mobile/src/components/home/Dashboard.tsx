@@ -154,7 +154,8 @@ export function StatTiles({ h }: { h: Home }) {
       />
       <Tile
         label={t('dash.done', 'Done')}
-        value={fmtNumber(h.stats.answered)}
+        // Different questions answered (newer servers send `done`); never more than the bank.
+        value={fmtNumber(Math.min(h.stats.done ?? h.stats.answered, h.stats.bank || Infinity))}
         unit={h.stats.bank ? t('dash.of_total', 'of {n}', { n: fmtNumber(h.stats.bank) }) : t('dash.questions', 'questions')}
         foot={<Spark values={perDay} color={c.plum} />}
       />

@@ -66,7 +66,11 @@ export default function Department() {
           {d.questions ? (
             <View style={{ flexDirection: 'row', gap: 8 }}>
               <Button
-                title={t('department.practise_all', 'Practise {count} questions', { count: Math.min(d.questions, 20) })}
+                title={
+                  d.subcategories.length
+                    ? t('department.practise_all', 'Practise {count} questions', { count: Math.min(d.questions, 20) })
+                    : t('department.practise', 'Practise {count}', { count: Math.min(d.questions, 20) })
+                }
                 icon="play"
                 style={{ flex: 1.4 }}
                 loading={starting && !variables?.subcategory_ids}

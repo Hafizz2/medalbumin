@@ -72,7 +72,7 @@ export type Home = {
   initials: string;
   avatar_url: string | null;
   readiness: { score: number; status: 'getting_started' | 'on_track' | 'needs_work'; trend: number | null; weak_areas: string[]; exam_label: string; days_to_exam: number | null };
-  stats: { answered: number; accuracy: number; streak: number; bank?: number };
+  stats: { answered: number; accuracy: number; streak: number; bank?: number; done?: number };
   today: { answered: number; goal: number; studied: boolean };
   week: { date: string; studied: boolean; answered?: number }[];
   study_plan: { sessions: number; done: number; minutes: number } | null;

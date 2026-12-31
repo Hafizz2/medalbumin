@@ -122,7 +122,7 @@
                 </div>
                 <div class="card p-4 flex flex-col gap-1.5">
                     <span class="text-xs text-muted">Done</span>
-                    <span class="font-display text-[28px] leading-none font-semibold">{{ number_format($h['stats']['answered']) }}</span>
+                    <span class="font-display text-[28px] leading-none font-semibold">{{ number_format(min($h['stats']['done'] ?? $h['stats']['answered'], $bank ?: PHP_INT_MAX)) }}</span>
                     <span class="text-[11px] text-muted">{{ $bank ? 'of '.number_format($bank) : 'questions' }}</span>
                     <svg viewBox="0 0 100 28" preserveAspectRatio="none" class="mt-auto w-full h-7" aria-hidden="true"><polyline points="{{ $spark }}" fill="none" stroke="#6D4AB8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg>
                 </div>
