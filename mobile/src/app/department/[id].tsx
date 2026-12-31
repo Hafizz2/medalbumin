@@ -63,6 +63,23 @@ export default function Department() {
             </View>
           </View>
 
+          {d.questions ? (
+            <View style={{ flexDirection: 'row', gap: 8 }}>
+              <Button
+                title={t('department.practise_all', 'Practise {count} questions', { count: Math.min(d.questions, 20) })}
+                icon="play"
+                style={{ flex: 1.4 }}
+                loading={starting && !variables?.subcategory_ids}
+                onPress={() => mode.ask({ source: 'builder', department_ids: [d.id], size: 20, title: d.name }, d.name, Math.min(d.questions, 20))}
+              />
+              {!d.subcategories.length ? (
+                <Button title={t('department.read_notes', 'Notes')} icon="note" variant="light" style={{ flex: 1 }} onPress={() => router.push(`/notes-list?department=${d.id}&title=${encodeURIComponent(d.name)}`)} />
+              ) : null}
+            </View>
+          ) : null}
+
+          {d.subcategories.length ? (
+            <>
           <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'baseline' }}>
             <Text variant="h2">{t('department.subcategories', '{count} subcategories', { count: d.subcategories.length })}</Text>
             <Text variant="caption" muted>
@@ -148,6 +165,8 @@ export default function Department() {
               );
             })}
           </Card>
+            </>
+          ) : null}
         </>
       )}
       {mode.sheet}

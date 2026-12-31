@@ -140,15 +140,15 @@ export function DepartmentGrid({ items, loading, onOpen, empty }: { items?: Depa
 
   return (
     <View onLayout={(e) => setWidth(e.nativeEvent.layout.width)} style={{ flexDirection: 'row', flexWrap: 'wrap', gap: GAP, minHeight: 124 }}>
-      {tile
-        ? (items ?? []).map((d) => (
+      {(items ?? []).map((d) => (
             <Pressable
               key={d.id}
               accessibilityRole="button"
               accessibilityLabel={`${d.name}, ${t('home.n_questions', '{count} questions', { count: d.questions })}`}
               onPress={() => onOpen(d)}
               style={({ pressed }) => ({
-                width: tile,
+                // Until the row is measured, two tiles per row by percentage.
+                width: tile || '48%',
                 minHeight: 124,
                 backgroundColor: c.card,
                 borderRadius: 20,
@@ -171,8 +171,7 @@ export function DepartmentGrid({ items, loading, onOpen, empty }: { items?: Depa
                 {d.questions ? <ProgressBar value={d.done_pct} height={4} /> : null}
               </View>
             </Pressable>
-          ))
-        : null}
+          ))}
     </View>
   );
 }
