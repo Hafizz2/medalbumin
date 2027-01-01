@@ -1,0 +1,3311 @@
+2019 EXAM PART 2
+================================================================================
+
+QUESTION 1
+A 46 years old female, fair skinned patient, came with a 2 cm blackish plaque lesion which has color variation, asymmetry and ragged border. What is the most likely diagnosis of her condition?
+
+Choices:
+A. Basal cell carcinoma  (your answer)
+B. Squamous cell carcinoma
+C. Cutaneous melanoma [CORRECT ANSWER]
+D. Trichoepithelioma
+
+Explanation:
+Correct answer: C
+C.  Cutaneous melanoma
+You chose A. Basal cell carcinoma
+Clinical Analysis
+Asymmetric pigmented plaque with ragged border, color variation, and >6 mm diameter in a fair-skinned woman — full ABCDE house for melanoma.
+The ABCDE criteria for suspicious pigmented lesions: Asymmetry, Border irregularity, Color variation, Diameter >6 mm, Evolution. This 2 cm lesion checks A, B, C, and D outright. Fair skin (Fitzpatrick I-II) is the single strongest non-genetic risk factor for cutaneous melanoma.
+Workup: excisional biopsy with narrow margins (never shave or punch a suspected melanoma — Breslow depth dictates everything). Staging then depends on depth, ulceration, mitoses, and sentinel lymph node status. Treatment ranges from wide local excision alone (thin tumors) to immunotherapy/targeted therapy for advanced disease.
+Why the Other Options are Incorrect
+A.  Basal cell carcinoma  (your answer)
+BCC: pearly papule with telangiectasia and rolled border; not a pigmented asymmetric plaque.
+B.  Squamous cell carcinoma
+SCC: scaly keratotic plaque or ulcer; not classically pigmented.
+D.  Trichoepithelioma
+Trichoepithelioma: skin-colored papules of the central face; not a 2 cm pigmented plaque.
+Educational Objective
+•
+ABCDE: Asymmetry, Border, Color, Diameter >6 mm, Evolution
+•
+Fair skin = highest melanoma risk
+•
+Breslow depth is the most important prognostic factor
+
+--------------------------------------------------------------------------------
+
+QUESTION 2
+A 7 years old school boy came with skin colored-yellowish papules with central umbilication over the peri-orbital area. What is the etiology of this pathology?
+
+Choices:
+A. Human papilloma virus  (your answer)
+B. Human pox virus [CORRECT ANSWER]
+C. Herpes simplex virus
+D. Varicella zoster virus
+
+Explanation:
+Correct answer: B
+B.  Human pox virus
+You chose A. Human papilloma virus
+Clinical Analysis
+Skin-colored papules with central umbilication on a child = molluscum contagiosum, caused by a human pox virus (MCV).
+Molluscum contagiosum virus is a Poxviridae member. Spread by direct contact, fomites, autoinoculation, and swimming pools. The classic lesion is a dome-shaped papule with central umbilication; histology shows Henderson-Patterson bodies (large eosinophilic intracytoplasmic inclusions).
+In immunocompetent children, lesions self-resolve over months. Treatment when needed: curettage, cryotherapy, cantharidin, or imiquimod. In HIV/immunosuppressed adults, atypical large lesions warrant antiretroviral optimization.
+Why the Other Options are Incorrect
+A.  Human papilloma virus  (your answer)
+HPV causes warts (verrucous, hyperkeratotic) — no umbilication.
+C.  Herpes simplex virus
+HSV: grouped vesicles on erythematous base, painful.
+D.  Varicella zoster virus
+VZV: chickenpox (generalized) or shingles (dermatomal).
+Educational Objective
+•
+Central umbilication = molluscum contagiosum
+•
+Caused by Molluscum contagiosum virus (Poxviridae family)
+•
+Self-resolving in immunocompetent hosts
+
+--------------------------------------------------------------------------------
+
+QUESTION 3
+A 28 years old female presents to your clinic with skin lesion over the face, chest and inter-scapular regions. She also complains of excessive oiliness of her face. On exam her face is oily with papules, comedones and pustules seen on the above mentioned areas. What diseases would most likely be associated with her condition?
+
+Choices:
+A. Ovarian cancer  (your answer)
+B. Infertility
+C. Polycystic ovarian tumor [CORRECT ANSWER]
+D. Myoma
+
+Explanation:
+Correct answer: C
+C.  Polycystic ovarian tumor
+You chose A. Ovarian cancer
+Clinical Analysis
+Acne plus seborrhea in a reproductive-age woman points to hyperandrogenism — PCOS is the most common driver.
+Androgens stimulate sebaceous glands; excess sebum plus follicular hyperkeratinization plus C. acnes proliferation drives acne. In adult women with new or persistent acne, especially with truncal involvement and oiliness, hyperandrogenism deserves a hard look — PCOS leads the differential.
+Rotterdam criteria for PCOS need 2 of 3: oligo/anovulation, clinical or biochemical hyperandrogenism, polycystic ovaries on USS. Acne and seborrhea count as clinical hyperandrogenism. Workup: cycle history, free testosterone, DHEA-S, pelvic USS, fasting glucose/lipids.
+Why the Other Options are Incorrect
+A.  Ovarian cancer  (your answer)
+Ovarian cancer doesn't classically present with acne.
+B.  Infertility
+Infertility is a consequence of PCOS, not the primary associated diagnosis.
+D.  Myoma
+Myomas are not androgen-driven and don't cause acne.
+Educational Objective
+•
+Adult-onset or persistent acne in women → screen for PCOS
+•
+Rotterdam criteria: 2 of 3 (oligo-anovulation, hyperandrogenism, PCO on USS)
+•
+Treatment: combined OCP, spironolactone, topical retinoids, metformin if insulin resistance
+
+--------------------------------------------------------------------------------
+
+QUESTION 4
+The cell cycle involves different phases, namely G0, G1, S, G2, and M phases. Each of these phases are crucial and have their own unique role in the overall cell division, growth and maturation. But of all these, there is one phase that is most critical, whose malfunction leads to most of the neoplastic processes. Which of the phases of cell cycle best explains the above phenomenon?
+
+Choices:
+A. M phase  (your answer)
+B. M to G2 phase
+C. G1 phase
+D. G1 to S phase [CORRECT ANSWER]
+
+Explanation:
+Correct answer: D
+D.  G1 to S phase
+You chose A. M phase
+Clinical Analysis
+The G1→S transition (the restriction point) is the master checkpoint of the cell cycle — most cancer-driving mutations break exactly here.
+At the G1/S checkpoint, the cell decides whether to commit to DNA replication, pause for repair, exit to G0, or die. Rb is the gatekeeper: hypophosphorylated Rb binds and sequesters E2F transcription factors, blocking entry into S phase. CDK4/6-Cyclin D phosphorylates Rb, releases E2F, and lets the cell pass.
+The most common tumor suppressors lost in cancer all converge here: p53 (the genome's guardian — arrests cycle for repair or triggers apoptosis), Rb itself, and CDK inhibitors (p16/INK4a, p21, p27). When this checkpoint fails, cells with damaged DNA replicate, accumulate further mutations, and become malignant.
+Why the Other Options are Incorrect
+A.  M phase  (your answer)
+M phase has its own checkpoint (spindle assembly) but is not the dominant locus of carcinogenic mutations.
+B.  M to G2 phase
+G2/M checkpoint matters for DNA damage repair but is secondary to G1/S.
+C.  G1 phase
+G1 phase alone is not the checkpoint — the critical regulation is at the G1→S transition.
+Educational Objective
+•
+G1/S = restriction point = most important tumor-suppressor checkpoint
+•
+Key regulators: Rb, p53, CDK inhibitors (p16, p21, p27)
+•
+Most human cancers carry mutations affecting the G1/S transition
+
+--------------------------------------------------------------------------------
+
+QUESTION 5
+A 45 year old man presents with a painful hepatomegaly, fever, ascites, and signs of hepatic encephalopathy. Laboratory studies show hypertriglyceridemia and aspartate transaminase much elevated than alanine transaminase. And a report of a core needle biopsy taken from the liver describes fatty changes with neutrophil infiltration, peri-venular fibrosis, and Mallory bodies. What is the most likely diagnosis?
+
+Choices:
+A. Alcoholic hepatitis [CORRECT ANSWER]
+B. Decompensated cirrhosis
+C. Fatty liver changes
+D. Hepatic vein thrombosis
+
+Explanation:
+Correct answer: A
+A.  Alcoholic hepatitis
+Clinical Analysis
+AST>>ALT, painful hepatomegaly, and a biopsy with steatosis, neutrophils, and Mallory bodies = alcoholic hepatitis.
+The biopsy triad of alcoholic hepatitis: macrovesicular steatosis, neutrophilic lobular inflammation (unlike viral hepatitis, which is lymphocyte-predominant), and Mallory-Denk bodies (condensed cytokeratin intermediate filaments). Perivenular (zone 3) fibrosis fits the centrilobular gradient of alcoholic injury.
+AST:ALT ratio >2 is a clinical shortcut for alcoholic liver disease — ethanol depletes pyridoxal-5-phosphate (needed more by ALT) and mitochondrial AST spills disproportionately. Severity is graded by Maddrey's discriminant function or MELD; severe cases get corticosteroids (if no contraindications) plus aggressive supportive care.
+Why the Other Options are Incorrect
+B.  Decompensated cirrhosis
+Decompensated cirrhosis shows fibrosis/regenerative nodules, not the active inflammatory triad.
+C.  Fatty liver changes
+Simple steatosis lacks neutrophils, Mallory bodies, and clinical hepatitis features.
+D.  Hepatic vein thrombosis
+Budd-Chiari presents with congestion pattern (centrilobular necrosis), not fatty change with Mallory bodies.
+Educational Objective
+•
+
+--------------------------------------------------------------------------------
+
+QUESTION 6
+Alcoholic hepatitis biopsy triad: steatosis + neutrophils + Mallory bodies
+•
+AST:ALT >2 favors alcoholic etiology
+•
+Maddrey DF ≥32 = severe → consider steroids
+
+6,A 45 year old female patient came to visit her family physician with a complaint of burning sensation of her tongue and stumbling when walking. Physical examination showed an atrophic and beefy red tongue, decreased deep tendon reflexes in both her lower extremities, and instability when she stands with both eyes closed. An endoscopy report showed chronic atrophic gastritis of both the fundus and body; and, a hematologist report with a conclusion of severe macrocytic anemia with pancytopenia. What is the most likely diagnosis?
+
+Choices:
+A. Pernicious anemia [CORRECT ANSWER]
+B. Tropical sprue
+C. Folic acid deficiency
+D. Celiac disease
+
+Explanation:
+Correct answer: A
+A.  Pernicious anemia
+Clinical Analysis
+Beefy red tongue, Romberg-positive ataxia, atrophic gastritis of body/fundus, and macrocytic anemia = pernicious anemia.
+Autoimmune destruction of parietal cells in the gastric body/fundus eliminates intrinsic factor → B12 cannot be absorbed in the terminal ileum → B12 deficiency. The body has years of stored B12, so disease evolves slowly. Anti-parietal cell and anti-intrinsic factor antibodies confirm.
+B12 deficiency hits three systems: blood (macro-ovalocytes, hypersegmented neutrophils, eventually pancytopenia), tongue (Hunter glossitis — atrophic, beefy red, burning), and CNS (subacute combined degeneration of the cord — posterior column ataxia, lateral corticospinal UMN signs, plus peripheral neuropathy). Treatment: lifelong parenteral B12. Folate without B12 fixes the anemia but lets neurology progress — always replace B12 first.
+Why the Other Options are Incorrect
+B.  Tropical sprue
+Tropical sprue: tropical residence, small bowel mucosal injury, megaloblastic anemia possible but no atrophic gastritis.
+C.  Folic acid deficiency
+Folate deficiency causes megaloblastic anemia but no neurologic signs.
+D.  Celiac disease
+Celiac affects proximal small bowel — wrong endoscopy site, and pernicious anemia features dominate here.
+Educational Objective
+•
+Pernicious anemia = autoimmune atrophic gastritis → IF deficiency → B12 malabsorption
+•
+B12 deficiency causes SACD; folate deficiency does NOT
+•
+Treat B12 before folate to avoid worsening neurology
+
+--------------------------------------------------------------------------------
+
+QUESTION 7
+A 45 years old male patient came with complaint of difficulty of micturition of 4 months. He also complains of post-micturition dribbling, nocturia and poor stream. Cystourethrography revealed long segment urethral stricture with multiple sinus and fistulous tracts. What is the most likely diagnosis?
+
+Choices:
+A. Gonococcal urethritis [CORRECT ANSWER]
+B. Previous iatrogenic urethral injury.
+C. TB urethritis
+D. Urothelial carcinoma.
+
+Explanation:
+Correct answer: A
+A.  Gonococcal urethritis
+Clinical Analysis
+Long-segment urethral stricture with multiple sinus and fistulous tracts in a sub-Saharan male = post-gonococcal stricture.
+Neisseria gonorrhoeae infects the urethral mucosa, triggers a brisk inflammatory response, and leads to spongiofibrosis along the bulbar urethra. The stricture is characteristically LONG (whole bulbar segment), bilateral, and often complicated by periurethral abscesses that discharge through the perineal skin — "watering can perineum."
+Iatrogenic strictures (catheterization, instrumentation) are short and focal. Workup: retrograde urethrogram, voiding cystourethrogram, sometimes urethroscopy. Treatment ranges from urethral dilatation (temporary) to urethroplasty (definitive) — buccal mucosa graft is the workhorse for long bulbar strictures.
+Why the Other Options are Incorrect
+B.  Previous iatrogenic urethral injury.
+Iatrogenic injury causes a SHORT focal stricture, not long-segment with fistulas.
+C.  TB urethritis
+TB urethritis is rare and usually presents with other TB features.
+D.  Urothelial carcinoma.
+Urothelial carcinoma shows a mass or filling defect, not a long stricture with sinuses.
+Educational Objective
+•
+Long-segment stricture + sinuses = post-gonococcal
+•
+Short focal stricture = iatrogenic
+•
+Definitive treatment: urethroplasty (buccal mucosa graft)
+
+--------------------------------------------------------------------------------
+
+QUESTION 8
+A 50 year old female presented to the OPD with gross hematuria. Otherwise she has no history of trauma. Abdominal ultrasound and Cystoscopy were non-revealing. What is the next best step in evaluation of this patient?
+
+Choices:
+A. IVP  (your answer)
+B. CT urography [CORRECT ANSWER]
+C. MR urography
+D. PET-CT.
+
+Explanation:
+Correct answer: B
+B.  CT urography
+You chose A. IVP
+Clinical Analysis
+Gross hematuria with negative USS and cystoscopy → image the upper tracts with CT urography to exclude renal pelvis/ureteral urothelial cancer.
+Gross hematuria in anyone over 35 mandates a complete hematuria evaluation: cystoscopy (bladder) plus upper tract imaging (kidneys, collecting system, ureters). CT urography is the AUA-preferred upper-tract study — three phases (non-contrast for stones, nephrographic for parenchymal lesions, excretory for filling defects in the collecting system).
+CT urography catches upper-tract urothelial carcinoma — a tumor that's easy to miss on USS and invisible to cystoscopy. If contrast is contraindicated, MR urography is the alternative. IVP is largely obsolete.
+Why the Other Options are Incorrect
+A.  IVP  (your answer)
+IVP is less sensitive than CT urography; largely replaced.
+C.  MR urography
+MR urography is a reasonable second choice but less sensitive than CT urography for small lesions.
+D.  PET-CT.
+PET-CT is for staging, not primary diagnosis.
+Educational Objective
+•
+Gross hematuria workup: cystoscopy + CT urography
+•
+Upper-tract urothelial carcinoma — hides from USS and cystoscopy
+•
+MR urography is the contrast-allergic backup
+
+--------------------------------------------------------------------------------
+
+QUESTION 9
+A 50 years old female presented to the OPD with flank pain. Abdominal ultrasound revealed right renal mass. She was then sent for contrast enhanced abdominal CT. While reviewing the patient's history you noted she had an allergic-like episode of unknown severity during an IVP study done in the past. What is the next best step in management of this patient?
+
+Choices:
+A. Oral prednisolone, 50mg; 13, 7 & 1hr prior to procedure. [CORRECT ANSWER]
+B. Methyl prednisolone 50mg; 12 & 2hr prior to procedure.
+C. Cetirizine 10mg 5hr & 1hr prior to procedure.
+D. 200 mg hydrocortisone 5hr & 1hr prior to procedure.
+
+Explanation:
+Correct answer: A
+A.  Oral prednisolone, 50mg; 13, 7 & 1hr prior to procedure.
+Clinical Analysis
+Prior contrast reaction + needed contrast study → premedicate with prednisolone 50 mg PO at 13, 7, and 1 hours before, plus diphenhydramine 1 hour before.
+The ACR Manual on Contrast Media protocol for elective premedication uses prednisolone 50 mg PO at 13, 7, and 1 hours before contrast administration, plus diphenhydramine 50 mg PO/IV at 1 hour before. This three-dose regimen has the strongest evidence base.
+For emergent situations where 13 hours isn't available, IV methylprednisolone 40 mg or hydrocortisone 200 mg q4h until the study, with IV diphenhydramine 1 hour before, is acceptable but less protective. Premedication reduces but does not eliminate the risk of repeat reaction.
+Why the Other Options are Incorrect
+B.  Methyl prednisolone 50mg; 12 & 2hr prior to procedure.
+Methylprednisolone 12-2 hr is a different (less evidence-based) protocol.
+C.  Cetirizine 10mg 5hr & 1hr prior to procedure.
+Antihistamine alone is insufficient — steroids are the backbone.
+D.  200 mg hydrocortisone 5hr & 1hr prior to procedure.
+Hydrocortisone is reserved for emergent regimens, not elective.
+Educational Objective
+•
+Elective premedication: prednisolone 50 mg at 13, 7, 1 hrs + diphenhydramine 1 hr before
+•
+Premedication reduces but does not eliminate breakthrough reactions
+•
+Use iso-osmolar or low-osmolar contrast in at-risk patients
+
+--------------------------------------------------------------------------------
+
+QUESTION 10
+A 4 years old male child presented with shortness of breath of a day duration associated with intermittent fever, difficulty of swallowing and the mother claims that he had tonsillitis a week back. On examination there is posterior wall pharyngeal fluctuant bulge. What is the most important next step in the management of this patient?
+
+Choices:
+A. Intravenous antibiotics  (your answer)
+B. PO antibiotics with expectant management
+C. Surgical drainage [CORRECT ANSWER]
+D. Immediate tracheostomy
+
+Explanation:
+Correct answer: C
+C.  Surgical drainage
+You chose A. Intravenous antibiotics
+Clinical Analysis
+Fluctuant posterior pharyngeal bulge after recent tonsillitis = retropharyngeal abscess. Antibiotics alone won't cut it — drain.
+Retropharyngeal abscess in a child usually follows pharyngeal/tonsillar infection draining into retropharyngeal nodes. The presentation: fever, neck stiffness, dysphagia, drooling, sometimes airway compromise. A fluctuant bulge means a frank pus collection.
+Management: secure the airway first (compromised airway is the main killer), broad-spectrum IV antibiotics, then incision and drainage — typically transoral, with the patient in Trendelenburg position to prevent aspiration of pus into the airway. CT with contrast confirms the diagnosis and maps the abscess.
+Why the Other Options are Incorrect
+A.  Intravenous antibiotics  (your answer)
+IV antibiotics alone can't resolve a fluctuant abscess.
+B.  PO antibiotics with expectant management
+PO antibiotics expectantly are dangerous — risk of airway collapse and mediastinitis.
+D.  Immediate tracheostomy
+Tracheostomy only if airway can't be secured otherwise — not first-line.
+Educational Objective
+•
+Retropharyngeal abscess: fever + dysphagia + drooling + posterior pharyngeal bulge
+•
+Antibiotics + surgical drainage (transoral, Trendelenburg)
+•
+Complications: airway obstruction, mediastinitis (descending), Lemierre syndrome
+
+--------------------------------------------------------------------------------
+
+QUESTION 11
+A 45 years old known HIV positive patient on HAART for the past 2 years with recent CD4 count of 455 cells/mm3 presented with scant right side ear discharge and low grade fever. Upon examination, there is right side inflamed external auditory canal with granulation tissue on inner third of bony canal with normal tympanic membrane. What is the most likely etiologic agent in this patient?
+
+Choices:
+A. Staphylococcus Aureus  (your answer)
+B. Pseudomonas aeruginosa [CORRECT ANSWER]
+C. Streptococcus Pneumoniae
+D. Mucor mycosis niger
+
+Explanation:
+Correct answer: B
+B.  Pseudomonas aeruginosa
+You chose A. Staphylococcus Aureus
+Clinical Analysis
+Granulation tissue at the bony-cartilaginous junction in an immunocompromised patient = malignant otitis externa. The bug is Pseudomonas aeruginosa.
+Malignant (necrotizing) otitis externa is an aggressive, invasive infection of the external canal that erodes into the temporal bone and skull base. Classic hosts: elderly diabetics and immunocompromised patients (HIV, chemotherapy). Pseudomonas aeruginosa causes >90% of cases.
+Hallmark finding: granulation tissue at the bone-cartilage junction of the EAC. Workup: imaging (CT for bone erosion, MRI for soft tissue/skull base, Tc-99 or gallium scan for activity), cultures, biopsy to exclude malignancy. Treatment: prolonged anti-pseudomonal therapy (ciprofloxacin 6-8 weeks or longer; ceftazidime/piperacillin-tazobactam for severe).
+Why the Other Options are Incorrect
+A.  Staphylococcus Aureus  (your answer)
+Staph causes simple otitis externa without bone invasion.
+C.  Streptococcus Pneumoniae
+Strep pneumoniae is a middle-ear pathogen, not EAC.
+D.  Mucor mycosis niger
+Mucormycosis is rhinocerebral; rarely involves EAC primarily.
+Educational Objective
+•
+Malignant otitis externa = Pseudomonas in diabetic/immunocompromised
+•
+Granulation at bone-cartilage junction is the giveaway
+•
+Treat with 6-8+ weeks of antipseudomonal therapy
+
+--------------------------------------------------------------------------------
+
+QUESTION 12
+A 5 years old child presented with progressive bilateral nasal obstruction of 2 years associated with mouth breathing, snoring and sleep apnea with frequent night awakening but no difficulty of swallowing or history of frequent tonsillitis. What is the most likely diagnosis in this patient?
+
+Choices:
+A. Rathke's pouch cyst  (your answer)
+B. Septal deviation
+C. Adenoid hypertrophy [CORRECT ANSWER]
+D. Antrochoanal polyp
+
+Explanation:
+Correct answer: C
+C.  Adenoid hypertrophy
+You chose A. Rathke's pouch cyst
+Clinical Analysis
+Bilateral nasal obstruction + mouth breathing + snoring + OSA in a school-aged child = adenoid hypertrophy.
+Adenoids are largest relative to the nasopharynx between ages 3-7. When enlarged, they obstruct the posterior nasal airway, cause obligate mouth breathing, snoring, and obstructive sleep apnea. Chronic mouth breathing can produce "adenoid facies" — open mouth, elongated face, hyponasal speech.
+Workup: lateral neck X-ray or flexible nasendoscopy. Treatment: adenoidectomy (often combined with tonsillectomy if tonsils are also enlarged) for OSA, recurrent otitis media with effusion, or chronic rhinosinusitis. Polysomnography is the gold standard for diagnosing OSA in unclear cases.
+Why the Other Options are Incorrect
+A.  Rathke's pouch cyst  (your answer)
+Rathke's pouch cyst is a sellar lesion — no nasal symptoms.
+B.  Septal deviation
+Septal deviation causes UNILATERAL obstruction, not bilateral.
+D.  Antrochoanal polyp
+Antrochoanal polyp is unilateral from maxillary sinus.
+Educational Objective
+•
+Adenoid hypertrophy peaks age 3-7
+•
+Mouth breathing + snoring + OSA = think adenoids
+•
+Adenoidectomy resolves OSA in most pediatric cases
+
+--------------------------------------------------------------------------------
+
+QUESTION 13
+A 16 years old male student presented with nasal vestibular swelling of 2 days duration with throbbing pain. On examination, there was only a 0.5x0.6 cm right nasal vestibule superficial swelling which was tender. What is the feared complication in this patient?
+
+Choices:
+A. Orbital Periosteal abscess  (your answer)
+B. Cavernous sinus thrombosis [CORRECT ANSWER]
+C. Orbital abscess
+D. Invasive fungal sinusitis
+
+Explanation:
+Correct answer: B
+B.  Cavernous sinus thrombosis
+You chose A. Orbital Periosteal abscess
+Clinical Analysis
+A nasal vestibular furuncle sits in the danger triangle — feared complication is cavernous sinus thrombosis via valveless facial veins.
+The "danger triangle" of the face (between the corners of the mouth and the bridge of the nose) drains backward via valveless facial veins → ophthalmic veins → cavernous sinus. Squeezing or infecting lesions here can seed septic thrombi directly into the cavernous sinus.
+CST presents with high fever, severe headache, proptosis, chemosis, painful ophthalmoplegia (CN III, IV, VI), and altered consciousness. Mortality is high without prompt IV antibiotics covering Staph aureus (vancomycin + ceftriaxone) ± anticoagulation. Prevention: do not squeeze pimples in the danger triangle; treat nasal vestibulitis early.
+Why the Other Options are Incorrect
+A.  Orbital Periosteal abscess  (your answer)
+Orbital periosteal abscess complicates sinusitis, not nasal vestibulitis primarily.
+C.  Orbital abscess
+Orbital abscess: same — from ethmoidal sinusitis usually.
+D.  Invasive fungal sinusitis
+Invasive fungal sinusitis is for immunocompromised, not a teenager.
+Educational Objective
+•
+Danger triangle = valveless veins → cavernous sinus
+•
+CST: high fever + proptosis + ophthalmoplegia (III, IV, VI) + chemosis
+•
+Never squeeze lesions in this area
+
+--------------------------------------------------------------------------------
+
+QUESTION 14
+A Primigravida lady is diagnosed to have twin pregnancy at gestational age of 14 weeks. Ultrasound reveals two gestational sacs with a "T" sign dividing membrane. What is the likely complication these fetuses will develop?
+
+Choices:
+A. Conjoined twin  (your answer)
+B. Cord entanglement
+C. Twin to twin transfusion [CORRECT ANSWER]
+D. Vanishing twin syndrome
+
+Explanation:
+Correct answer: C
+C.  Twin to twin transfusion
+You chose A. Conjoined twin
+Clinical Analysis
+T-sign on first-trimester USS = monochorionic-diamniotic twins → risk of twin-to-twin transfusion syndrome.
+Chorionicity is best determined in the first trimester. The "T-sign" (thin dividing membrane meeting placenta at a right angle, no chorionic tissue between) = MCDA twins (single placenta, two amniotic sacs). The "lambda" or twin peak sign = dichorionic.
+MCDA twins share one placenta with vascular anastomoses between fetal circulations. Imbalanced flow → twin-to-twin transfusion syndrome (TTTS): donor twin (small, oligohydramnios, anemic) and recipient twin (large, polyhydramnios, polycythemic, hydropic). TTTS complicates 10-15% of MCDA pregnancies. Treatment: fetoscopic laser ablation of anastomoses for stages II-IV.
+Why the Other Options are Incorrect
+A.  Conjoined twin  (your answer)
+Conjoined twins occur in monoamniotic (single sac).
+B.  Cord entanglement
+Cord entanglement is a monoamniotic complication.
+D.  Vanishing twin syndrome
+Vanishing twin is early demise, not a late MCDA complication.
+Educational Objective
+•
+T-sign = MCDA; lambda/twin peak = dichorionic
+•
+MCDA twins → TTTS risk; need q2-week USS from 16 weeks
+•
+Quintero staging guides TTTS management
+
+--------------------------------------------------------------------------------
+
+QUESTION 15
+You are following a Primigravida lady at ANC clinic. In the first trimester the ultrasound result shows two fetuses inside the uterus with single placentation and absent dividing membrane. After she missed her visits for personal reason, she came to you at 38 weeks. You did ultrasound and both fetuses are ok, both with cephalic presentation. What is the most appropriate next step in managing this patient?
+
+Choices:
+A. Elective CS as soon as possible [CORRECT ANSWER]
+B. CS if pregnancy continues to post term
+C. Elective CS at 39 weeks
+D. Vaginal delivery if labor starts before post term
+
+Explanation:
+Correct answer: A
+A.  Elective CS as soon as possible
+Clinical Analysis
+Monoamniotic twins at 38 weeks — deliver now by CS. Cord entanglement risk is unrelenting.
+Monochorionic-monoamniotic (MCMA) twins share one sac and inevitably entangle cords. Stillbirth rate is 10-25% without aggressive surveillance. Guidelines (ACOG, RCOG) recommend planned delivery by cesarean at 32-34 weeks after antenatal steroids, with intensive inpatient fetal monitoring before then.
+This patient was lost to follow-up and arrives at 38 weeks — every additional hour carries acute cord entanglement risk. Deliver immediately by CS. Vaginal delivery is not safe in monoamniotic twins (cord prolapse risk plus active entanglement during labor).
+Why the Other Options are Incorrect
+B.  CS if pregnancy continues to post term
+Waiting until post-term adds unnecessary risk.
+C.  Elective CS at 39 weeks
+CS at 39 weeks is too late for MCMA.
+D.  Vaginal delivery if labor starts before post term
+Vaginal delivery is unsafe in monoamniotic twins.
+Educational Objective
+•
+MCMA twins: deliver by CS at 32-34 weeks
+•
+Late presentation at term → deliver immediately
+•
+Vaginal delivery is contraindicated in monoamniotic twins
+
+--------------------------------------------------------------------------------
+
+QUESTION 16
+A 38 years Gravida V Para IV mother comes for ANC follow up and the gestational age is 12 weeks. She told you her previous delivery outcome was 4.5kg a live male neonate. Her BMI is 28kg/m2. She stated her mother is a known type II diabetes patient. She said she doesn't exercise at all and usually eats fatty diet. What is the strongest risk factor to screen this patient for diabetes mellitus?
+
+Choices:
+A. Her age  (your answer)
+B. Previous history of big baby [CORRECT ANSWER]
+C. Family history
+D. Her lifestyle
+
+Explanation:
+Correct answer: B
+B.  Previous history of big baby
+You chose A. Her age
+Clinical Analysis
+Previous macrosomic baby (4.5 kg) is the single strongest predictor of gestational diabetes in a current pregnancy.
+GDM risk factors stack up here: age 38, BMI 28, family history of T2DM, sedentary lifestyle. All matter — but a prior baby ≥4 kg is the most specific marker because it directly reflects glycemic excursions in the past pregnancy. It signals that this patient likely had unrecognized GDM before.
+Action: screen with early OGTT at first prenatal visit rather than waiting for 24-28 weeks. If normal, repeat at the standard window. Manage with medical nutrition therapy, blood glucose monitoring, and insulin if diet alone is insufficient.
+Why the Other Options are Incorrect
+A.  Her age  (your answer)
+Age 38 is a moderate risk factor — not the strongest.
+C.  Family history
+First-degree family history is significant but less predictive than prior macrosomia.
+D.  Her lifestyle
+Lifestyle factors contribute but not the strongest single predictor.
+Educational Objective
+•
+Previous macrosomia ≥4 kg = strongest single GDM predictor
+•
+Screen high-risk patients with OGTT at first visit, then again at 24-28 wk
+•
+Other risks: age ≥35, BMI ≥30, family hx, prior GDM, PCOS
+
+--------------------------------------------------------------------------------
+
+QUESTION 17
+A 30 years old Gravida IV Para III comes for ANC for the second time. Her midstream clean catch urine dipstick shows many bacteria but she has no dysuria, urgency or frequency; and all her other routine investigations are normal. How would you manage her?
+
+Choices:
+A. Reassurance and to return if she has urinary symptoms  (your answer)
+B. Repeat the urine analysis
+C. Treatment with PO antibiotics [CORRECT ANSWER]
+D. Determine WBC count and treat if there is leukocytosis
+
+Explanation:
+Correct answer: C
+C.  Treatment with PO antibiotics
+You chose A. Reassurance and to return if she has urinary symptoms
+Clinical Analysis
+Asymptomatic bacteriuria in pregnancy = TREAT. The rule for non-pregnant adults (observe) does not apply.
+Untreated ASB in pregnancy progresses to pyelonephritis in 25-40% of cases, with preterm labor, low birthweight, and sepsis as downstream costs. Treating ASB cuts pyelonephritis risk by ~75%. Confirm with urine culture (≥10⁵ CFU/mL) when feasible, but in resource-limited settings, dipstick with significant bacteriuria is enough to start treatment.
+Pregnancy-safe antibiotics: nitrofurantoin (avoid in 3rd trimester near delivery — neonatal hemolysis), amoxicillin-clavulanate, cephalexin, fosfomycin (single dose). Course: 3-7 days. Follow-up culture to confirm clearance.
+Why the Other Options are Incorrect
+A.  Reassurance and to return if she has urinary symptoms  (your answer)
+Reassurance is wrong — ASB needs treatment in pregnancy.
+B.  Repeat the urine analysis
+Repeating dipstick delays treatment unnecessarily.
+D.  Determine WBC count and treat if there is leukocytosis
+Treatment decision doesn't depend on WBC count; ASB by itself warrants antibiotics in pregnancy.
+Educational Objective
+•
+ASB in pregnancy: always treat
+•
+Untreated ASB → 25-40% pyelonephritis risk
+•
+Safe antibiotics: nitrofurantoin, amoxicillin-clavulanate, cephalexin, fosfomycin
+
+--------------------------------------------------------------------------------
+
+QUESTION 18
+A 30 years old Para I mother presented with protrusion of mass per vagina for the last 3 years after she gave her baby vaginally. The mass is initially reducible by itself, later only manually. She has no associated difficulty of defecation or urinary complaint. On examination there is a pinkish mass outside the introitus with central dimpling. She lives with her husband and does intercourse rarely due to the mass. What is the best mode of management of her problem?
+
+Choices:
+A. Sacro-spinous suspension  (your answer)
+B. Vaginal hysterectomy
+C. Estrogen cream application
+D. Pessary placement [CORRECT ANSWER]
+
+Explanation:
+Correct answer: D
+D.  Pessary placement
+You chose A. Sacro-spinous suspension
+Clinical Analysis
+A young (30-year-old) Para I woman with uterine prolapse who may want more children should have uterus-preserving treatment. A vaginal pessary is first-line, reversible, and allows intercourse and future pregnancy.
+RCOG/ACOG: all women with prolapse should be offered a pessary as well as surgery. In a woman who has not completed her family, hysterectomy is avoided; options are a pessary until childbearing is complete, or uterus-sparing surgery (sacrospinous hysteropexy or Manchester repair) if she prefers surgery. Pelvic-floor exercises help milder prolapse.
+Vaginal hysterectomy with repair is a good definitive treatment for a woman who has finished childbearing, but it ends fertility and should not be the default choice at 30 after one child.
+Answer update: The original exam key was B (vaginal hysterectomy), which is acceptable only if she has completed her family.
+Why the Other Options are Incorrect
+A.  Sacro-spinous suspension  (your answer)
+Sacrospinous fixation is a surgical option (as hysteropexy it can spare the uterus), but a non-surgical, reversible pessary comes first in a young woman.
+B.  Vaginal hysterectomy
+Vaginal hysterectomy ends fertility in a 30-year-old with one child.
+C.  Estrogen cream application
+Oestrogen cream helps atrophic tissue in postmenopausal women; it does not treat a prolapse in a 30-year-old.
+Educational Objective
+•
+Prolapse, fertility wanted → pessary or uterus-sparing surgery
+•
+Vaginal hysterectomy only when family is complete
+•
+Ring pessaries allow intercourse
+
+--------------------------------------------------------------------------------
+
+QUESTION 19
+A 38 year old pregnant woman came at 24 weeks of gestation with negative fetal heart beat and ultrasound examination shows snow storm appearing intrauterine mass with no visible fetal parts. For this curettage was done and there was uncontrolled bleeding and hysterectomy was done. Immediately post-op she developed shortness of breath and chest pain. Subsequently she has cardiac arrest and passed away. Her hysterectomy was uncomplicated. She has no known chronic medical illness. What could have possibly prevented her death?
+
+Choices:
+A. If she was transfused before hysterectomy  (your answer)
+B. If she was given intraop oxytocin
+C. If she has chest CT before surgery
+D. If she took prophylaxis methotrexate [CORRECT ANSWER]
+
+Explanation:
+Correct answer: D
+D.  If she took prophylaxis methotrexate
+You chose A. If she was transfused before hysterectomy
+Clinical Analysis
+Death from trophoblastic pulmonary embolism after evacuation of a complete mole — prophylactic methotrexate could have reduced this risk.
+The "snow storm" pattern with no fetal parts at 24 weeks indicates a complete hydatidiform mole. Complete moles have aggressive invasive trophoblast that can embolize to the lungs during uterine evacuation, causing acute cor pulmonale and cardiac arrest. They also carry a 15-20% risk of progression to gestational trophoblastic neoplasia (invasive mole, choriocarcinoma).
+In high-risk moles (advanced gestational age, very high β-hCG, theca lutein cysts, age >40), some centers give prophylactic methotrexate or actinomycin-D at the time of evacuation to reduce both embolic events and post-molar GTN. Standard post-evacuation care: weekly β-hCG until negative, then monthly for 6 months.
+Answer update: This is a weak question. Sudden breathlessness, chest pain and cardiac arrest after evacuating a large mole is most likely trophoblastic (or amniotic-fluid/thrombo) embolism, which no option reliably prevents. Prophylactic methotrexate reduces later gestational trophoblastic neoplasia, not acute embolism. Keep the exam key, but know that suction evacuation (not curettage at 24 weeks) and preparation for embolism are the real-life lessons.
+Why the Other Options are Incorrect
+A.  If she was transfused before hysterectomy  (your answer)
+Transfusion treats blood loss but doesn't prevent trophoblastic embolism.
+B.  If she was given intraop oxytocin
+Oxytocin during evacuation actually paradoxically increases embolic risk and is debated.
+C.  If she has chest CT before surgery
+Pre-op chest CT wouldn't prevent the embolic event.
+Educational Objective
+•
+
+--------------------------------------------------------------------------------
+
+QUESTION 20
+Complete mole at advanced gestation → high embolic risk during evacuation
+•
+Prophylactic methotrexate in selected high-risk moles
+•
+Post-evacuation: serial β-hCG monitoring for GTN
+
+20,Gravida II Para I mother presented with sudden onset vaginal bleeding of 3 hours duration. Gestational age from unreliable LMP is 34 weeks. On examination; her BP is 90/50 mmHg, PR 110', RR 22', uterus is 34 week sized and tender, has no contraction, FHB is not audible, breech presentation, has minimal bleeding per vagina. What is the most likely cause of the bleeding?
+
+Choices:
+A. Placenta previa  (your answer)
+B. Abruption placenta [CORRECT ANSWER]
+C. Vasa previa
+D. Uterine rupture
+
+Explanation:
+Correct answer: B
+B.  Abruption placenta
+You chose A. Placenta previa
+Clinical Analysis
+Tender uterus + shock + fetal death + minimal external bleeding = concealed placental abruption.
+Placental abruption presents with painful bleeding, uterine tenderness/rigidity, and fetal compromise. In concealed abruption, blood is trapped behind the placenta — the patient can be in profound shock with little external bleeding. Hemodynamic instability is disproportionate to visible loss.
+Compare: placenta previa is PAINLESS bleeding with a non-tender uterus; uterine rupture has a prior scar, sudden cessation of contractions, and fetal parts palpable extra-uterine; vasa previa bleeds at membrane rupture (fetal blood loss). Management here: resuscitate, type and crossmatch, urgent delivery (CS given fetal demise and maternal instability is debatable but CS often safer; vaginal delivery is reasonable if hemodynamics stabilize and labor is induced).
+Why the Other Options are Incorrect
+A.  Placenta previa  (your answer)
+Placenta previa is painless, non-tender; shock proportional to visible loss.
+C.  Vasa previa
+Vasa previa: fetal bleeding at membrane rupture; mother is stable.
+D.  Uterine rupture
+Rupture usually has prior scar + loss of contractions + palpable parts.
+Educational Objective
+•
+Abruption: painful, tender uterus, ± visible bleeding
+•
+Concealed abruption: shock out of proportion to external bleeding
+•
+Couvelaire uterus = blood infiltrates myometrium
+
+--------------------------------------------------------------------------------
+
+QUESTION 21
+Gravida II Para I mother presented with sudden onset vaginal bleeding of 3 hours duration. Gestational age from unreliable LMP is 34 weeks. On examination; her BP is 90/50 mmHg, PR 110', RR 22', uterus is 34 week sized and tender, has no contraction, FHB is not audible, breech presentation, has minimal bleeding per vagina. What is the most likely cause of the bleeding?
+
+Choices:
+A. Placenta previa  (your answer)
+B. Abruption placenta [CORRECT ANSWER]
+C. Vasa previa
+D. Uterine rupture
+
+Explanation:
+Correct answer: B
+B.  Abruption placenta
+You chose A. Placenta previa
+Clinical Analysis
+Tender uterus + shock + fetal death + minimal external bleeding = concealed placental abruption.
+Placental abruption presents with painful bleeding, uterine tenderness/rigidity, and fetal compromise. In concealed abruption, blood is trapped behind the placenta — the patient can be in profound shock with little external bleeding. Hemodynamic instability is disproportionate to visible loss.
+Compare: placenta previa is PAINLESS bleeding with a non-tender uterus; uterine rupture has a prior scar, sudden cessation of contractions, and fetal parts palpable extra-uterine; vasa previa bleeds at membrane rupture (fetal blood loss). Management here: resuscitate, type and crossmatch, urgent delivery (CS given fetal demise and maternal instability is debatable but CS often safer; vaginal delivery is reasonable if hemodynamics stabilize and labor is induced).
+Why the Other Options are Incorrect
+A.  Placenta previa  (your answer)
+Placenta previa is painless, non-tender; shock proportional to visible loss.
+C.  Vasa previa
+Vasa previa: fetal bleeding at membrane rupture; mother is stable.
+D.  Uterine rupture
+Rupture usually has prior scar + loss of contractions + palpable parts.
+Educational Objective
+•
+Abruption: painful, tender uterus, ± visible bleeding
+•
+Concealed abruption: shock out of proportion to external bleeding
+•
+Couvelaire uterus = blood infiltrates myometrium
+
+--------------------------------------------------------------------------------
+
+QUESTION 22
+You are following a primigravida laboring mother on induction for term PROM. She has 4 strong contractions over 10 minutes and with normal fetal heart beat range. Suddenly she becomes anxious and starts to have air hunger and shortness of breath. Her PaO2 is 70% and fetal heart beat becomes 85 beats per minute. She has no overt vaginal bleeding. What possible complication has occurred in this patient?
+
+Choices:
+A. Pulmonary thromboembolism  (your answer)
+B. Placental abruption
+C. Uterine rupture
+D. Amniotic fluid embolism [CORRECT ANSWER]
+
+Explanation:
+Correct answer: D
+D.  Amniotic fluid embolism
+You chose A. Pulmonary thromboembolism
+Clinical Analysis
+Sudden respiratory collapse plus fetal bradycardia during active labor with no bleeding = amniotic fluid embolism.
+AFE is an anaphylactoid reaction to amniotic fluid entering the maternal circulation, most often during active labor, delivery, or immediately postpartum. The cascade: acute pulmonary hypertension → cardiogenic shock → DIC. Mortality 20-60%.
+Triad: sudden hypoxia + hemodynamic collapse + DIC. This patient has the first two; DIC would follow. Management is entirely supportive: secure airway (often intubate), CPR if arrest, vasopressors, massive transfusion protocol for DIC, urgent delivery if antepartum. No specific antidote exists.
+Why the Other Options are Incorrect
+A.  Pulmonary thromboembolism  (your answer)
+PE develops more gradually; often has DVT history.
+B.  Placental abruption
+Abruption has tender uterus and bleeding.
+C.  Uterine rupture
+Rupture has prior scar, loss of contractions, abdominal pain.
+Educational Objective
+•
+
+--------------------------------------------------------------------------------
+
+QUESTION 23
+AFE triad: hypoxia + cardiovascular collapse + DIC
+•
+Occurs during labor, delivery, or immediate postpartum
+•
+Treatment: supportive, MTP, urgent delivery
+
+23,You have admitted a primigravida laboring mother at a cervical dilatation of 7 cm, right occipito-posterior position, Station 0, ruptured membranes and clinically adequate pelvis. The estimated fetal weight is 3800gm. After 4 hours she has 5 moderate contractions over 10 minutes. Your digital examination finding is: Cervix 8 cm, OP position, Station 0, and no caput or molding. What is the next step in the management?
+
+Choices:
+A. Labor augmentation  (your answer)
+B. Cesarean delivery [CORRECT ANSWER]
+C. Re-evaluating her after 2 hours
+D. Vacuum delivery
+
+Explanation:
+Correct answer: B
+B.  Cesarean delivery
+You chose A. Labor augmentation
+Clinical Analysis
+Active-phase arrest with persistent OP, no descent, and adequate contractions = move to CS. No caput/molding means the head isn't even engaging the pelvis.
+After 4 hours: dilation went 7→8 cm (1 cm in 4 hours = arrested active phase). Station unchanged at 0. Position still OP. Contractions already adequate (5/10 minutes). No caput or molding — the head isn't pushing into the pelvis. Despite a "clinically adequate" pelvis, the combination of malposition (OP increases the presenting diameter from 9.5 to 11.5 cm) and failure to descend signals functional CPD.
+Augmentation here is dangerous: contractions are already adequate, and pushing harder against a head that won't engage risks uterine rupture and fetal distress. Vacuum requires station +2 minimum. CS is the right call.
+Why the Other Options are Incorrect
+A.  Labor augmentation  (your answer)
+Augmentation when contractions are already adequate adds risk without benefit.
+C.  Re-evaluating her after 2 hours
+Already 4 hours of arrest — more waiting risks rupture and distress.
+D.  Vacuum delivery
+Vacuum requires station ≥+2 — head is at 0.
+Educational Objective
+•
+Active-phase arrest: no cervical change in 4h with adequate contractions
+•
+Persistent OP increases presenting diameter; often needs CS
+•
+No caput/molding + arrest = head not engaging pelvis
+
+--------------------------------------------------------------------------------
+
+QUESTION 24
+A 40 year old Gravida VII Para VI mother referred from health center with face presentation. She has an attached partograph which stated she has been in second stage for 1 hour. She has 3 mild contractions over 10 minutes and poor effort in pushing, fetal heart rate ranges between 135-150 beats/minute. PV: mentum anterior position, +2 station and adequate pelvis. How do you manage this client?
+
+Choices:
+A. Cesarean section  (your answer)
+B. Labor augmentation
+C. Vacuum delivery
+D. Forceps delivery [CORRECT ANSWER]
+
+Explanation:
+Correct answer: D
+D.  Forceps delivery
+You chose A. Cesarean section
+Clinical Analysis
+Face presentation with mentum anterior, station +2, reassuring FHR, but inadequate maternal effort — forceps delivery (vacuum is contraindicated in face).
+Mentum anterior face presentation can deliver vaginally because the face flexes and the submentobregmatic diameter (9.5 cm) presents. Mentum posterior cannot (chin trapped behind symphysis) and needs CS. At +2 with MA, adequate pelvis, and reassuring FHR, the only problem is poor expulsive effort.
+Vacuum is contraindicated in face presentation — the cup cannot be safely applied to the face (eyes, nose). Forceps can be placed on the malar bones to assist delivery. Augmentation could help contractions but at +2 with mature effort failure, forceps is more decisive.
+Why the Other Options are Incorrect
+A.  Cesarean section  (your answer)
+CS not needed for MA at +2 with reassuring FHR.
+B.  Labor augmentation
+Augmentation in face presentation is risky; forceps more appropriate at this station.
+C.  Vacuum delivery
+Vacuum cannot be used on face presentation.
+Educational Objective
+•
+Mentum anterior face: can deliver vaginally
+•
+Mentum posterior face: requires CS
+•
+Vacuum CONTRAINDICATED in face presentation
+
+--------------------------------------------------------------------------------
+
+QUESTION 25
+A Gravida III Para II mother comes to emergency OPD with 7 hours of pushing down sensation and 6 hours of gush of fluid per vagina. She has stable vital sign. She has 4 moderate contractions over 10 minutes. Fetal heart rate is 134beats/minute. Cervix is 8 cm dilated, station -2 with compound presentation of the fetal head in occipito-anterior position and fetal hand palpated on the right side of the head. How do you manage labor in this mother?
+
+Choices:
+A. Admission and partograph follow up [CORRECT ANSWER]
+B. Admission and labor augmentation
+C. Cesarean section from EOPD
+D. Manipulating the prolapsed hand to revert it before admission
+
+Explanation:
+Correct answer: A
+A.  Admission and partograph follow up
+Clinical Analysis
+Compound presentation with OA position and reassuring FHR — admit and follow with partograph; most resolve as the head descends.
+Compound presentation (extremity alongside the head) usually self-corrects in multiparas as labor progresses. With OA, FHR 134, adequate contractions, and 8 cm dilation, expectant management is appropriate. The hand typically withdraws as the head descends.
+Intervene only if: hand persists at full dilation with no descent, fetal distress develops, or labor arrests. Manual reduction before admission is unsafe.
+Why the Other Options are Incorrect
+B.  Admission and labor augmentation
+Augmentation before observing spontaneous correction is premature.
+C.  Cesarean section from EOPD
+CS unnecessary at 8 cm with OA and reassuring FHR.
+D.  Manipulating the prolapsed hand to revert it before admission
+Manual manipulation in the OPD is risky and inappropriate.
+Educational Objective
+•
+Compound presentation: usually self-resolves in multiparas
+•
+Expectant management with partograph when FHR is reassuring
+•
+CS or manipulation only if labor arrests or FHR worsens
+
+--------------------------------------------------------------------------------
+
+QUESTION 26
+A 40 year old patient whom you have treated for possible vulvar lichen sclerosis with topical steroid comes 3 months after finishing her therapy. She still complains of vulvar pruritus and on examination there is thinning of skin with hypopigmentation and excoriation marks. What investigation would you do next?
+
+Choices:
+A. Potassium hydroxide  (your answer)
+B. Vulvar biopsy [CORRECT ANSWER]
+C. Colposcopy
+D. Aceto-white staining
+
+Explanation:
+Correct answer: B
+B.  Vulvar biopsy
+You chose A. Potassium hydroxide
+Clinical Analysis
+Vulvar lichen sclerosis that doesn't respond to topical steroids → biopsy. The 4-5% lifetime malignancy risk in lichen sclerosis demands tissue diagnosis.
+Lichen sclerosis is the lifelong premalignant chronic inflammatory vulvar disease. Topical clobetasol is first-line and most patients improve within weeks. Failure to respond, or any persistent thickening, ulceration, or asymmetric change, demands punch biopsy to exclude vulvar intraepithelial neoplasia (VIN) or squamous cell carcinoma.
+Any non-responding or atypical vulvar lesion warrants biopsy regardless of initial diagnosis. Once cancer is excluded, treatment escalates: more potent steroids, calcineurin inhibitors, photodynamic therapy.
+Why the Other Options are Incorrect
+A.  Potassium hydroxide  (your answer)
+KOH is for suspected fungal infection — not for chronic non-responsive lesions.
+C.  Colposcopy
+Colposcopy is for cervical lesions, not vulvar.
+D.  Aceto-white staining
+Aceto-white staining is supportive but biopsy is needed regardless.
+Educational Objective
+•
+Lichen sclerosis → 4-5% lifetime SCC risk
+•
+Non-responding lesion → biopsy mandatory
+•
+First-line treatment: clobetasol 0.05% ointment
+
+--------------------------------------------------------------------------------
+
+QUESTION 27
+You were counseling on family planning during ANC follow up for Gravida III Para II mother. She told you she wants to prevent pregnancy by lactational amenorrhea and doesn't want to use other contraception. What additional information you need to provide her to prevent pregnancy effectively?
+
+Choices:
+A. She has to breast feed exclusively and can prevent pregnancy effectively for 1 year  (your answer)
+B. She has to breast feed exclusively and it works only for 6 months [CORRECT ANSWER]
+
+Explanation:
+Correct answer: B
+B.  She has to breast feed exclusively and it works only for 6 months
+You chose A. She has to breast feed exclusively and can prevent pregnancy effectively for 1 year
+Clinical Analysis
+LAM requires THREE criteria: exclusive breastfeeding, amenorrhea, and infant <6 months. All three must hold for >98% efficacy.
+The Bellagio consensus criteria for lactational amenorrhea method: (1) exclusive or near-exclusive breastfeeding on demand day and night, (2) amenorrhea (no menstrual bleeding after 56 days postpartum), and (3) infant less than 6 months old. With all three, contraceptive efficacy approaches 98%.
+After 6 months, complementary feeding reduces nursing frequency, ovulation returns (often before the first period), and LAM fails. Counsel mothers to start another method at 6 months or sooner if any criterion is broken.
+Why the Other Options are Incorrect
+A.  She has to breast feed exclusively and can prevent pregnancy effectively for 1 year  (your answer)
+
+--------------------------------------------------------------------------------
+
+QUESTION 28
+year is wrong — LAM works only to 6 months.
+C.  Exclusive breast feeding is not mandatory but amenorrhea for 6 months is important
+Exclusive breastfeeding IS mandatory for LAM.
+D.  It works for 6 weeks then she need to use other contraception method
+6 weeks is too short — LAM is effective to 6 months.
+Educational Objective
+•
+LAM three criteria: exclusive BF + amenorrhea + <6 months
+•
+Efficacy ~98% only when all three hold
+•
+Ovulation precedes menses; switch contraception at 6 months
+
+28, While you are working in an emergency OPD, a teenager brought to you by her family after she developed sudden onset right lower quadrant abdominal pain and minimal vaginal bleeding. She denied any history of sexual intercourse but her last menses was 5 weeks back. Her blood pressure is normal, not febrile but she is tachycardic. On examination right lower quadrant abdominal tenderness but no sign of fluid collection. What is the initial investigation you would order?
+
+Choices:
+A. Ultrasound  (your answer)
+B. Urine HCG [CORRECT ANSWER]
+C. Serum HCG level
+D. Hematocrit/hemoglobin
+
+Explanation:
+Correct answer: B
+B.  Urine HCG
+You chose A. Ultrasound
+Clinical Analysis
+Any reproductive-age woman with abdominal pain + amenorrhea + bleeding → urine hCG FIRST. Ectopic pregnancy until proven otherwise.
+Urine hCG is the fastest, cheapest, simplest test that opens or closes the entire ectopic differential. Five minutes, point of care, sensitivity >99% at 5 weeks gestation. Negative urine hCG essentially rules out pregnancy-related causes; positive triggers immediate USS to locate the gestation.
+Adolescents may not disclose sexual activity — never let denial override the test. If positive: transvaginal USS to identify intrauterine vs adnexal vs unknown location pregnancy. Quantitative serum hCG follows for serial monitoring or unclear cases.
+Why the Other Options are Incorrect
+A.  Ultrasound  (your answer)
+USS comes after confirming pregnancy.
+C.  Serum HCG level
+Serum hCG: more expensive, slower; reserved for monitoring or unclear cases.
+D.  Hematocrit/hemoglobin
+Hemoglobin useful but won't tell you about ectopic.
+Educational Objective
+•
+Urine hCG first in any reproductive-age woman with abdominal pain
+•
+Teenagers may not disclose sexual activity — test anyway
+•
+Positive → USS to locate pregnancy
+
+--------------------------------------------------------------------------------
+
+QUESTION 29
+A 28 year old who had IUCD insertion before 4 months comes with foul smelling vaginal discharge of 3 days duration and lower abdominal pain. On physical examination she has cervical motion and right adnexal tenderness. On pelvic ultrasound she has minimal fluid collection in the cul-de-sac and IUCD is seen in place. What is the appropriate management in this patient?
+
+Choices:
+A. IUCD removal and antibiotics  (your answer)
+B. Antibiotics while IUCD is in situ [CORRECT ANSWER]
+C. Antibiotics and change IUCD after 48 hours
+D. IUCD removal, culdocentesis and antibiotics
+
+Explanation:
+Correct answer: B
+B.  Antibiotics while IUCD is in situ
+You chose A. IUCD removal and antibiotics
+Clinical Analysis
+Mild-to-moderate PID with IUCD: treat with antibiotics, KEEP the IUCD. Only remove if no improvement after 48-72 hours.
+CDC and WHO guidelines explicitly state that IUCD does not need to be removed at the onset of PID treatment. Antibiotics work as well with the device in place, and immediate removal risks unintended pregnancy. Remove only if no clinical improvement after 48-72 hours of treatment, patient request, or actinomyces detected.
+Outpatient regimen: ceftriaxone 500 mg IM + doxycycline 100 mg PO BID × 14 days ± metronidazole 500 mg BID. Inpatient if severe/tuboovarian abscess: IV cefoxitin + doxycycline. Treat partners; screen for other STIs.
+Why the Other Options are Incorrect
+A.  IUCD removal and antibiotics  (your answer)
+Immediate removal isn't needed and risks pregnancy.
+C.  Antibiotics and change IUCD after 48 hours
+Changing IUCD during active PID is not standard.
+D.  IUCD removal, culdocentesis and antibiotics
+Culdocentesis is largely obsolete; not standard PID workup.
+Educational Objective
+•
+PID with IUCD: antibiotics first, keep the IUCD
+•
+Remove only if no improvement at 48-72h, patient request, or actinomyces
+•
+Always test/treat for chlamydia, gonorrhea, partner treatment
+
+--------------------------------------------------------------------------------
+
+QUESTION 30
+A 30 year old lady presents with left side chest pain with radiation to the right shoulder over the last 1 hour. Pain worsens on lying supine, and it relieves with sitting and forward. ECG shows diffuse ST segment elevation. Troponin is elevated 3-fold. Chest x-ray shows flask shaped cardiomegaly. What is the most likely diagnosis?
+
+Choices:
+A. ST segment elevation MI  (your answer)
+B. Aortic aneurysm
+C. Left ventricular aneurysm
+D. Acute pericarditis [CORRECT ANSWER]
+
+Explanation:
+Correct answer: D
+D.  Acute pericarditis
+You chose A. ST segment elevation MI
+Clinical Analysis
+Pleuritic chest pain relieved by sitting forward + diffuse ST elevation + flask-shaped heart = acute pericarditis with effusion.
+Pericarditis pain is pleuritic, sharp, often radiates to the trapezius ridge (phrenic nerve referral), worsens supine, eases with sitting forward. ECG shows diffuse concave ST elevation in nearly all leads without reciprocal changes; PR depression is a specific finding. Troponin may rise if myopericarditis is present.
+Flask-shaped cardiomegaly on CXR signals pericardial effusion (>250 mL). Treatment: NSAIDs + colchicine for idiopathic/viral pericarditis. Echo to size the effusion; pericardiocentesis if tamponade physiology develops.
+Why the Other Options are Incorrect
+A.  ST segment elevation MI  (your answer)
+STEMI has REGIONAL ST elevation with reciprocal changes, not diffuse.
+B.  Aortic aneurysm
+Aortic aneurysm: tearing pain, BP differential, mediastinal widening.
+C.  Left ventricular aneurysm
+LV aneurysm: post-MI complication; persistent ST elevation in one territory.
+Educational Objective
+•
+
+--------------------------------------------------------------------------------
+
+QUESTION 31
+Pericarditis: pleuritic pain, positional (better sitting forward)
+•
+ECG: diffuse concave ST elevation + PR depression
+•
+Flask-shaped heart on CXR = effusion ≥250 mL
+
+31,A 60 year old man who is known to have diabetes mellitus for 5 years and hypertension for the last 15 years presents with sudden retrosternal squeezing chest pain that radiates to the left shoulder. He has associated drenching sweating and vomiting of ingested matter. His vitals include PR=88bpm and BP=80/60mmHg. Which of the following drugs are unlikely to be started right away?
+
+Choices:
+A. Insulin  (your answer)
+B. ACE inhibitors [CORRECT ANSWER]
+C. Clopidogrel
+D. Heparin
+
+Explanation:
+Correct answer: B
+B.  ACE inhibitors
+You chose A. Insulin
+Clinical Analysis
+STEMI with cardiogenic shock — hold the ACE inhibitor. Vasodilators in hypotension worsen perfusion.
+ACE inhibitors are foundational in post-MI management but only after hemodynamic stability. With BP 80/60, ACE inhibitor adds vasodilation, drops perfusion pressure, and worsens shock. Start them after BP normalizes and shock resolves.
+Acute MI bundle that can start now: aspirin + clopidogrel (or ticagrelor), heparin/anticoagulation, statin, oxygen if hypoxic, urgent reperfusion (primary PCI > thrombolysis). Insulin for glycemic control is appropriate. Beta-blockers also held in shock.
+Why the Other Options are Incorrect
+A.  Insulin  (your answer)
+Insulin safe and indicated for diabetic patients with MI.
+C.  Clopidogrel
+Clopidogrel is standard antiplatelet — give now.
+D.  Heparin
+Heparin is standard anticoagulation — give now.
+Educational Objective
+•
+ACE inhibitors: avoid in SBP <100 or cardiogenic shock
+•
+Beta-blockers: also hold in acute heart failure/shock
+•
+STEMI: aspirin + P2Y12 inhibitor + anticoagulant + reperfusion
+
+--------------------------------------------------------------------------------
+
+QUESTION 32
+An 18 year old preparatory school student comes with vomiting and retrosternal and throat pain. Family claims she took Berekina about an hour ago. She is in pain with BP 90/60mmHg, PR 104bpm and RR 26bpm. What is the best next management?
+
+Choices:
+A. Administer activated charcoal  (your answer)
+B. Give water or milk [CORRECT ANSWER]
+C. Emergent hemodialysis
+D. Secure IV line, administer prokinetics and monitor
+
+Explanation:
+Correct answer: B
+B.  Give water or milk
+You chose A. Administer activated charcoal
+Clinical Analysis
+Caustic alkali ingestion → dilute with water or milk. Do not induce vomiting, do not give charcoal, do not neutralize.
+Berekina is a household alkali (lye/sodium hydroxide). Alkalis cause liquefactive necrosis with deep penetration into esophageal tissue. Immediate management: dilution with small volumes of water or milk (1-2 glasses). Milk slightly buffers and coats mucosa.
+Do NOT induce emesis (re-exposes esophagus), do NOT give charcoal (doesn't bind, triggers vomiting), do NOT give neutralizing acid (exothermic reaction worsens burn), do NOT lavage (perforation risk). After dilution: NPO, IV access, pain control, upright position, ENT/GI consult. Endoscopy at 12-24 hours to grade injury.
+Why the Other Options are Incorrect
+A.  Administer activated charcoal  (your answer)
+Charcoal doesn't bind caustics and induces vomiting.
+C.  Emergent hemodialysis
+Dialysis is for systemic toxins, not local caustic burn.
+D.  Secure IV line, administer prokinetics and monitor
+Prokinetics inappropriate; could worsen vomiting/perforation.
+Educational Objective
+•
+
+--------------------------------------------------------------------------------
+
+QUESTION 33
+Caustic ingestion: dilute with water/milk, NO emesis
+•
+No charcoal, no neutralization, no lavage
+•
+Endoscopy at 12-24 hours to grade
+
+33,A 45 years old lady came with complaint of irritability, insomnia, heat intolerance and palpitation. Upon examination she has lid lag and proptosis of the eyes. TSH is significantly low. What is the next best investigation you could order?
+
+Choices:
+A. Total T4  (your answer)
+B. Free T3
+C. Free T4 [CORRECT ANSWER]
+D. Total T3
+
+Explanation:
+Correct answer: C
+C.  Free T4
+You chose A. Total T4
+Clinical Analysis
+TSH suppressed in suspected Graves' → next test is free T4. It measures the biologically active hormone unaffected by binding protein changes.
+The thyroid testing pyramid starts with TSH (most sensitive screening), then free T4 to characterize severity. Free T4 measures unbound active hormone — not affected by TBG fluctuations (pregnancy, OCP, liver disease, nephrotic syndrome). Total T4 is misleading when TBG is altered.
+If TSH suppressed but free T4 normal, check free T3 (T3 thyrotoxicosis). For Graves' specifically, TRAb (TSH receptor antibody) confirms etiology. Eye signs (proptosis, lid lag) are Graves'-specific.
+Why the Other Options are Incorrect
+A.  Total T4  (your answer)
+Total T4 affected by TBG changes.
+B.  Free T3
+Free T3 second-line — useful if free T4 normal but TSH suppressed.
+D.  Total T3
+Total T3 same TBG-dependency issue.
+Educational Objective
+•
+Workup: TSH first, then free T4 if abnormal
+•
+Free T4 > total T4 (unaffected by binding proteins)
+•
+TRAb confirms Graves' specifically
+
+--------------------------------------------------------------------------------
+
+QUESTION 34
+A 20 year old known diabetic patient, who has been on long acting insulin 24 IU AM and 10 IU PM, comes with watery diarrhea and vomiting of 2 days duration. He has epigastric discomfort and claims to be adherent to the medications. He is acutely sick looking with Kussmaul's breathing. Vital signs are BP 90/60mmHg and PR 120bpm. He has dry tongue and buccal mucosa. His lab tests include RBS=600mg/dl, urine glucose 3+ and ketone 3+, Na=136mmol/l and K=2.2mmol/l. You started crystalloid fluid. What is the next best management?
+
+Choices:
+A. Stool culture  (your answer)
+B. Insulin administration
+C. PPIs and antiemetic
+D. Potassium supplementation [CORRECT ANSWER]
+
+Explanation:
+Correct answer: D
+D.  Potassium supplementation
+You chose A. Stool culture
+Clinical Analysis
+DKA with K+ 2.2 — replace potassium BEFORE insulin. Giving insulin with low K+ is fatal.
+DKA depletes total-body potassium even though initial serum K+ may look normal or high (acidosis drives K+ out of cells). Insulin reverses this — K+ shifts back into cells, dropping serum levels. If you start insulin with K+ already low (2.2), you crash potassium further and cause arrhythmia/cardiac arrest.
+DKA potassium rules: K+ <3.3 → hold insulin, replace K+ first (KCl 40 mEq/hr) until K+ ≥3.3. K+ 3.3-5.3 → start insulin AND add K+ to fluids (20-40 mEq/L). K+ >5.3 → start insulin without K+, monitor closely. Goal: maintain K+ 4-5 mEq/L throughout treatment.
+Why the Other Options are Incorrect
+A.  Stool culture  (your answer)
+Stool culture irrelevant in acute DKA management.
+B.  Insulin administration
+Insulin with K+ 2.2 = fatal hypokalemia.
+C.  PPIs and antiemetic
+PPI/antiemetic adjunctive, not priority.
+Educational Objective
+•
+DKA K+ <3.3 → replete BEFORE insulin
+•
+Total body K+ deficit despite normal serum K+
+•
+Sequence: fluids → K+ check → insulin
+
+--------------------------------------------------------------------------------
+
+QUESTION 35
+A 43 year old man who was brought to the emergency room uncommunicative. He is a known diabetic on insulin. His carotid pulse is not palpable, chest is not moving and has rigor mortis. What is your next best measure?
+
+Choices:
+A. Start cardiopulmonary resuscitation  (your answer)
+B. Confirm death and counsel the family [CORRECT ANSWER]
+C. Call the police and inform the incident
+D. Give 40% dextrose solution
+
+Explanation:
+Correct answer: B
+B.  Confirm death and counsel the family
+You chose A. Start cardiopulmonary resuscitation
+Clinical Analysis
+Rigor mortis = confirmed irreversible death. CPR is futile and contraindicated.
+Rigor mortis (post-mortem muscle stiffening) begins 2-6 hours after death and represents biological death. It is one of the absolute contraindications to initiating CPR — others include dependent lividity, decomposition, and injuries incompatible with life.
+In a patient with rigor mortis: confirm death (no pulse, no breathing, fixed dilated pupils, rigor), document, notify the family with compassion, complete the death certificate, and follow institutional protocols. Police involvement only if circumstances are suspicious or unattended death requires legal investigation.
+Why the Other Options are Incorrect
+A.  Start cardiopulmonary resuscitation  (your answer)
+CPR is futile in established rigor.
+C.  Call the police and inform the incident
+Police involvement only if suspicious circumstances.
+D.  Give 40% dextrose solution
+Dextrose cannot reverse death.
+Educational Objective
+•
+Rigor mortis = absolute contraindication to CPR
+•
+Other signs: lividity, decomposition, devastating injury
+•
+Compassionate family communication is the next step
+
+--------------------------------------------------------------------------------
+
+QUESTION 36
+A 28 years old female patient presented with chronic diarrhea of two months duration. She has low grade fever, loss of appetite and weight loss. On physical exam chronically sick looking, BP=90/60 mmHg, PR=100bpm, RR=20bpm, T=36°C. Otherwise, there was no pertinent positive findings. Colonoscopic biopsy showed cobblestone appearance on macroscopic appearance, and non-caseating granuloma. What is the most likely diagnosis?
+
+Choices:
+A. Intestinal tuberculosis  (your answer)
+B. Crohn's disease [CORRECT ANSWER]
+C. Ulcerative colitis
+D. Celiac sprue
+
+Explanation:
+Correct answer: B
+B.  Crohn's disease
+You chose A. Intestinal tuberculosis
+Clinical Analysis
+Cobblestone mucosa + non-caseating granuloma = Crohn's disease. The granuloma type (non-caseating) separates it from TB.
+Cobblestone appearance results from deep longitudinal and transverse ulcers with intervening edematous mucosal islands. Non-caseating granulomas are present in ~50% of Crohn's biopsies and are highly characteristic — but they are also seen in sarcoidosis, brucellosis, etc. The clinical context (chronic GI illness) makes Crohn's the answer.
+Crohn's features: transmural, skip lesions, any GI site (mouth to anus), fistulas, strictures, perianal disease. UC: continuous mucosal disease starting at rectum, no granulomas, no skip lesions. Intestinal TB has caseating granulomas. Treatment for Crohn's: steroids for flares, then immunomodulators (azathioprine, methotrexate) or biologics (anti-TNF).
+Why the Other Options are Incorrect
+A.  Intestinal tuberculosis  (your answer)
+Intestinal TB has caseating granulomas, not non-caseating.
+C.  Ulcerative colitis
+UC: no granulomas, continuous involvement from rectum.
+D.  Celiac sprue
+Celiac: villous atrophy in proximal small bowel, no cobblestone or granulomas.
+Educational Objective
+•
+Crohn's: transmural, skip lesions, NON-caseating granulomas
+•
+UC: mucosal, continuous from rectum, NO granulomas
+•
+Intestinal TB: CASEATING granulomas, often ileocecal
+
+--------------------------------------------------------------------------------
+
+QUESTION 37
+A 38 years old female admitted to medical ward with assessment of ascites secondary to CLD and was put on furosemide 40 mg IV/daily, spironolactone 125mg/day and salt restriction. Physical exam: BP=100/70mmHg, PR=88bpm, RR=18bpm, T=37°C. On progressive assessment abdominal girth has increased. What will be your next best step?
+
+Choices:
+A. Increase the dose of both diuretics [CORRECT ANSWER]
+B. Large volume paracentesis
+C. Treating the underlying cause
+D. TIPS (transjugular intrahepatic portosystemic shunt)
+
+Explanation:
+Correct answer: A
+A.  Increase the dose of both diuretics
+Clinical Analysis
+Cirrhotic ascites not responding to mid-dose diuretics — step up to maximum doses before declaring refractory.
+Cirrhotic ascites is managed stepwise: salt restriction + furosemide + spironolactone (typical starting 40:100 ratio to maintain K+). Maximum: spironolactone 400 mg/day + furosemide 160 mg/day. This patient is at spironolactone 125 mg and furosemide 40 mg — far from max. Step up before declaring refractory.
+"Refractory ascites" = no response to maximum diuretics or recurrent intolerance to diuretics. Only then escalate to large-volume paracentesis (+ albumin replacement 6-8 g/L removed) or TIPS. Liver transplantation is the definitive cure.
+Why the Other Options are Incorrect
+B.  Large volume paracentesis
+LVP is for refractory ascites, not first failure to respond.
+C.  Treating the underlying cause
+Treating underlying liver disease is long-term; doesn't address current ascites.
+D.  TIPS (transjugular intrahepatic portosystemic shunt)
+TIPS is for refractory ascites after failed medical management.
+Educational Objective
+•
+Maximum doses: spironolactone 400 mg + furosemide 160 mg
+•
+Refractory ascites = failure at max doses or intolerance
+•
+LVP requires albumin replacement (6-8 g/L removed)
+
+--------------------------------------------------------------------------------
+
+QUESTION 38
+A 43 year old known chronic liver disease patient presents with increased abdominal distention and fever. Vital signs BP 100/60mmHg, PR 104bpm, weight 60kg (4kg increment since last visit). Fluid analysis shows WBC 700/mm3 (N=80%), no gram reactivity on Gram's stain and no growth on culture. Stool examination shows no ova of parasite. What is the next best step in the management?
+
+Choices:
+A. Admit and start ceftriaxone [CORRECT ANSWER]
+B. Escalate the diuretic dose
+C. Abdomino-pelvic ultrasound
+D. Reduce salt and protein intake
+
+Explanation:
+Correct answer: A
+A.  Admit and start ceftriaxone
+Clinical Analysis
+Ascitic fluid PMN >250 = SBP. Treat with ceftriaxone now; don't wait for culture (negative in 40-60% of cases).
+SBP diagnosis: ascitic PMN ≥250 cells/mm³, regardless of culture result. This patient has 700 × 0.8 = 560 PMN/mm³. Culture negativity is common because the bacterial inoculum is low — clinical and PMN criteria are sufficient to start empiric therapy.
+First-line: ceftriaxone 2 g IV daily × 5 days. Add IV albumin 1.5 g/kg day 1 and 1 g/kg day 3 — proven to reduce hepatorenal syndrome and mortality. Secondary prophylaxis (norfloxacin or ciprofloxacin daily) after first SBP episode prevents recurrence.
+Why the Other Options are Incorrect
+B.  Escalate the diuretic dose
+Diuretic escalation in active SBP risks renal injury and HRS.
+C.  Abdomino-pelvic ultrasound
+USS doesn't change SBP management.
+D.  Reduce salt and protein intake
+Protein restriction is outdated; doesn't treat infection.
+Educational Objective
+•
+SBP = ascitic PMN ≥250/mm³ (culture not required)
+•
+Treatment: ceftriaxone + albumin
+•
+Secondary prophylaxis after first episode
+
+--------------------------------------------------------------------------------
+
+QUESTION 39
+A 65 year old man presents with multiple waxing and waning lymph nodes on bilateral cervical, axillary and inguinal regions over the past two years. He has hepatosplenomegaly on physical assessment. Complete blood count shows WBC=100,000cells/mm3 (N=10%, L=90%), Hgb=9g/dl (MCV=90fL), and platelet=80,000/mm3. Peripheral morphology reveals multiple small mature lymphocytes with smudge cells. What is the most likely diagnosis?
+
+Choices:
+A. Chronic lymphocytic leukemia [CORRECT ANSWER]
+B. Castleman's syndrome
+C. Acute lymphocytic leukemia
+D. Persistent generalized lymphadenopathy
+
+Explanation:
+Correct answer: A
+A.  Chronic lymphocytic leukemia
+Clinical Analysis
+Elderly with diffuse lymphadenopathy, lymphocytosis, and smudge cells on smear = CLL.
+CLL is the most common adult leukemia in Western countries, with peak incidence after 60. Diagnostic CBC: lymphocytosis (often very high, >100,000), small mature-appearing lymphocytes, and the pathognomonic smudge cells (fragile CLL lymphocytes that rupture during smear preparation).
+Flow cytometry confirms: CD5+, CD19+, CD20+, CD23+. Staging (Rai or Binet) guides treatment. Asymptomatic early-stage disease is watched. Symptomatic or advanced disease: BTK inhibitors (ibrutinib), BCL-2 inhibitors (venetoclax), anti-CD20 (rituximab, obinutuzumab).
+Why the Other Options are Incorrect
+B.  Castleman's syndrome
+Castleman's: localized or multicentric lymph node hyperplasia; different histology.
+C.  Acute lymphocytic leukemia
+ALL: immature blasts, acute presentation, no smudge cells.
+D.  Persistent generalized lymphadenopathy
+PGL is an HIV-related descriptive term, not a diagnosis here.
+Educational Objective
+•
+CLL: elderly, lymphocytosis, smudge cells
+•
+Flow: CD5+, CD19+, CD20+, CD23+
+•
+Modern treatment: BTK inhibitors, BCL-2 inhibitors
+
+--------------------------------------------------------------------------------
+
+QUESTION 40
+A 25 year old known acute lymphoblastic leukemia is being managed for neutropenic fever with antibiotics and blood transfusion. He is having good urine output and renal function is within normal range. On the second unit of blood transfusion he developed sudden shortness of breath. Physical examination shows PR=124bpm, RR=28bpm, T=36.5°C, SaO2=89% with room air and diffuse crackles all over the chest. What is the next best measure you should take?
+
+Choices:
+A. Stop transfusion [CORRECT ANSWER]
+B. Start anticoagulation
+C. Start diuresis
+D. Continue same management
+
+Explanation:
+Correct answer: A
+A.  Stop transfusion
+Clinical Analysis
+Any suspected transfusion reaction — STOP THE TRANSFUSION FIRST. Investigate after.
+Sudden dyspnea, hypoxia, and bilateral crackles during transfusion = TRALI or TACO. Both demand immediate cessation. TRALI: non-cardiogenic pulmonary edema, no JVD, no improvement with diuretics, donor antibodies attack recipient neutrophils. TACO: cardiogenic overload, elevated JVD, improves with diuretics.
+After stopping: oxygen, IV access, sit up, notify blood bank, send unit and patient samples back for re-typing, document. Differentiate TRALI vs TACO by JVD/echo and BNP. TACO responds to diuretics; TRALI requires supportive care.
+Why the Other Options are Incorrect
+B.  Start anticoagulation
+Anticoagulation not indicated.
+C.  Start diuresis
+Diuresis is therapy for TACO — but only after stopping transfusion and confirming.
+D.  Continue same management
+Continuing is dangerous.
+Educational Objective
+•
+STOP transfusion is always the first step
+•
+TRALI: non-cardiogenic, no JVD, no diuretic response
+•
+TACO: cardio
+genic, elevated JVD, diuretic-responsive
+
+--------------------------------------------------------------------------------
+
+QUESTION 41
+A 28 year old postpartal lady has deep venous thrombosis and has been on warfarin 12.5mg/day since one month back. Leg swelling is subsiding. Her current INR is 2.5. What should be your next best measure?
+
+Choices:
+A. Continue same management [CORRECT ANSWER]
+B. Increase the warfarin dose to 15mg/day
+C. Shift to low molecular weight heparin
+D. Check her diet
+
+Explanation:
+Correct answer: A
+A.  Continue same management
+Clinical Analysis
+INR 2.5 = right in the therapeutic window (2.0-3.0). Don't fix what isn't broken.
+For DVT treatment, target INR is 2.0-3.0 (centered at 2.5). This patient is exactly at target with clinical improvement (leg swelling subsiding). Continue current dose; recheck INR weekly initially, then monthly once stable. Duration: minimum 3 months for provoked DVT (postpartum DVT is provoked).
+Postpartum allows warfarin (not teratogenic concern anymore). Warfarin transfers minimally into breast milk and is compatible with breastfeeding. LMWH was needed during pregnancy because warfarin is teratogenic in the first trimester.
+Why the Other Options are Incorrect
+B.  Increase the warfarin dose to 15mg/day
+Increasing dose at target INR pushes into bleeding zone.
+C.  Shift to low molecular weight heparin
+No reason to switch — warfarin working well postpartum.
+D.  Check her diet
+Diet check is for unstable INR, not in-target INR.
+Educational Objective
+•
+DVT/PE INR target: 2.0-3.0
+•
+Duration: 3 months for provoked DVT minimum
+•
+Postpartum: warfarin OK, compatible with breastfeeding
+
+--------------------------------------------------------------------------------
+
+QUESTION 42
+A 22 year old man presents with fever, headache, abdominal pain and arthralgia over the past 3 days. Vital signs were PR 90bpm and T=39.5°C. Other physical examination is unremarkable. He comes in with lab tests done outside showing WBC of 3200/mm3, Hgb 14g/dl, platelet 140,000/mm3, and Widal test moderately reactive. Stool for ova of parasite and blood film for hemoparasite are non-revealing. What is the next step?
+
+Choices:
+A. Reassurance
+B. Blood culture [CORRECT ANSWER]
+C. Abdominal ultrasound
+D. Repeat the lab tests
+
+Explanation:
+Correct answer: B
+B.  Blood culture
+Clinical Analysis
+Fever + leukopenia + suggestive Widal — confirm typhoid with blood culture. Widal is too unreliable to trust alone.
+Widal test is plagued by false positives (cross-reactivity, prior exposure in endemic areas) and false negatives (early disease, treated). "Moderately reactive" doesn't confirm typhoid. Blood culture is the gold standard, sensitivity ~90% in week 1, declining thereafter. Bone marrow culture has the highest sensitivity (~90% even after antibiotics).
+Start empiric antibiotics (ceftriaxone or azithromycin) after culture draws if clinical suspicion is high — don't wait. Typical features: stepwise fever, relative bradycardia, abdominal pain, leukopenia, rose spots (rare), hepatosplenomegaly.
+Why the Other Options are Incorrect
+A.  Reassurance
+Reassurance without diagnosis is wrong with persistent high fever.
+C.  Abdominal ultrasound
+USS doesn't diagnose typhoid.
+D.  Repeat the lab tests
+Repeat labs adds no information.
+Educational Objective
+•
+Widal: unreliable; blood culture is gold standard
+•
+Sensitivity: blood culture ~90% week 1, bone marrow ~90% always
+•
+Empiric therapy: ceftriaxone or azithromycin
+
+--------------------------------------------------------------------------------
+
+QUESTION 43
+A 45 year old man who lives on farming presents with rigidity of the extremities and the neck with difficulty of opening the mouth of 3 days duration. He also has frequent muscle spasm. Physical examination is remarkable for induced spasms. What could have prevented his problem?
+
+Choices:
+A. Prophylactic antibiotics
+B. Avoidance of animal dungs
+C. Active or passive vaccination [CORRECT ANSWER]
+D. Intake of balanced diet
+
+Explanation:
+Correct answer: C
+C.  Active or passive vaccination
+Clinical Analysis
+Tetanus — trismus, rigidity, induced spasms. Active immunization (tetanus toxoid) or passive (TIG at wound) is the only prevention.
+Tetanus is entirely vaccine-preventable. Active immunization: childhood DTP series + boosters every 10 years. Passive: tetanus immune globulin (TIG) at the time of a contaminated wound in incompletely-vaccinated individuals. C. tetani spores are everywhere in soil; you can't avoid exposure — you must be vaccinated.
+Once symptomatic, treat: wound debridement, metronidazole or penicillin, TIG to neutralize circulating toxin (cannot reverse bound toxin), benzodiazepines and supportive care for spasms, magnesium sulfate for autonomic instability. ICU care often required.
+Why the Other Options are Incorrect
+A.  Prophylactic antibiotics
+Antibiotics don't prevent tetanus (spores ubiquitous).
+B.  Avoidance of animal dungs
+Cannot avoid spores in soil — vaccination only effective prevention.
+D.  Intake of balanced diet
+Diet has no effect on tetanus.
+Educational Objective
+•
+Tetanus prevention: active (toxoid) or passive (TIG) immunization
+•
+Booster every 10 years
+•
+Treatment: debridement + metronidazole + TIG + benzodiazepines
+
+--------------------------------------------------------------------------------
+
+QUESTION 44
+A 34 year old lady presents with fever, headache, seizures and weakness of the left extremities of 1 week duration. Her T is 38°C, and has left uncrossed hemiparesis. Her labs show positive for HIV serology, multiple parietal and frontal lobe ring enhancing lesions with eccentric target sign on brain imaging. Her CD4 is 50cells/mm3. What is the recommended first line therapy?
+
+Choices:
+A. Sulfadiazine plus pyrimethamine [CORRECT ANSWER]
+B. Sulfadoxine plus trimethoprim
+C. Atovaquone plus doxycycline
+D. Amphotericin plus flucytosine
+
+Explanation:
+Correct answer: A
+A.  Sulfadiazine plus pyrimethamine
+Clinical Analysis
+Multiple ring-enhancing lesions in HIV with CD4 <100 → cerebral toxoplasmosis. First-line: sulfadiazine + pyrimethamine + leucovorin.
+CNS toxoplasmosis is the most common cause of focal CNS lesions in HIV with CD4 <100. Classic imaging: multiple ring-enhancing lesions, often basal ganglia and corticomedullary junction, with the "eccentric target sign." Workup: serum toxoplasma IgG (negative makes toxo unlikely but doesn't exclude). Empiric treatment trial — clinical and radiographic response within 2 weeks confirms diagnosis.
+Acute therapy: pyrimethamine 200 mg loading, then 50-75 mg/day + sulfadiazine 1-1.5 g QID + leucovorin (folinic acid) 10-25 mg/day for 6 weeks. Alternative: TMP-SMX. Then maintenance (secondary prophylaxis) until CD4 >200 for 6 months on ART.
+Why the Other Options are Incorrect
+B.  Sulfadoxine plus trimethoprim
+Sulfadoxine-pyrimethamine (Fansidar) is for malaria, not toxoplasmosis.
+C.  Atovaquone plus doxycycline
+Atovaquone is alternative for sulfa-allergic, but pyrimethamine + sulfadiazine first-line.
+D.  Amphotericin plus flucytosine
+Amphotericin + flucytosine is for cryptococcal meningitis.
+Educational Objective
+•
+CNS toxo: HIV + CD4 <100 + multiple ring-enhancing lesions
+•
+First-line: pyrimethamine + sulfadiazine + leucovorin
+•
+Alternative: TMP-SMX (cotrimoxazole)
+
+--------------------------------------------------------------------------------
+
+QUESTION 45
+A 40 years old known CKD patient presented with signs and symptoms of anemia. On investigation, CBC: WBC=10,400, Hgb=8.5g/dl. What is the next step in diagnosing the cause of anemia?
+
+Choices:
+A. Peripheral morphology [CORRECT ANSWER]
+B. Bone marrow aspiration
+C. Bone marrow biopsy
+D. Iron study  (your answer)
+
+Explanation:
+Correct answer: A
+A.  Peripheral morphology
+You chose D. Iron study
+Clinical Analysis
+Anemia workup starts with peripheral smear — it characterizes the morphology and tells you where to look next.
+Anemia of CKD is typically normocytic, normochromic from reduced erythropoietin. But CKD patients also have other anemia drivers: iron deficiency (frequent), B12/folate, hemolysis (TTP/HUS overlap), inflammation. Peripheral smear directs the workup: hypochromic-microcytic → iron studies; macrocytic → B12/folate; schistocytes → MAHA; hypersegmented PMNs → megaloblastic.
+Reticulocyte count adds — low retic in CKD anemia (EPO deficiency), high in hemolysis. Bone marrow studies are reserved for unexplained or pancytopenia cases. For CKD anemia: ESA (erythropoietin) ± IV iron once iron stores adequate (ferritin >100, TSAT >20%).
+Why the Other Options are Incorrect
+B.  Bone marrow aspiration
+Bone marrow aspirate reserved for unexplained or pancytopenia.
+C.  Bone marrow biopsy
+Same — bone marrow biopsy for unexplained cytopenias.
+D.  Iron study  (your answer)
+Iron study is one piece — peripheral smear directs whether iron study is indicated.
+Educational Objective
+•
+Anemia workup: CBC + retic + peripheral smear
+•
+CKD anemia: low EPO, normocytic, low retic
+•
+Treat with ESA + iron if iron deficient
+
+--------------------------------------------------------------------------------
+
+QUESTION 46
+A 45 year old lady is known to have Rheumatoid Arthritis for the last 10 years. She lost to follow up and has been taking diclofenac 100mg BID from the nearby pharmacy. She has multiple deformed joints. She comes in with lab tests done outside including WBC=10,000/mm3, Hgb=13mg/dl, Platelet=165,000/mm3, Creatinine=3mg/dl and Urea=130mg/dl. What is the next best step in the management?
+
+Choices:
+A. Add prednisolone  (your answer)
+B. Hold diclofenac [CORRECT ANSWER]
+C. Check urinalysis
+D. X-ray of the joints
+
+Explanation:
+Correct answer: B
+B.  Hold diclofenac
+You chose A. Add prednisolone
+Clinical Analysis
+Chronic NSAID + new AKI (Cr 3, Urea 130) — stop the NSAID immediately. Remove the cause before anything else.
+NSAIDs cause renal injury via multiple mechanisms: afferent arteriolar constriction (acute reversible AKI), interstitial nephritis, analgesic nephropathy (chronic), papillary necrosis. Prostaglandins normally vasodilate the afferent arteriole; NSAID blocks this, dropping GFR. In a patient with already-compromised perfusion (volume depletion, CHF, elderly), NSAID can precipitate frank AKI.
+Step 1: stop diclofenac. Step 2: assess severity — urinalysis (proteinuria, casts), reassess after withdrawal. Step 3: substitute analgesic (paracetamol; consider tramadol short-term). Step 4: address RA properly with DMARDs (methotrexate, hydroxychloroquine, biologics) under rheumatology supervision.
+Why the Other Options are Incorrect
+A.  Add prednisolone  (your answer)
+Prednisolone has its own complications and doesn't address NSAID toxicity.
+C.  Check urinalysis
+Urinalysis useful but stopping the drug is priority.
+D.  X-ray of the joints
+X-ray of joints is non-urgent compared with renal failure.
+Educational Objective
+•
+NSAID-induced AKI: stop the drug first
+•
+Mechanism: afferent arteriolar vasoconstriction
+•
+Long-term RA management: DMARDs not chronic NSAIDs
+
+--------------------------------------------------------------------------------
+
+QUESTION 47
+A 35 years old male patient who has been on treatment for mastoiditis presented with headache of 3 weeks duration, he also has high grade fever and right side body weakness of one week duration. P/E: BP=110/70mmHg, PR=110bpm, RR=20bpm, T=38.9°C, CNS=Right side spastic hemiparesis. What is the most likely diagnosis?
+
+Choices:
+A. Pyogenic meningitis  (your answer)
+B. Primary CNS lymphoma
+C. CNS toxoplasmosis
+D. Brain abscess [CORRECT ANSWER]
+
+Explanation:
+Correct answer: D
+D.  Brain abscess
+You chose A. Pyogenic meningitis
+Clinical Analysis
+Mastoiditis + fever + headache + focal deficit = otogenic brain abscess (usually temporal lobe or cerebellum).
+The classic triad of brain abscess: fever + headache + focal neurological deficit. Otogenic abscesses (from mastoid/middle ear) localize to temporal lobe or cerebellum. Direct extension through the inner table of mastoid or via emissary vein thrombophlebitis. Common organisms: streptococci, anaerobes (Bacteroides), staphylococci.
+Imaging: CT or MRI with contrast shows ring-enhancing lesion with edema. Treatment: surgical drainage (stereotactic aspiration or open) + prolonged IV antibiotics (typically ceftriaxone + metronidazole + vancomycin) for 6-8 weeks. Treat the source (mastoidectomy if needed).
+Why the Other Options are Incorrect
+A.  Pyogenic meningitis  (your answer)
+Meningitis: meningismus, no focal deficits typically.
+B.  Primary CNS lymphoma
+CNS lymphoma: HIV/immunocompromised, more chronic.
+C.  CNS toxoplasmosis
+Toxoplasmosis: HIV with CD4 <100; not stated here.
+Educational Objective
+•
+Brain abscess triad: fever + headache + focal deficit
+•
+Otogenic source → temporal lobe or cerebellum
+•
+Treatment: drainage + 6-8 weeks IV antibiotics
+
+--------------------------------------------------------------------------------
+
+QUESTION 48
+A 78 years old male patient presented with complaint of resting tremor, bradykinesia and rigidity of 6 months duration. He has also history of forgetfulness since a month. What is the most likely diagnosis?
+
+Choices:
+A. Parkinson's disease [CORRECT ANSWER]
+B. Alzheimer's disease
+C. Essential tremor
+D. Dementia
+
+Explanation:
+Correct answer: A
+A.  Parkinson's disease
+Clinical Analysis
+Resting tremor + bradykinesia + rigidity = Parkinson's. Cognitive changes can follow motor symptoms (Parkinson's disease dementia).
+Parkinson's diagnosis requires bradykinesia plus at least one of: resting tremor (4-6 Hz "pill-rolling"), rigidity (cogwheel), or postural instability. This patient has all three motor cardinal features. Forgetfulness appearing after motor symptoms is consistent with Parkinson's disease dementia (vs Lewy body dementia where cognitive changes precede or coincide with motor).
+Treatment: levodopa + carbidopa is the most effective symptomatic therapy. Dopamine agonists, MAO-B inhibitors, COMT inhibitors as adjuncts. Deep brain stimulation for advanced disease. Address comorbid depression, REM sleep behavior disorder, autonomic dysfunction.
+Why the Other Options are Incorrect
+B.  Alzheimer's disease
+Alzheimer's: cognitive decline first, no resting tremor.
+C.  Essential tremor
+Essential tremor: action/postural tremor, not resting; no rigidity/bradykinesia.
+D.  Dementia
+Dementia is a syndrome, not a specific diagnosis.
+Educational Objective
+•
+Parkinson's: bradykinesia + at least one of (tremor, rigidity, postural instability)
+•
+Dementia following motor symptoms = PDD; preceding = DLB
+•
+Levodopa-carbidopa: most effective therapy
+
+--------------------------------------------------------------------------------
+
+QUESTION 49
+A 68 years old female known hypertensive patient presented with left side body weakness of one day duration and loss of consciousness of six hours duration. On physical examination, BP=180/90mmHg, PR=80 beats/min, RR=25 breaths/min, T=36.5°C, GCS=6/15, and pupils bilaterally dilated and non-reactive to light. What is the best initial approach you could do?
+
+Choices:
+A. Reduce blood pressure
+B. Maintain airway [CORRECT ANSWER]
+C. CT-scan
+D. Start her on mannitol  (your answer)
+
+Explanation:
+Correct answer: B
+B.  Maintain airway
+You chose D. Start her on mannitol
+Clinical Analysis
+Airway always first. GCS 6/15 = patient cannot protect airway. Intubate before anything else.
+GCS ≤8 is a class indication for endotracheal intubation — protective reflexes are lost and aspiration risk is high. Before imaging, before lowering BP, before mannitol — secure the airway. Head of bed 30°, jaw thrust if needed, oropharyngeal airway, then intubation.
+Bilaterally fixed dilated pupils suggest brainstem herniation — emergent CT to characterize hemorrhagic vs ischemic stroke, then targeted management: mannitol or hypertonic saline for herniation, BP management (avoid aggressive lowering in ischemic stroke; target SBP <140 in ICH), neurosurgery consult.
+Why the Other Options are Incorrect
+A.  Reduce blood pressure
+BP reduction before airway is wrong order; also depends on stroke type.
+C.  CT-scan
+CT comes after airway.
+D.  Start her on mannitol  (your answer)
+Mannitol after airway.
+Educational Objective
+•
+GCS ≤8: intubate (airway not protected)
+•
+Fixed dilated pupils → herniation
+•
+CT before specific therapy in stroke
+
+--------------------------------------------------------------------------------
+
+QUESTION 50
+A 29 years old female diagnosed to have anti-phospholipid antibody syndrome was on warfarin and ASA. Currently she is planning to conceive. What is the appropriate management?
+
+Choices:
+A. Discontinue warfarin and continue ASA alone
+B. Discontinue warfarin and continue with Heparin and ASA [CORRECT ANSWER]
+C. Discontinue medication and resume after delivery
+D. Discontinue ASA and continue with warfarin and heparin
+
+Explanation:
+Correct answer: B
+B.  Discontinue warfarin and continue with Heparin and ASA
+Clinical Analysis
+APS + planning pregnancy: switch warfarin to heparin (LMWH), continue low-dose aspirin. Warfarin is teratogenic.
+Warfarin crosses the placenta and causes warfarin embryopathy (weeks 6-9) plus fetal hemorrhage. LMWH and unfractionated heparin do not cross the placenta — they're the anticoagulants of pregnancy. For APS with prior thrombosis: therapeutic LMWH + low-dose aspirin throughout pregnancy. For APS with recurrent pregnancy loss without thrombosis: prophylactic LMWH + aspirin.
+Resume warfarin postpartum (compatible with breastfeeding). Aspirin reduces placental thrombosis and preeclampsia risk. Maintain anti-Xa levels in target range with LMWH. Plan delivery: convert LMWH to UFH around 36 weeks for shorter half-life, or stop 24h before induction.
+Why the Other Options are Incorrect
+A.  Discontinue warfarin and continue ASA alone
+ASA alone insufficient for APS with thrombosis history.
+C.  Discontinue medication and resume after delivery
+Stopping all anticoagulation in APS = recurrent thrombosis risk.
+D.  Discontinue ASA and continue with warfarin and heparin
+Warfarin teratogenic; cannot use in pregnancy.
+Educational Objective
+•
+Pregnancy + APS: LMWH + aspirin throughout
+•
+Warfarin: teratogenic (6-9 weeks) + fetal hemorrhage
+•
+Postpartum: switch back to warfarin
+
+--------------------------------------------------------------------------------
+
+QUESTION 51
+A 42 year old HIV patient whose baseline CD4 count and treatment history are not known presents with progressive cough and shortness of breath over the last two weeks. He is in respiratory distress with PR=108bpm, RR=36bpm, T=36.5°C and SaO2=75%. Chest is clear and heart sounds normally heard. Chest x-ray and Doppler vascular ultrasound of the lower limbs are normal. What is the next best investigation?
+
+Choices:
+A. High resolution chest CT
+B. D-dimer
+C. CD4 count  (your answer)
+D. Bronchoscopic lavage [CORRECT ANSWER]
+
+Explanation:
+Correct answer: D
+D.  Bronchoscopic lavage
+You chose C. CD4 count
+Clinical Analysis
+HIV + severe hypoxia + normal CXR = PJP until proven otherwise. Confirm with bronchoalveolar lavage.
+Pneumocystis jirovecii pneumonia (PJP) classically presents with severe hypoxia disproportionate to CXR findings. Early CXR may be normal; HRCT shows ground-glass opacities. Definitive diagnosis: BAL with silver stain (GMS), DFA, or PCR identifying P. jirovecii.
+Start empiric TMP-SMX immediately while obtaining BAL — do not delay treatment for diagnostics in a hypoxic patient. Severe PJP (PaO2 <70 or A-a gradient >35): add corticosteroids (prednisolone 40 mg BID with taper) — reduces mortality.
+Why the Other Options are Incorrect
+A.  High resolution chest CT
+HRCT supportive but BAL is definitive.
+B.  D-dimer
+D-dimer for PE (already less likely with normal Doppler).
+C.  CD4 count  (your answer)
+CD4 helps risk-stratify but doesn't diagnose PJP.
+Educational Objective
+•
+PJP: severe hypoxia + normal/minimal CXR
+•
+BAL gold standard for diagnosis
+•
+Empiric TMP-SMX + steroids if PaO2 <70
+
+--------------------------------------------------------------------------------
+
+QUESTION 52
+A 40 year old known asthmatic patient has been on Beclomethasone inhaler 200 microg BID and salbutamol as needed. She has cough almost every day of the week and reports use of salbutamol for more than 3 nights per week. Physical examination is remarkable for scattered wheezes. What is the next best approach?
+
+Choices:
+A. Increase beclomethasone to 400microg BID
+B. Hold beclomethasone and start formoterol/budesonide
+C. Check inhaler technique [CORRECT ANSWER]
+D. See chest x-ray  (your answer)
+
+Explanation:
+Correct answer: C
+C.  Check inhaler technique
+You chose D. See chest x-ray
+Clinical Analysis
+Before escalating asthma therapy — check inhaler technique. Up to 70-80% of patients use inhalers incorrectly.
+Apparent asthma treatment failure most often comes from poor inhaler technique, not insufficient medication. Common errors: not shaking the MDI, wrong inhalation rate, no breath-hold, no spacer. Demonstration and observed return demonstration takes 5 minutes and frequently fixes "uncontrolled" asthma without any change in regimen.
+Also assess adherence, trigger exposure (cigarette smoke, dust mites, occupational), and comorbidities (allergic rhinitis, GERD, OSA). Only after addressing technique and adherence — if still uncontrolled — step up: increase ICS dose or add LABA (formoterol/budesonide).
+Why the Other Options are Incorrect
+A.  Increase beclomethasone to 400microg BID
+Increasing dose without checking technique is premature.
+B.  Hold beclomethasone and start formoterol/budesonide
+Adding LABA appropriate eventually, but technique check first.
+D.  See chest x-ray  (your answer)
+CXR rarely useful in stable asthma.
+Educational Objective
+•
+Apparent asthma failure → check technique, adherence, triggers first
+•
+Inhaler technique errors common in 70-80% of patients
+•
+Step up only after addressing modifiable factors
+
+--------------------------------------------------------------------------------
+
+QUESTION 53
+A 40 year old known asthmatic patient has been on Beclomethasone inhaler 200 microg BID and salbutamol as needed. She has cough almost every day of the week and reports use of salbutamol for more than 3 nights per week. Physical examination is remarkable for scattered wheezes. What is the next best approach?
+
+Choices:
+A. Increase beclomethasone to 400microg BID
+B. Hold beclomethasone and start formoterol/budesonide
+C. Check inhaler technique [CORRECT ANSWER]
+D. See chest x-ray  (your answer)
+
+Explanation:
+Correct answer: C
+C.  Check inhaler technique
+You chose D. See chest x-ray
+Clinical Analysis
+Before escalating asthma therapy — check inhaler technique. Up to 70-80% of patients use inhalers incorrectly.
+Apparent asthma treatment failure most often comes from poor inhaler technique, not insufficient medication. Common errors: not shaking the MDI, wrong inhalation rate, no breath-hold, no spacer. Demonstration and observed return demonstration takes 5 minutes and frequently fixes "uncontrolled" asthma without any change in regimen.
+Also assess adherence, trigger exposure (cigarette smoke, dust mites, occupational), and comorbidities (allergic rhinitis, GERD, OSA). Only after addressing technique and adherence — if still uncontrolled — step up: increase ICS dose or add LABA (formoterol/budesonide).
+Why the Other Options are Incorrect
+A.  Increase beclomethasone to 400microg BID
+Increasing dose without checking technique is premature.
+B.  Hold beclomethasone and start formoterol/budesonide
+Adding LABA appropriate eventually, but technique check first.
+D.  See chest x-ray  (your answer)
+CXR rarely useful in stable asthma.
+Educational Objective
+•
+Apparent asthma failure → check technique, adherence, triggers first
+•
+Inhaler technique errors common in 70-80% of patients
+•
+Step up only after addressing modifiable factors
+
+--------------------------------------------------------------------------------
+
+QUESTION 54
+A 23 years old male sustained head injury during road traffic accident. A clot was removed from the left temporal lobe region leading to partial dysfunction of the corresponding area. What characteristic visual field defect is likely to occur?
+
+Choices:
+A. Right upper temporal [CORRECT ANSWER]
+B. Right lower temporal
+C. Right upper nasal
+D. Right lower nasal
+
+Explanation:
+Correct answer: A
+A.  Right upper temporal
+Clinical Analysis
+Temporal lobe lesion damages Meyer's loop → "pie in the sky" defect — contralateral superior quadrantanopia.
+The optic radiation splits in the white matter: superior fibers (carrying inferior visual field) go through the parietal lobe; inferior fibers (carrying SUPERIOR visual field) loop forward into the temporal lobe — Meyer's loop. Damage to Meyer's loop produces a contralateral SUPERIOR (upper) quadrantanopia — the classic "pie in the sky" defect.
+Left temporal lobe damage → right upper temporal quadrant visual field loss. Parietal lobe lesions cause the opposite: "pie on the floor" (inferior quadrantanopia). Complete optic radiation lesion → contralateral homonymous hemianopia.
+Why the Other Options are Incorrect
+B.  Right lower temporal
+Right lower temporal = parietal lobe lesion.
+C.  Right upper nasal
+Nasal field defects are from temporal retinal damage (rare from cortical lesions).
+D.  Right lower nasal
+Same — nasal field defects are not characteristic of temporal lobe lesions.
+Educational Objective
+•
+Temporal lobe (Meyer's loop) → contralateral SUPERIOR quadrantanopia ("pie in the sky")
+•
+Parietal lobe → contralateral INFERIOR quadrantanopia ("pie on the floor")
+•
+Complete optic radiation → contralateral homonymous hemianopia
+
+--------------------------------------------------------------------------------
+
+QUESTION 55
+A mother brought a 3 years old male child claiming that there is whitening at the center of the darker part of her child's right eye. What is the most important diagnosis you would consider?
+
+Choices:
+A. Congenital cataract  (your answer)
+B. Retinal detachment
+C. Retinoblastoma [CORRECT ANSWER]
+D. Toxocariasis
+
+Explanation:
+Correct answer: C
+C.  Retinoblastoma
+You chose A. Congenital cataract
+Clinical Analysis
+Leukocoria in a child = retinoblastoma until proven otherwise. Sight- and life-threatening; refer urgently.
+Retinoblastoma is the most common primary intraocular malignancy of childhood, peak age 2-3 years. Caused by biallelic loss of RB1 (40% hereditary, 60% sporadic). Hereditary cases are bilateral and earlier in onset. Untreated, can spread along the optic nerve to the CNS or metastasize.
+Leukocoria (white pupillary reflex) is the most common presenting sign; strabismus is second. Workup: dilated fundus exam under anesthesia, MRI orbit/brain, genetic testing. Treatment: chemoreduction + focal therapy (laser, cryotherapy), enucleation for advanced, radiation in select cases. Hereditary patients need lifelong screening for secondary malignancies.
+Why the Other Options are Incorrect
+A.  Congenital cataract  (your answer)
+Congenital cataract also causes leukocoria but is benign and treatable; rule out retinoblastoma first.
+B.  Retinal detachment
+Retinal detachment causes leukocoria but retinoblastoma is the urgent diagnosis.
+D.  Toxocariasis
+Toxocariasis causes posterior segment inflammation; leukocoria possible but retinoblastoma first.
+Educational Objective
+•
+Leukocoria + child = retinoblastoma until ruled out
+•
+RB1 gene; bilateral = hereditary, earlier onset
+•
+Treatment: chemoreduction + focal therapy ± enucleation
+
+--------------------------------------------------------------------------------
+
+QUESTION 56
+A 55 years old diabetic patient presented with dropping of the right upper lid. On examination the pupil is dilated and fixed, the eye is rotated downward and temporal. What is the most likely cause of the patient's condition?
+
+Choices:
+A. Abducens nerve palsy  (your answer)
+B. Facial nerve palsy
+C. Oculomotor nerve palsy [CORRECT ANSWER]
+D. Trochlear nerve palsy
+
+Explanation:
+Correct answer: C
+C.  Oculomotor nerve palsy
+You chose A. Abducens nerve palsy
+Clinical Analysis
+Ptosis + dilated fixed pupil + "down and out" eye = CN III palsy. With pupil involvement, rule out compressive aneurysm urgently.
+CN III supplies levator palpebrae (ptosis), pupillary constrictor (pupil dilation), and four of six extraocular muscles (SR, IR, MR, IO). Loss of CN III: unopposed LR (CN VI) pulls eye OUT; unopposed SO (CN IV) depresses and intorts the eye → "down and out" position.
+Pupillary fibers run on the OUTER surface of CN III — most vulnerable to external compression (PCom aneurysm, uncal herniation). Pupil INVOLVEMENT = compressive cause until proven otherwise → urgent CT/MR angiography. Pupil SPARING in diabetic ischemic CN III palsy (ischemia hits the inner vasa nervorum first).
+Why the Other Options are Incorrect
+A.  Abducens nerve palsy  (your answer)
+CN VI palsy: medial deviation only.
+B.  Facial nerve palsy
+CN VII: facial droop, not eye position.
+D.  Trochlear nerve palsy
+CN IV: pure vertical diplopia on downgaze; no ptosis, no pupil change.
+Educational Objective
+•
+CN III palsy: ptosis + mydriasis + "down and out"
+•
+Pupil-involving CN III = compressive (aneurysm) — emergency
+•
+Pupil-sparing CN III = ischemic (diabetic, hypertensive)
+
+--------------------------------------------------------------------------------
+
+QUESTION 57
+A 9 months old infant came to immunization clinic after he lost to follow up. He took vaccination up to the 10th week. Currently he is growing well and stable. What vaccine are you going to give him?
+
+Choices:
+A. Measles today and Penta3, PCV3, OPV3 after 4 weeks.  (your answer)
+B. Penta3, PCV3, OPV3 with measles today. [CORRECT ANSWER]
+C. Start the whole vaccine schedule as a new.
+D. Only measles vaccine is enough.
+
+Explanation:
+Correct answer: B
+B.  Penta3, PCV3, OPV3 with measles today.
+You chose A. Measles today and Penta3, PCV3, OPV3 after 4 weeks.
+Clinical Analysis
+Never restart a vaccine series. Catch up overdue doses simultaneously at the next visit.
+Ethiopian EPI: BCG + OPV0 at birth → Penta1/PCV1/OPV1 at 6 weeks → Penta2/PCV2/OPV2/Rota2 at 10 weeks → Penta3/PCV3/OPV3/Rota3 at 14 weeks → Measles at 9 months. This infant has had through week 10 and is now 9 months old. Owed: Penta3 + PCV3 + OPV3 (the 14-week doses) AND measles (the 9-month dose).
+WHO catch-up principle: count all valid doses, never restart, give all overdue vaccines simultaneously at separate sites (no live-vaccine spacing issues with these). Document, then schedule next due dose.
+Why the Other Options are Incorrect
+A.  Measles today and Penta3, PCV3, OPV3 after 4 weeks.  (your answer)
+Splitting visits is unnecessary; both can be given today.
+C.  Start the whole vaccine schedule as a new.
+Never restart from scratch.
+D.  Only measles vaccine is enough.
+Measles alone misses the still-owed Penta3/PCV3/OPV3.
+Educational Objective
+•
+Never restart a vaccine series
+•
+Give overdue vaccines simultaneously
+•
+Multiple injections at separate sites are safe
+
+--------------------------------------------------------------------------------
+
+QUESTION 58
+An apparently healthy 10 years old child presented with difficulty of breathing and cough of 2 weeks duration. He also has bilateral leg swelling for 5 days. With this, he has high grade fever, chest pain and orthopnea of 2 pillows. On physical examination, he has PR of 180 bpm, RR of 50 bpm, temperature of 38.9°C. He is in respiratory distress and has bilateral posterior lower third crepitation. The precordium is quiet with barely heard heart sounds and gallop rhythm but no murmur heard. His BMI for age is below negative 3 Z score. Chest X-ray showed cardiomegaly. What is the most likely diagnosis?
+
+Choices:
+A. Congestive heart failure secondary to rheumatic heart disease.  (your answer)
+B. Congestive heart failure secondary to myocarditis.
+C. Congestive heart failure secondary to pericarditis [CORRECT ANSWER]
+D. Congestive heart failure secondary to anemia
+
+Explanation:
+Correct answer: C
+C.  Congestive heart failure secondary to pericarditis
+You chose A. Congestive heart failure secondary to rheumatic heart disease.
+Clinical Analysis
+Fever, chest pain, orthopnoea, a QUIET precordium with barely audible heart sounds and a large heart on X-ray in a severely malnourished child = pericarditis with a pericardial effusion (TB or purulent pericarditis are the usual causes in Ethiopia).
+Fluid around the heart muffles the heart sounds and makes the apex impalpable (quiet precordium), while the chest X-ray shows a large "water-bottle" heart shadow. Fever and chest pain point to an inflammatory or infective cause. In a child with severe malnutrition, TB pericarditis and purulent (Staph aureus) pericarditis are the main concerns. Echocardiography confirms the effusion and guides pericardiocentesis.
+Myocarditis also causes cardiomegaly and a gallop, but the precordium is usually hyperdynamic or normal and heart sounds are not "barely heard". RHD would give a murmur. Anaemia gives a hyperdynamic circulation and a flow murmur.
+Answer update: The original exam key was B (myocarditis). The same question in 2020 Part 2 is now keyed the same way.
+Why the Other Options are Incorrect
+A.  Congestive heart failure secondary to rheumatic heart disease.  (your answer)
+RHD failure would give a murmur, and none is heard.
+B.  Congestive heart failure secondary to myocarditis.
+Myocarditis causes a gallop and cardiomegaly, but not a quiet precordium with barely audible heart sounds.
+D.  Congestive heart failure secondary to anemia
+Anaemic failure gives a hyperdynamic precordium and flow murmur, not muffled sounds.
+Educational Objective
+•
+Muffled heart sounds + quiet precordium + big heart = pericardial effusion
+•
+Look for pulsus paradoxus, raised JVP, hepatomegaly (tamponade)
+•
+In malnourished Ethiopian children: TB and purulent pericarditis
+
+--------------------------------------------------------------------------------
+
+QUESTION 59
+A 3 months old infant has frequent constipation but no vomiting or abdominal pain. He has weak cry and is less active. He is the best of all well behaved babies that the mother had in her life. Objective evaluation showed PR-70bpm, RR-30 bpm and T-35.3°C. He doesn't show social smile, has umbilical hernia and wide anterior fontanel. Otherwise he has no other remarkable findings. What is the most likely diagnosis?
+
+Choices:
+A. Congenital Aganglionic Megacolon  (your answer)
+B. Congenital hypothyroidism [CORRECT ANSWER]
+C. Down's syndrome
+D. Congenital adrenal hyperplasia
+
+Explanation:
+Correct answer: B
+B.  Congenital hypothyroidism
+You chose A. Congenital Aganglionic Megacolon
+Clinical Analysis
+Hypotonic, hypothermic, bradycardic infant with constipation, umbilical hernia, and wide fontanel = congenital hypothyroidism.
+Congenital hypothyroidism is the most common preventable cause of intellectual disability. Classic features: prolonged jaundice, hypotonia, weak cry, lethargy ("good baby"), poor feeding, constipation, hypothermia, bradycardia, macroglossia, umbilical hernia, wide anterior fontanel, delayed bone age.
+Most countries do newborn screening for TSH at 48-72 hours. Treatment: levothyroxine 10-15 µg/kg/day, starting within 2 weeks for normal neurodevelopment. Monitor TSH and free T4; adjust dose with growth.
+Why the Other Options are Incorrect
+A.  Congenital Aganglionic Megacolon  (your answer)
+Hirschsprung: severe constipation from birth, distension, possible obstruction, but no hypothermia/bradycardia.
+C.  Down's syndrome
+Down syndrome: dysmorphic features (epicanthal folds, single palmar crease).
+D.  Congenital adrenal hyperplasia
+CAH: salt wasting crisis (vomiting, hyperkalemia, hyponatremia, shock); not constipation.
+Educational Objective
+•
+Congenital hypothyroidism: most common preventable ID
+•
+Triad to remember: umbilical hernia + wide fontanel + constipation
+•
+Treat within 2 weeks for normal cognition
+
+--------------------------------------------------------------------------------
+
+QUESTION 60
+A 7 months old normally growing infant had bloody diarrhea of 2 days associated with vomiting of ingested matter and intermittent high pitched cry but no failure to suck or fever. On evaluation you noticed palpable mass over the right upper abdomen and has PR of 155b/min, RR of 48b/min and temperature of 37.8°C with capillary refill of 2 seconds. What is the immediate appropriate fluid management for this child?
+
+Choices:
+A. Giving 600ml of ORS over 4hrs  (your answer)
+B. Giving 800ml of NS/RL over 6hrs
+C. Giving 600ml of NS/RL over 4hrs [CORRECT ANSWER]
+
+Explanation:
+Correct answer: C
+C.  Giving 600ml of NS/RL over 4hrs
+You chose A. Giving 600ml of ORS over 4hrs
+Clinical Analysis
+Intussusception with some dehydration (no shock): IV NS/RL ~85 mL/kg over 4 hours while preparing for definitive management.
+Classic intussusception: 7-month-old with currant jelly stool, intermittent high-pitched cry (colicky episodes), palpable RUQ "sausage mass," vomiting. This child needs surgical/radiologic intervention soon (pneumatic or hydrostatic enema reduction; surgery if reduction fails or perforation).
+Pre-procedure fluid resuscitation matters: assume some dehydration even without overt shock. IV access, isotonic fluids (NS or RL), 600 mL over 4 hours for a ~7 kg infant approximates 85 mL/kg over 4 hours. NPO. Surgical consult. Diagnostic + therapeutic air enema.
+Why the Other Options are Incorrect
+A.  Giving 600ml of ORS over 4hrs  (your answer)
+ORS not ideal pre-procedure (NPO needed).
+B.  Giving 800ml of NS/RL over 6hrs
+
+--------------------------------------------------------------------------------
+
+QUESTION 61
+hours too slow for moderate dehydration before intervention.
+D.  Giving 50-100ml of ORS per each loss
+Per-loss ORS replacement is for mild diarrhea, not intussusception.
+Educational Objective
+•
+Intussusception: currant jelly + colic + sausage mass
+•
+Pre-procedure: IV fluids, NPO, surgical consult
+•
+Air enema both diagnostic and therapeutic
+
+61, A mother brought her healthy male child for a well-baby examination. He is able to run, make a tower of 4 cubes, has 6 words in his vocabulary and can remove his own clothes. What will be the child's age?
+
+Choices:
+A. 15 months  (your answer)
+B. 18 months [CORRECT ANSWER]
+
+Explanation:
+Correct answer: B
+B.  18 months
+You chose A. 15 months
+Clinical Analysis
+Running + tower of 4 + ~6 words + undresses self ≈ 18 months.
+Quick milestone landmarks: 12 months walks alone; 15 months walks well, 2-cube tower, 3-5 words; 18 months RUNS (often falls), tower of 4 cubes, ~10-25 words (≥6), undresses with help; 24 months runs well, tower of 6, 2-word phrases, 50+ words; 36 months tricycle, tower of 9, 3-word sentences.
+This child's profile best matches 18 months. The 6 words is on the low side of normal at this age but within range; the rest of milestones converge clearly on 18 months.
+Why the Other Options are Incorrect
+A.  15 months  (your answer)
+
+--------------------------------------------------------------------------------
+
+QUESTION 62
+months: walking but not running, only 3-5 words.
+C.  30 months
+30 months: tower of 8, 3-word sentences.
+D.  36 months
+36 months: tricycle, sentences, much more advanced.
+Educational Objective
+•
+18 months: runs, tower of 4, ~10 words, undresses
+•
+24 months: 2-word phrases, tower of 6, jumps
+•
+Red flag at 18 months: no first words → audiology + developmental eval
+
+62, A 9 month old infant presented with bloody diarrhea of 1 day duration that contains mucus. He has associated intermittent irritability that comes every 30 minutes but he plays normally in between. He had 5-6 episodes of vomiting of ingested matter. Results of which of the following investigation will most likely be diagnostic?
+
+Choices:
+A. Stool microscopy  (your answer)
+B. Stool culture
+C. Abdominal X-ray
+D. Abdominal ultrasound [CORRECT ANSWER]
+
+Explanation:
+Correct answer: D
+D.  Abdominal ultrasound
+You chose A. Stool microscopy
+Clinical Analysis
+Episodic irritability with normal intervals + currant jelly stool + vomiting = intussusception. Confirm with abdominal USS (target/doughnut sign).
+Intussusception's episodic colic with normal play between episodes is the most distinctive feature — the intussusceptum contracts intermittently. Ultrasound is the gold standard imaging: sensitivity and specificity both >95%. Look for the "target" or "doughnut" sign on cross-section, "pseudokidney" on longitudinal view.
+Air enema (or hydrostatic) is both diagnostic and therapeutic in uncomplicated cases — success rate 80-90%. Surgical reduction reserved for failed enema, perforation, peritonitis, or shocky patients. Recurrence rate ~10%.
+Why the Other Options are Incorrect
+A.  Stool microscopy  (your answer)
+Stool microscopy won't diagnose intussusception.
+B.  Stool culture
+Stool culture is for infectious diarrhea, not intussusception.
+C.  Abdominal X-ray
+AXR may show soft tissue mass or absent RLQ gas — suggestive but USS is the gold standard.
+Educational Objective
+•
+USS for intussusception: target/doughnut sign
+•
+Air enema: diagnostic and therapeutic (>80% success)
+•
+Failed enema or peritonitis → surgery
+
+--------------------------------------------------------------------------------
+
+QUESTION 63
+A 4 years old girl is brought to your clinic because her parents have noticed that she had been less active and fatigued for the past three weeks. She had history of intermittent, low-grade fever. She had difficulty to get out of bed in the morning and she was not playing outside with her older brother. Physical examination revealed BP 98/60 mmHg, PR 125 bpm, RR 28 bpm, T 38.4°C. She has pallor, truncal bruising and diffuse lymphadenopathy. The reminder of the examination is unremarkable. What is the most likely diagnosis?
+
+Choices:
+A. Mononucleosis  (your answer)
+B. Typhoid fever
+C. Leukemia [CORRECT ANSWER]
+D. Juvenile rheumatoid arthritis
+
+Explanation:
+Correct answer: C
+C.  Leukemia
+You chose A. Mononucleosis
+Clinical Analysis
+Pallor + truncal bruising + lymphadenopathy + fatigue in a child = leukemia until proven otherwise.
+ALL is the most common childhood cancer, peak age 2-6. Bone marrow infiltration by blasts: anemia (pallor, fatigue, tachycardia), thrombocytopenia (truncal bruises with minimal trauma — a red flag), neutropenia (recurrent infections, fever). Lymphadenopathy and hepatosplenomegaly from leukemic infiltration.
+Diagnostic workup: CBC with peripheral smear (lymphoblasts), bone marrow aspirate/biopsy (>20% blasts), immunophenotyping (B-ALL vs T-ALL), cytogenetics, CNS evaluation (LP). Treatment: induction → consolidation → maintenance (2-3 years total). Cure rates >85% in pediatric ALL.
+Why the Other Options are Incorrect
+A.  Mononucleosis  (your answer)
+Mononucleosis: pharyngitis + lymphadenopathy + hepatosplenomegaly, but no bruising or significant pallor.
+B.  Typhoid fever
+Typhoid: GI symptoms, rose spots, leukopenia — different pattern.
+D.  Juvenile rheumatoid arthritis
+JRA: joint involvement dominates.
+Educational Objective
+•
+Childhood ALL triad: pallor + bruising + lymphadenopathy
+•
+Bone marrow >20% blasts = diagnostic
+•
+Cure rates >85% in pediatric ALL
+
+--------------------------------------------------------------------------------
+
+QUESTION 64
+A 2 years old female child presented with cough of 2 weeks duration associated with post-tussive vomiting. While examining, you noticed her having repetitive cough with her chin and chest held forward, tongue protruding maximally, eyes bulging and watering, until the coughing ceases. On physical examination, you found BP-100/60 mmHg, RR-26 bpm, PR-110 bpm and T-37.1°C. What would you expect in the CBC of this patient?
+
+Choices:
+A. Leukopenia with neutrophil predominant  (your answer)
+B. Leukopenia with lymphocyte predominant
+C. Leukocytosis with neutrophil predominant
+D. Leukocytosis with lymphocyte predominant [CORRECT ANSWER]
+
+Explanation:
+Correct answer: D
+D.  Leukocytosis with lymphocyte predominant
+You chose A. Leukopenia with neutrophil predominant
+Clinical Analysis
+Pertussis classically gives leukocytosis with absolute lymphocytosis. WBC can climb to 50,000-100,000.
+Bordetella pertussis toxin blocks lymphocyte egress from the bloodstream, producing dramatic lymphocytosis. The clinical paroxysm — chin and chest forward, tongue out, eyes bulging, watering, followed by the inspiratory "whoop" and often post-tussive vomiting — is so distinctive that pertussis is diagnosed clinically. Confirm with PCR or culture from nasopharyngeal swab.
+Treatment: macrolide (azithromycin) — reduces transmission and shortens infectious period but doesn't change clinical course much once paroxysms are established. Treat household contacts prophylactically. Best prevention: DTaP vaccination.
+Why the Other Options are Incorrect
+A.  Leukopenia with neutrophil predominant  (your answer)
+Neutrophilic leukopenia: viral or overwhelming sepsis.
+B.  Leukopenia with lymphocyte predominant
+Lymphocytic leukopenia: HIV, severe sepsis.
+C.  Leukocytosis with neutrophil predominant
+Neutrophilic leukocytosis: typical bacterial infections (Strep pneumoniae).
+Educational Objective
+•
+Pertussis CBC: lymphocyte-predominant leukocytosis
+•
+WBC can reach 50,000-100,000 in severe cases
+•
+Treat with macrolide; prophylax household contacts
+
+--------------------------------------------------------------------------------
+
+QUESTION 65
+A ten years old male child has progressively worsening type of headache with myalgia, arthralgia and vomiting of 3 days duration. Upon evaluation he has temperature of 39°C, PR of 92b/min and mild hepatosplenomegaly. Otherwise, there is no positive finding in other systems. Blood film was done 4 times and it was negative and urinalysis is non-revealing. What is the next most appropriate diagnostic test?
+
+Choices:
+A. Blood culture [CORRECT ANSWER]
+B. RK-39
+C. Widal test
+D. Abdominal ultrasound
+
+Explanation:
+Correct answer: A
+A.  Blood culture
+Clinical Analysis
+Fever + hepatosplenomegaly + malaria smear negative ×4 — culture the blood. Typhoid is the leading differential.
+When malaria is excluded by repeated negative smears in a febrile child with hepatosplenomegaly, typhoid fever (Salmonella typhi) climbs to the top of the list. Blood culture is the gold standard, with highest yield in the first week. Bone marrow culture has even higher sensitivity even after antibiotics started.
+Start empiric therapy (ceftriaxone or azithromycin) after cultures drawn — don't wait for results in a sick child. Visceral leishmaniasis (kala-azar) is also a consideration in endemic areas — but more subacute course (weeks-months); RK-39 useful then.
+Why the Other Options are Incorrect
+B.  RK-39
+RK-39 for VL; clinical picture here is more acute.
+C.  Widal test
+Widal unreliable; blood culture preferred.
+D.  Abdominal ultrasound
+USS not specifically diagnostic.
+Educational Objective
+•
+Fever + HSM + negative malaria smear → blood culture for typhoid
+•
+Bone marrow culture: highest sensitivity, even after antibiotics
+•
+RK-39 for visceral leishmaniasis (subacute presentation)
+
+--------------------------------------------------------------------------------
+
+QUESTION 66
+A 6 weeks old infant who was born to an RVI positive mother came for routine follow up to the PMTCT clinic. His mother was on HAART for the past two years with viral load of 500 copies. He is on exclusive breast feeding, growing normally with normal vital sign and systemic evaluation. What is the most appropriate next step?
+
+Choices:
+A. Start vaccination but don't give the live attenuated vaccines.  (your answer)
+B. Start HAART and cotrimoxazole preventive therapy.
+C. Do DNA PCR regardless of his clinical condition. [CORRECT ANSWER]
+D. Determine rapid antibody test and stop breast feeding if negative.
+
+Explanation:
+Correct answer: C
+C.  Do DNA PCR regardless of his clinical condition.
+You chose A. Start vaccination but don't give the live attenuated vaccines.
+Clinical Analysis
+HIV-exposed infant at 6 weeks: DNA PCR for early infant diagnosis. Antibody testing is useless under 18 months (maternal antibodies).
+Maternal IgG antibodies cross the placenta and persist in the infant's circulation up to 18 months — rapid antibody testing in HIV-exposed infants is positive regardless of true infection status. Definitive diagnosis under 18 months requires HIV DNA PCR or RNA PCR, which detect actual virus.
+Standard EID schedule: first PCR at 6 weeks (some centers test at birth too). If negative: continue cotrimoxazole prophylaxis, repeat PCR after stopping breastfeeding, final antibody test at 18 months. If positive: confirm with second sample, start ART immediately. Continue breastfeeding even if exposed; modify only if PCR positive.
+Why the Other Options are Incorrect
+A.  Start vaccination but don't give the live attenuated vaccines.  (your answer)
+Live vaccines (BCG, OPV) given per schedule until HIV confirmed; only avoid live in symptomatic AIDS.
+B.  Start HAART and cotrimoxazole preventive therapy.
+Start HAART only if PCR positive; CPT continues during exposure period regardless.
+D.  Determine rapid antibody test and stop breast feeding if negative.
+Antibody test cannot distinguish maternal vs infant antibodies.
+Educational Objective
+•
+
+--------------------------------------------------------------------------------
+
+QUESTION 67
+HIV-exposed infants <18 months: PCR, NOT antibody test
+•
+First PCR at 6 weeks regardless of symptoms
+•
+Antibody testing only meaningful after 18 months
+
+67,A 9 years old child is on treatment for the diagnosis of soft tissue injury after he sustained stab injury to his thigh by unknown offender 10 days back. Currently, he presented with two days history of frequent abnormal body movement with difficulty of feeding. He has no fever, vomiting or loss of consciousness. On evaluation, he is anxious with multiple episodes of generalized body stiffness and drenching diaphoresis. PR is 145b/min, RR-28b/min and temperature-37.1°C and the wound site is dressed with serous discharge. What is the next best appropriate step?
+
+Choices:
+A. CSF analysis followed by Ceftriaxone plus diazepam  (your answer)
+B. Surgical wound excision and debridement
+C. Blood culture with crystalline penicillin plus diazepam
+D. TAT with crystalline penicillin plus diazepam. [CORRECT ANSWER]
+
+Explanation:
+Correct answer: D
+D.  TAT with crystalline penicillin plus diazepam.
+You chose A. CSF analysis followed by Ceftriaxone plus diazepam
+Clinical Analysis
+Tetanus 10 days after stab wound — give TAT (neutralizes free toxin), crystalline penicillin (kills C. tetani), and diazepam (controls spasms).
+Tetanus diagnosis is clinical: trismus, generalized rigidity, autonomic instability (diaphoresis, tachycardia), spasms triggered by stimulation. Incubation 3-21 days; this child fits at day 10. Treatment triad: passive immunization (tetanus immune globulin or TAT) to neutralize unbound toxin; antibiotic (penicillin or metronidazole) to eradicate C. tetani; benzodiazepine (diazepam) for spasms and sedation.
+Also: debride the wound (remove necrotic tissue), supportive care in ICU (often intubation for spasms/airway), magnesium for autonomic instability. Active immunization too — tetanus doesn't confer immunity. CSF analysis is not needed; this is a clinical diagnosis.
+Why the Other Options are Incorrect
+A.  CSF analysis followed by Ceftriaxone plus diazepam  (your answer)
+LP unnecessary; tetanus is clinical diagnosis.
+B.  Surgical wound excision and debridement
+Debridement alone is insufficient — needs antitoxin and antibiotic.
+C.  Blood culture with crystalline penicillin plus diazepam
+Missing TAT — antitoxin is essential.
+Educational Objective
+•
+Tetanus triad: TAT + penicillin/metronidazole + diazepam
+•
+Plus wound debridement + supportive care
+•
+Tetanus doesn't confer immunity — vaccinate during treatment
+
+--------------------------------------------------------------------------------
+
+QUESTION 68
+A 1 hour old neonate was born at gestational age of 43 weeks presents with respiratory distress. On physical examination he has intercostal and subcostal retraction. There was added sound on the left chest. He has increased chest wall diameter and scaphoid abdomen. What is the most likely diagnosis of this patient?
+
+Choices:
+A. Meconium aspiration syndrome  (your answer)
+B. Congenital pneumonia
+C. Pneumothorax
+D. Diaphragmatic hernia [CORRECT ANSWER]
+
+Explanation:
+Correct answer: D
+D.  Diaphragmatic hernia
+You chose A. Meconium aspiration syndrome
+Clinical Analysis
+Scaphoid abdomen + bowel sounds in chest + respiratory distress at birth = congenital diaphragmatic hernia.
+CDH (most often Bochdalek, left posterolateral) lets abdominal contents herniate into the chest, compressing lungs and mediastinum. The classic exam: respiratory distress at birth, scaphoid (sunken) abdomen because bowel is in the chest, bowel sounds over the chest, displaced mediastinum/heart sounds to the contralateral side.
+Management: AVOID bag-mask ventilation (distends bowel, worsens compression) — intubate directly. NG decompression. Gentle ventilation strategies. Pulmonary hypertension is the main physiology challenge; iNO, ECMO if severe. Surgical repair after stabilization (not emergent).
+Why the Other Options are Incorrect
+A.  Meconium aspiration syndrome  (your answer)
+MAS: meconium-stained fluid, post-term, distended/normal abdomen.
+B.  Congenital pneumonia
+Pneumonia: bilateral crackles, no scaphoid abdomen.
+C.  Pneumothorax
+Pneumothorax: hyper-resonance, no bowel sounds.
+Educational Objective
+•
+CDH: scaphoid abdomen + bowel sounds in chest
+•
+Avoid bag-mask ventilation; intubate directly
+•
+Pulmonary hypertension drives outcomes
+
+--------------------------------------------------------------------------------
+
+QUESTION 69
+A 26 year old construction worker presented to the emergency room after he sustained electrical burn injury when a metal bar he was holding accidentally touched an exposed electric cable. He has loss of consciousness for 10 minutes following the injury. On P/E the only remarkable finding was a deep 2x2 cm wound over the right palmar surface and another 5x6cm wounds on the sole of the foot bilaterally. Considering the diagnosis of this patient what baseline investigation should be done?
+
+Choices:
+A. Electrocardiography [CORRECT ANSWER]
+B. Echocardiography
+C. Urinary albumin
+D. Serum sodium
+
+Explanation:
+Correct answer: A
+A.  Electrocardiography
+Clinical Analysis
+Electrical injury → ECG first. Arrhythmias are the leading cause of death and can be delayed.
+Electrical current passing across the thorax (hand to foot path here) puts the heart at risk for VF, VT, AV blocks, and asystole. The LOC for 10 minutes may have been from a transient arrhythmia. Even patients who look well need ECG and continuous cardiac monitoring for at least 24 hours if high-voltage exposure, ECG abnormalities, or syncope.
+Other priorities: rhabdomyolysis screen (CK, urine myoglobin) → IV fluids to maintain UO >1-2 mL/kg/hr if positive; renal function; assess entry/exit wounds for deep tissue damage (current path through body); neurological exam; ophthalmologic and otologic exam for delayed cataract and hearing loss.
+Why the Other Options are Incorrect
+B.  Echocardiography
+Echo for structural concerns; ECG is the immediate baseline.
+C.  Urinary albumin
+Urine albumin is less informative than myoglobin in this context.
+D.  Serum sodium
+Sodium not specifically abnormal.
+Educational Objective
+•
+Electrical injury baseline: ECG + cardiac monitoring 24h
+•
+Watch for rhabdomyolysis (CK, urine myoglobin)
+•
+Internal injury often more severe than skin wounds suggest
+
+--------------------------------------------------------------------------------
+
+QUESTION 70
+A 20 years old female patient came with flame burn injury over anterior part of left upper extremity of 6 hours duration. On examination there is 5% BSA involvement over the flexure surface area of left upper extremity. Most areas are with blister and around 1% has leathered skin over wrist joint. So he is admitted to the ward. What is the most important indication for admission for this patient?
+
+Choices:
+A. The BSA  (your answer)
+B. Joint involvement [CORRECT ANSWER]
+C. Risk of infection
+D. Flame burn
+
+Explanation:
+Correct answer: B
+B.  Joint involvement
+You chose A. The BSA
+Clinical Analysis
+Burns over joints — even small TBSA — get admitted. Contracture risk is the issue.
+Standard burn admission criteria (American Burn Association): TBSA >10% partial thickness, any full thickness >2%, burns of face, hands, feet, perineum, genitalia, MAJOR JOINTS, circumferential burns, inhalation injury, electrical/chemical burns, extremes of age, comorbidities. This patient is just 5% TBSA but has full-thickness burn over the wrist — a major joint.
+Joint burns risk: contracture formation, tendon exposure, loss of function. Need specialized care — early splinting in functional position, ROM exercises, possible early excision and grafting, physiotherapy throughout healing.
+Why the Other Options are Incorrect
+A.  The BSA  (your answer)
+5% BSA alone doesn't mandate admission; joint involvement does.
+C.  Risk of infection
+Infection risk applies to all burns; not the unique admit driver here.
+D.  Flame burn
+Flame burn etiology alone doesn't mandate admit at 5% TBSA.
+Educational Objective
+•
+Burn over major joint = admit even at small TBSA
+•
+Special areas: face, hands, feet, perineum, genitalia, joints
+•
+Goal: prevent contracture, preserve function
+
+--------------------------------------------------------------------------------
+
+QUESTION 71
+A 32 years old male patient sustained motor vehicle accident. He was brought by a police to ER Department. On arrival he was lethargic and has peri-orbital ecchymosis bilaterally associated with this he also has bleeding through the nostril. What is the simplest investigative modality to confirm your diagnosis?
+
+Choices:
+A. Contrast CT-Scan of the brain  (your answer)
+B. Litmus paper test
+C. Ring test [CORRECT ANSWER]
+D. Nitrazine test
+
+Explanation:
+Correct answer: C
+C.  Ring test
+You chose A. Contrast CT-Scan of the brain
+Clinical Analysis
+Raccoon eyes + nasal bleeding after head trauma — anterior skull base fracture with CSF rhinorrhea. Bedside ring test confirms CSF mixed with blood.
+Raccoon eyes (bilateral periorbital ecchymosis) signal anterior skull base fracture (cribriform plate, orbital roof). Battle's sign (mastoid bruising) signals middle/posterior skull base. Blood from the nose after this kind of injury raises CSF rhinorrhea concern. The ring (halo) test: a drop of the discharge on filter paper — CSF spreads outward as a clear halo around an inner blood ring. Simple, fast, bedside.
+More definitive: β-2 transferrin in the fluid (specific for CSF) or β-trace protein. CT is the imaging gold standard for skull base fracture, but it isn't a "simple" bedside test. Management: head of bed elevation, avoid Valsalva/nose blowing/PEEP, prophylactic antibiotics controversial. Persistent leak: surgical repair.
+Why the Other Options are Incorrect
+A.  Contrast CT-Scan of the brain  (your answer)
+CT is best imaging but not "simplest."
+B.  Litmus paper test
+Litmus tests pH but less specific.
+D.  Nitrazine test
+Nitrazine: for amniotic fluid; less helpful for CSF.
+Educational Objective
+•
+Raccoon eyes → anterior skull base fracture
+•
+Battle's sign → middle/posterior skull base
+•
+Ring test = simple bedside check for CSF in nasal/ear bleed
+
+--------------------------------------------------------------------------------
+
+QUESTION 72
+A 38 years old female patient presented with RTA of 6 hours duration. She sustained an injury over head and right flank area. She has hematuria and didn't lose her consciousness. Upon examination, BP=110/70, PR=88', GCS=15/15, there was 6x8cm tender right flank mass with bruises on the skin. HCT initial was 30%. She was reevaluated after one hour, the vital sign became BP=90/50, PR=110' and the mass became expanded and pulsatile. HCT is repeated and it is 20%. Surgery was planned and the patient is prepared. FAST was done and showed renal injury. What is the most likely indication for surgery for this patient?
+
+Choices:
+A. Deranged vital sign  (your answer)
+B. Anemia
+C. Presence of renal injury on ultrasound
+D. Presence of expanding and pulsatile mass [CORRECT ANSWER]
+
+Explanation:
+Correct answer: D
+D.  Presence of expanding and pulsatile mass
+You chose A. Deranged vital sign
+Clinical Analysis
+Expanding pulsatile flank hematoma after renal trauma = active arterial bleeding. Absolute indication for renal exploration.
+Most renal injuries (grades I-III) are managed non-operatively even with significant hematoma — most stop bleeding. Surgical indications: hemodynamic instability NOT responding to resuscitation, expanding/pulsatile perirenal hematoma (active arterial bleed), grade V (shattered kidney or hilar avulsion), or penetrating injury with peritoneal violation.
+Pulsatility = arterial bleeding under pressure. Expanding = continued blood loss. Together they're an absolute surgical indication. Options: angioembolization first if available and pattern allows; otherwise renal exploration with possible nephrectomy. Falling HCT (30→20) confirms ongoing hemorrhage.
+Why the Other Options are Incorrect
+A.  Deranged vital sign  (your answer)
+Deranged vitals matter but the pulsatile mass is the specific surgical trigger.
+B.  Anemia
+Anemia reflects bleeding; the bleeding source is what mandates surgery.
+C.  Presence of renal injury on ultrasound
+Renal injury on USS alone doesn't mandate surgery; most are managed conservatively.
+Educational Objective
+•
+Renal trauma surgical indications: instability, expanding pulsatile hematoma, grade V, penetrating + peritoneal violation
+•
+Angioembolization first when feasible
+•
+Most renal injuries managed non-operatively
+
+--------------------------------------------------------------------------------
+
+QUESTION 73
+A 70 years old male patient presented with urinary frequency, urgency and post micturition dribbling of 2 months duration. On examination vital signs were stable. Per rectal examination: prostate was enlarged, hard and non-tender. Medial sulcus was obliterated. What is the most confirmatory diagnostic modality?
+
+Choices:
+A. Transrectal biopsy [CORRECT ANSWER]
+B. Ultrasound
+C. PSA
+D. CT scan
+
+Explanation:
+Correct answer: A
+A.  Transrectal biopsy
+Clinical Analysis
+Hard prostate with obliterated medial sulcus on DRE = suspect prostate cancer. Only TISSUE confirms cancer — TRUS-guided biopsy.
+Benign prostatic hyperplasia (BPH): smooth, symmetric, soft-rubbery enlargement, palpable median sulcus. Prostate cancer: hard, nodular, asymmetric, obliterated median sulcus. PSA and imaging support but cannot diagnose cancer — only histology can.
+TRUS-guided biopsy: 12-core systematic sampling, with targeted cores from suspicious areas on multiparametric MRI if available. Histology gives Gleason score and grade group. Staging follows: PSA, MRI (local), bone scan/PSMA-PET (metastasis), management depends on stage and risk.
+Why the Other Options are Incorrect
+B.  Ultrasound
+USS shows anatomy but doesn't confirm cancer.
+C.  PSA
+PSA is a marker — elevated in cancer, BPH, prostatitis; not diagnostic.
+D.  CT scan
+CT for staging, not primary diagnosis.
+Educational Objective
+•
+Hard prostate + obliterated sulcus = cancer until biopsied
+•
+TRUS-guided biopsy is the only confirmatory test
+•
+Gleason score and grade group from histology drives management
+
+--------------------------------------------------------------------------------
+
+QUESTION 74
+A 1.5kg male neonate born at a gestational age of 32 weeks presented at the age of 30 minutes with tachypnea, grunting, intercostal and subcostal retractions and cyanosis. Breath sounds were diminished bilaterally. Chest x-ray taken 12 hours later showed a fine reticular granularity of the lung and air bronchograms. What is the best initial management for this patient?
+
+Choices:
+A. Oxygen with Continuous Positive Airway Pressure [CORRECT ANSWER]
+B. Ampicillin and Gentamicin
+C. Prostaglandin
+D. Chest tube
+
+Explanation:
+Correct answer: A
+A.  Oxygen with Continuous Positive Airway Pressure
+Clinical Analysis
+Premature + grunting + reticulogranular CXR with air bronchograms = RDS. Start with CPAP.
+Respiratory distress syndrome from surfactant deficiency. Surfactant production matures at 34-36 weeks; before that, alveoli collapse on expiration. Antenatal steroids accelerate production. The "ground-glass" reticulogranular pattern with air bronchograms is classic.
+Modern management: CPAP first (early, in the delivery room often) to keep alveoli open. If CPAP fails (rising FiO2 needs, severe distress) → intubate + give exogenous surfactant (INSURE: INtubate-SURfactant-Extubate to CPAP). LISA (less invasive surfactant administration) increasingly used. Antibiotics if congenital pneumonia can't be excluded.
+Why the Other Options are Incorrect
+B.  Ampicillin and Gentamicin
+Antibiotics if pneumonia suspected, but RDS itself is non-infectious.
+C.  Prostaglandin
+Prostaglandin for ductal-dependent congenital heart disease.
+D.  Chest tube
+Chest tube for pneumothorax.
+Educational Objective
+•
+RDS: surfactant deficiency in preemies <34 weeks
+•
+CXR: reticulogranular + air bronchograms
+•
+Treatment: CPAP first; surfactant for failure
+
+--------------------------------------------------------------------------------
+
+QUESTION 75
+A 7 years old boy who had history of sore throat 2 weeks back presented with generalized body swelling of 3 days associated with cola colored urine. Urine analysis showed RBC casts. Which is the least likely complication in this patient?
+
+Choices:
+A. Hypertensive encephalopathy  (your answer)
+B. Heart failure
+C. Acute renal failure
+D. Hypercalcemia and hypophosphatemia [CORRECT ANSWER]
+
+Explanation:
+Correct answer: D
+D.  Hypercalcemia and hypophosphatemia
+You chose A. Hypertensive encephalopathy
+Clinical Analysis
+PSGN gives hypertensive encephalopathy, heart failure, AKI — but NOT hypercalcemia/hypophosphatemia. AKI causes the OPPOSITE.
+Post-streptococcal glomerulonephritis 1-3 weeks after Strep pharyngitis or pyoderma: nephritic syndrome (hematuria with RBC casts, proteinuria, edema, hypertension, AKI). Complications: hypertensive encephalopathy (severe HTN → seizures, coma), heart failure (volume overload), AKI with electrolyte derangements.
+In AKI, expected electrolyte pattern: HYPERKALEMIA, HYPERPHOSPHATEMIA, HYPOCALCEMIA (high phosphate binds calcium), metabolic acidosis. Hypercalcemia + hypophosphatemia is the pattern of hyperparathyroidism or vitamin D toxicity — opposite of what AKI gives.
+Why the Other Options are Incorrect
+A.  Hypertensive encephalopathy  (your answer)
+Hypertensive encephalopathy: common PSGN complication.
+B.  Heart failure
+Heart failure: from fluid overload.
+C.  Acute renal failure
+AKI: from glomerular inflammation.
+Educational Objective
+•
+AKI: ↑K, ↑PO4, ↓Ca, acidosis
+•
+PSGN: 1-3 weeks after streptococcal infection
+•
+Low C3 confirms PSGN
+
+--------------------------------------------------------------------------------
+
+QUESTION 76
+A mother who brought her 45 days old infant is counseled to continue exclusive breast feeding until 6 months. What deficiency is likely unless additional care is provided to this infant?
+
+Choices:
+A. Vitamin D [CORRECT ANSWER]
+B. Vitamin A
+C. Fluorine
+D. There wouldn't be any deficiency as breast milk is a perfect food
+
+Explanation:
+Correct answer: A
+A.  Vitamin D
+Clinical Analysis
+Breast milk is nearly complete — except for vitamin D. All exclusively breastfed infants need vitamin D supplementation.
+Breast milk vitamin D content is very low (15-78 IU/L) — far below the 400 IU/day recommended for infants. Combined with reduced sun exposure (covered, indoors), dark skin, and northern latitudes, the risk for nutritional rickets is real. AAP/WHO recommend 400 IU/day vitamin D from the first days of life for all breastfed infants until they get adequate intake from food/formula.
+Untreated severe vitamin D deficiency causes nutritional rickets: bowing of long bones, widened wrists, craniotabes, rachitic rosary, delayed fontanel closure, hypocalcemic tetany/seizures. Easily prevented with simple supplementation.
+Why the Other Options are Incorrect
+B.  Vitamin A
+Vitamin A is adequate in colostrum and breast milk.
+C.  Fluorine
+Fluoride supplementation depends on water content; not the universal recommendation.
+D.  There wouldn't be any deficiency as breast milk is a perfect food
+Breast milk has a known vitamin D gap.
+Educational Objective
+•
+Breast milk = low vitamin D
+•
+Supplement 400 IU/day from birth in all breastfed infants
+•
+Rickets = preventable with vitamin D
+
+--------------------------------------------------------------------------------
+
+QUESTION 77
+A 10 months old child presented with generalized body swelling of one week duration associated with watery diarrhea of 2 weeks duration. He is on cow's milk diluted with two hands of water since the age of 6 months. His mother noticed sinking of the eyeball today with decreased feeding. On evaluation, he has feeble pulse with weight for length of below negative 3 Z score plus pedal edema. He is lethargic. Laboratory: RBS=55mg/dl, Hct=18%. What is the appropriate next step of management?
+
+Choices:
+A. Give 20ml/kg of lactate ringer fast  (your answer)
+B. Give 5-10ml/kg of RESOMAL every 30 minutes for 2 hours
+C. Give 10ml/kg of packed RBC over 3 hours
+D. Give 15ml/kg of Darrow's solution over 1 hour [CORRECT ANSWER]
+
+Explanation:
+Correct answer: D
+D.  Give 15ml/kg of Darrow's solution over 1 hour
+You chose A. Give 20ml/kg of lactate ringer fast
+Clinical Analysis
+Severe acute malnutrition (oedema, WFL <-3 Z) with signs of shock (feeble pulse, lethargy) after diarrhoea: WHO/Ethiopian SAM protocol = 15 ml/kg IV over 1 hour of half-strength Darrow's (or Ringer's lactate) with 5% dextrose, plus treatment of hypoglycaemia, then reassess.
+Children with SAM have weak hearts and handle sodium poorly, so the fast 20 ml/kg boluses used in well-nourished children can cause heart failure. Give 15 ml/kg over 1 hour, check pulse and breathing every 5-10 minutes; if improving, repeat 15 ml/kg over 1 hour and then switch to ReSoMal orally/NG. If there is no improvement, give blood 10 ml/kg slowly over 3 hours.
+RBS 55 mg/dl needs 5 ml/kg of 10% dextrose IV straight away. Hct 18% (Hb about 6 g/dl) alone is not an indication for first-line transfusion: in SAM, transfuse when Hb <4 g/dl, or <6 g/dl with respiratory distress, or when shock does not respond to fluids.
+Answer update: The original exam key was C (packed RBC 10 ml/kg). The same question in 2020 Part 2 is now keyed the same way.
+Why the Other Options are Incorrect
+A.  Give 20ml/kg of lactate ringer fast  (your answer)
+Fast 20 ml/kg boluses can cause heart failure in severely malnourished children.
+B.  Give 5-10ml/kg of RESOMAL every 30 minutes for 2 hours
+ReSoMal is oral rehydration for SAM without shock; this child is in shock and needs IV fluid.
+C.  Give 10ml/kg of packed RBC over 3 hours
+Blood is given if shock does not respond to IV fluid, or Hb <4 (or <6 with distress); Hct 18% is about Hb 6.
+Educational Objective
+•
+SAM + shock: 15 ml/kg over 1 h, reassess, may repeat once
+•
+No response → blood 10 ml/kg over 3 h
+•
+SAM transfusion: Hb <4, or <6 with respiratory distress
+
+--------------------------------------------------------------------------------
+
+QUESTION 78
+A 4 year old infant presented with high grade fever and difficulty of breathing of one day duration. Two days prior to this, he had brassy cough associated with muffled voice with no drooling of saliva. On physical examination, he has RR of 44 breaths/min, temperature of 39.8°C and PR of 166 beats/min. He is agitated with audible inspiratory sound at rest and cyanosed lips. The air entry is decreased bilaterally. What is the most likely diagnosis?
+
+Choices:
+A. Retropharyngeal abscess  (your answer)
+B. Epiglottitis
+C. Viral croup
+D. Bacterial tracheitis [CORRECT ANSWER]
+
+Explanation:
+Correct answer: D
+D.  Bacterial tracheitis
+You chose A. Retropharyngeal abscess
+Clinical Analysis
+Croup-like illness that turns toxic with high fever and severe stridor = bacterial tracheitis. Staph aureus is the usual culprit.
+Bacterial tracheitis is the dangerous middle ground between croup (viral, mild, no drooling, no toxicity) and epiglottitis (sudden, toxic, drooling, tripod). Onset is croup-like (brassy cough, hoarseness) then rapidly deteriorates with high fever, toxicity, increasing stridor, and decreasing air entry from pseudomembranous exudate plugging the trachea. NO drooling distinguishes from epiglottitis.
+Management: secure airway in OR by experienced anesthesia (intubation often needed; pseudomembranes may require removal at bronchoscopy). IV antibiotics covering S. aureus and Strep (vancomycin + ceftriaxone). ICU.
+Why the Other Options are Incorrect
+A.  Retropharyngeal abscess  (your answer)
+Retropharyngeal abscess: dysphagia + posterior pharyngeal bulge.
+B.  Epiglottitis
+Epiglottitis: drooling, tripod, sudden — no croup prodrome.
+C.  Viral croup
+Viral croup: low-grade fever, not toxic-looking, responds to nebulized epinephrine.
+Educational Objective
+•
+Bacterial tracheitis: croup-like onset → toxic deterioration
+•
+No drooling (distinguishes from epiglottitis)
+•
+Treatment: secure airway + vancomycin + ceftriaxone
+
+--------------------------------------------------------------------------------
+
+QUESTION 79
+A 6 years old known asthmatic patient presented with shortness of breath and chest tightness of 6 hours. It started while he was playing football with his friends. Physical examination showed BP 105/75mmHg, PR 110bpm, RR 42bpm, T 37.2°C, O2 sat 90% on room air. Expiratory wheezing and a prolonged expiratory phase were detected by auscultation. Other findings were unremarkable. What is the best initial management for this patient?
+
+Choices:
+A. Short Acting Beta Agonists such as salbutamol puff [CORRECT ANSWER]
+B. Inhaled corticosteroids such as beclomethasone.
+C. Hydrocortisone IV
+D. Aminophylline
+
+Explanation:
+Correct answer: A
+A.  Short Acting Beta Agonists such as salbutamol puff
+Clinical Analysis
+Acute asthma exacerbation — SABA (salbutamol) is always first. Steroids next, but bronchodilator first for immediate relief.
+Acute asthma management: oxygen if SaO2 <92%, salbutamol via spacer or nebulizer (6-8 puffs via spacer or 2.5-5 mg nebulized, every 20 minutes × 3 in the first hour), oral or IV corticosteroids (prednisolone 1-2 mg/kg), ipratropium for severe cases.
+Reassess after first hour: improving → continue SABA q1-4 hours, steroids, observe. Not improving → IV magnesium sulfate, continuous nebulized salbutamol, consider PICU. Steroids and ICS don't work fast enough for the acute crisis — they prevent recurrence and inflammation.
+Why the Other Options are Incorrect
+B.  Inhaled corticosteroids such as beclomethasone.
+ICS for maintenance, not acute relief.
+C.  Hydrocortisone IV
+Hydrocortisone IV needed soon after but not as the FIRST step.
+D.  Aminophylline
+Aminophylline third-line, not first.
+Educational Objective
+•
+Acute asthma: SABA first, every 20 min × 3 in first hour
+•
+Add systemic corticosteroid (oral or IV)
+•
+Severe: continuous nebulizer + IV magnesium
+
+--------------------------------------------------------------------------------
+
+QUESTION 80
+A 4 years old male child born to street adolescent mother is brought by volunteers for evaluation. Mother smokes cigarette, chew Khat daily and drinks alcohol intermittently. The child can't produce word and recently started to walk supported. The delivery was in health center and without any complication. On your examination, the child has thin upper lip, upturned nose, flat nasal bridge, small palpebral fissure and small head circumference. What is the most likely cause of intellectual disability in this particular case?
+
+Choices:
+A. Chromosomal abnormality  (your answer)
+B. Prenatal exposure to cigarette
+C. Prenatal exposure to Alcohol [CORRECT ANSWER]
+D. Prenatal exposure to khat
+
+Explanation:
+Correct answer: C
+C.  Prenatal exposure to Alcohol
+You chose A. Chromosomal abnormality
+Clinical Analysis
+Thin upper lip + smooth philtrum + small palpebral fissures + microcephaly + ID = fetal alcohol syndrome.
+FAS diagnostic features: characteristic facial triad (short palpebral fissures, smooth philtrum, thin vermilion border of upper lip), growth deficiency (pre- or postnatal), CNS abnormality (microcephaly, intellectual disability, behavioral problems), confirmed maternal alcohol exposure. Alcohol is a direct neuroteratogen; even small amounts can damage developing neurons.
+No safe threshold of alcohol in pregnancy is established. FAS is the leading preventable cause of intellectual disability worldwide. Other prenatal exposures: cigarettes (IUGR, prematurity, no specific dysmorphism), khat (limited evidence of teratogenicity but associated with low birth weight).
+Why the Other Options are Incorrect
+A.  Chromosomal abnormality  (your answer)
+Chromosomal abnormalities have different patterns (Down: epicanthal folds, single crease).
+B.  Prenatal exposure to cigarette
+Cigarettes: IUGR, no specific facial features.
+D.  Prenatal exposure to khat
+Khat: limited evidence; not the recognized cause of this syndrome.
+Educational Objective
+•
+FAS facial triad: short palpebral fissures + smooth philtrum + thin upper lip
+•
+Plus microcephaly + growth deficiency + neurodevelopmental disability
+•
+Leading preventable cause of ID
+
+--------------------------------------------------------------------------------
+
+QUESTION 81
+A 56 years old a mother of two, was hospitalized in the burn unit for wound care and skin grafting after sustaining chemical burns to her arm pits and extremities. Six months before admission, she became increasingly convinced that she had bad smell, she tried to clean herself of them by washing multiple times each day with medicated soap. She also visited several dermatologists where she was told there was nothing wrong with her. She became increasingly distressed and used detergent to clean herself. What is the most likely diagnosis?
+
+Choices:
+A. Delusional disorder [CORRECT ANSWER]
+B. Somatoform disorder
+C. Schizophrenia
+D. Psychosis
+
+Explanation:
+Correct answer: A
+A.  Delusional disorder
+Clinical Analysis
+Fixed false belief of body odor with no objective evidence and intact functioning otherwise = delusional disorder, somatic type.
+Delusional disorder: ≥1 delusion for ≥1 month, no other psychotic features (no hallucinations, no disorganization, no negative symptoms), and functioning otherwise intact (the delusion is "encapsulated"). Somatic type focuses on a bodily defect or function — here, olfactory reference syndrome (believing one emits a foul odor despite no objective evidence).
+Treatment: antipsychotics (often atypicals like pimozide historically; risperidone, olanzapine more common now) plus CBT. Patients often resist psychiatric care because they're convinced the problem is medical. The chemical burns here came from her efforts to "clean" the imagined odor — illustrating the real harm.
+Why the Other Options are Incorrect
+B.  Somatoform disorder
+Somatoform disorder: belief about symptoms with no fixed delusion.
+C.  Schizophrenia
+Schizophrenia requires multiple psychotic features.
+D.  Psychosis
+"Psychosis" is a symptom class, not a specific diagnosis.
+Educational Objective
+•
+Delusional disorder: ≥1 month, encapsulated delusion, otherwise functional
+•
+Somatic type: olfactory reference, delusion of infestation, etc.
+•
+Treatment: antipsychotic + CBT
+
+--------------------------------------------------------------------------------
+
+QUESTION 82
+A 20 years old male patient recently recruited to state of emergency mission brought to the hospital after he complained hearing of voices calling his name several times and threatened him 2 weeks duration. He became increasingly suspicious and he was guarded, scowling, skeptical, and depressed. His medical evaluation was normal. What is the best immediate treatment modality for this patient?
+
+Choices:
+A. Depot antipsychotics  (your answer)
+B. High potent antipsychotics [CORRECT ANSWER]
+C. Intermediate potent antipsychotics
+D. Low potent antipsychotics
+
+Explanation:
+Correct answer: B
+B.  High potent antipsychotics
+You chose A. Depot antipsychotics
+Clinical Analysis
+Acute psychosis with paranoid features — high-potency antipsychotic (haloperidol) for rapid behavioral control.
+Acute psychosis demands rapid symptom control. High-potency typical antipsychotics (haloperidol, fluphenazine) act faster than low-potency drugs and can be given IM for agitated/non-compliant patients. Side effect profile: more EPS (extrapyramidal symptoms — acute dystonia, akathisia, parkinsonism), manageable with anticholinergics (benztropine, biperiden).
+Atypical antipsychotics (olanzapine, risperidone, quetiapine) are now first-line for many situations due to better tolerability, but in resource-limited settings or acute IM use, haloperidol remains a workhorse. Depot formulations are for maintenance once acute symptoms are controlled.
+Why the Other Options are Incorrect
+A.  Depot antipsychotics  (your answer)
+Depot is for maintenance, not acute control.
+C.  Intermediate potent antipsychotics
+Intermediate-potency: less commonly used.
+D.  Low potent antipsychotics
+Low-potency (chlorpromazine): more sedating but slower onset of antipsychotic effect.
+Educational Objective
+•
+Acute psychosis: high-potency typical or atypical antipsychotic
+•
+Haloperidol IM for severe agitation
+•
+Manage EPS with anticholinergics
+
+--------------------------------------------------------------------------------
+
+QUESTION 83
+You are supervising an intern interviewing a patient. She nods her head and responds to the patient "That must have been very difficult for you". What is the most likely reason the intern used the above phrase?
+
+Choices:
+A. To establish rapport  (your answer)
+B. To establish therapeutic relationship
+C. To express her empathy [CORRECT ANSWER]
+D. To express her sympathy
+
+Explanation:
+Correct answer: C
+C.  To express her empathy
+You chose A. To establish rapport
+Clinical Analysis
+"That must have been very difficult for you" — textbook empathic reflection. Validating the patient's experience from their perspective.
+Empathy = understanding and acknowledging the other person's feelings from their viewpoint. Sympathy = feeling sorry for the other person (clinician-centered). Rapport = the broader comfortable working relationship developed over time. Therapeutic relationship = the working alliance built over the course of care.
+The intern's statement keeps the focus on the patient's experience, validates the emotion without judging, and shows attentive listening. This is the gold standard of clinical communication and consistently improves patient outcomes, adherence, and satisfaction.
+Why the Other Options are Incorrect
+A.  To establish rapport  (your answer)
+Rapport develops over multiple interactions, not a single phrase.
+B.  To establish therapeutic relationship
+Therapeutic relationship is the broader alliance.
+D.  To express her sympathy
+Sympathy centers the clinician's feeling — different from empathy.
+Educational Objective
+•
+Empathy: validates from patient's perspective
+•
+Sympathy: clinician's pity (less effective)
+•
+Empathic reflection is teachable and impactful
+
+--------------------------------------------------------------------------------
+
+QUESTION 84
+A 40 years old male patient was admitted to the surgical ward after he presented with vomiting of ingested matter of 6 months duration which occurs every time after he consumes a meal. He has history of long standing peptic ulcer disease. On P/E he appears emaciated and dehydrated with positive succussion splash on abdominal examination. No other pertinent findings were appreciated. Considering the diagnosis, which electrolyte abnormality is primarily anticipated in this patient?
+
+Choices:
+A. Hypokalemia [CORRECT ANSWER]
+B. Hyponatremia
+C. Hypomagnesemia
+D. Hypophosphatemia
+
+Explanation:
+Correct answer: A
+A.  Hypokalemia
+Clinical Analysis
+Gastric outlet obstruction → hypochloremic, hypokalemic metabolic alkalosis with paradoxical aciduria.
+The succussion splash and 6 months of post-prandial vomiting from long-standing PUD = pyloric stenosis from chronic ulcer scarring. Vomiting gastric contents loses HCl (→ alkalosis, hypochloremia) and K+ (modest direct loss). Volume depletion triggers RAAS → aldosterone → kidney conserves Na+ and water, excretes K+ and H+ → hypokalemia worsens and paradoxical aciduria appears (despite alkalosis).
+Treatment: aggressive saline + KCl repletion to break the alkalosis and restore normokalemia BEFORE surgery. Hypokalemia is the most clinically dangerous derangement (arrhythmia risk). Definitive: surgical bypass or pyloroplasty after correction.
+Why the Other Options are Incorrect
+B.  Hyponatremia
+Hyponatremia can occur but isn't primary.
+C.  Hypomagnesemia
+Hypomagnesemia possible but secondary.
+D.  Hypophosphatemia
+Hypophosphatemia not primary here.
+Educational Objective
+•
+Pyloric stenosis classic: hypochloremic hypokalemic metabolic alkalosis
+•
+Paradoxical aciduria from secondary hyperaldosteronism
+•
+Correct K+ before anesthesia/surgery
+
+--------------------------------------------------------------------------------
+
+QUESTION 85
+A 26 years old female patient came with the complaint of difficulty of swallowing 4 months duration. Associated with this she also has regurgitation of ingested matter, weight loss and retrosternal pain. The difficulty of swallowing is more for liquid food. On presentation general appearance she was chronically sick looking. V/S PR=134, RR=18 bpm and BP=90/60mmHg. She was resuscitated with NS. What is the best modality of investigation to confirm diagnosis?
+
+Choices:
+A. Endoscopy  (your answer)
+B. Barium swallow
+C. Chest CT-Scan
+D. Esophageal manometry [CORRECT ANSWER]
+
+Explanation:
+Correct answer: D
+D.  Esophageal manometry
+You chose A. Endoscopy
+Clinical Analysis
+Dysphagia for LIQUIDS more than solids = motility disorder. Manometry is the gold standard — diagnoses achalasia.
+Mechanical obstruction (cancer, stricture, web) gives solid dysphagia first, then liquids. Motility disorders (achalasia, esophageal spasm, scleroderma) give dysphagia for both — sometimes worse for liquids. Other achalasia clues: regurgitation of undigested food (non-acidic, vs GERD), weight loss, retrosternal pain.
+Workup: endoscopy first (mandatory to rule out pseudoachalasia from malignancy). Barium swallow shows the classic "bird-beak" or "rat-tail" narrowing at the GEJ with dilated proximal esophagus. Manometry confirms: failure of LES relaxation on swallowing, aperistalsis. Treatment: pneumatic dilatation, Heller myotomy (with fundoplication), POEM, or botulinum injection.
+Why the Other Options are Incorrect
+A.  Endoscopy  (your answer)
+Endoscopy excludes malignancy but doesn't diagnose motility disorders.
+B.  Barium swallow
+Barium suggests achalasia but manometry confirms.
+C.  Chest CT-Scan
+CT for malignancy/structure, not motility.
+Educational Objective
+•
+Liquid dysphagia ≥ solid → motility disorder
+•
+Achalasia: manometry diagnostic; barium shows bird-beak
+•
+Always endoscope first to exclude pseudoachalasia (cancer)
+
+--------------------------------------------------------------------------------
+
+QUESTION 86
+A 60 years old female patient underwent right hemicolectomy and ileotransverse anastomosis for right sided colonic cancer. On the fifth post operative day she started to develop abdominal distention with vomiting and failure to pass feces and flatus. On P/E BP-110/70mmhg, PR-110 bpm, RR-28 pm and T-37.8°C. Slightly distended abdomen with diffuse tenderness and decreased bowel sounds. Other examinations were unremarkable. What is the most likely diagnosis?
+
+Choices:
+A. Post op adhesion  (your answer)
+B. Anastomotic leak [CORRECT ANSWER]
+C. Prolonged post op ileus
+D. Intraabdominal abscess collection
+
+Explanation:
+Correct answer: B
+B.  Anastomotic leak
+You chose A. Post op adhesion
+Clinical Analysis
+POD 5 after bowel anastomosis + diffuse tenderness + tachycardia + fever = anastomotic leak. Classic timing.
+Anastomotic leaks peak POD 5-7 — the period of maximum tissue weakness before adequate healing. Presentation: tachycardia (often the earliest sign), fever, diffuse abdominal tenderness, signs of sepsis, distention, ileus. Failure of bowel function to return as expected after surgery is a red flag.
+Workup: CT with oral and IV contrast (extravasation confirms). Management: NPO, IV antibiotics, source control (re-operation with diversion ± drainage for free leak; percutaneous drainage if contained collection). Mortality is significant.
+Why the Other Options are Incorrect
+A.  Post op adhesion  (your answer)
+Early adhesions don't typically cause peritonitis at POD 5.
+C.  Prolonged post op ileus
+Simple ileus: no fever, no tachycardia, no peritoneal signs.
+D.  Intraabdominal abscess collection
+Abscess: localized tenderness, usually later (POD 7-10).
+Educational Objective
+•
+Anastomotic leak peaks POD 5-7
+•
+Tachycardia often the first sign
+•
+CT with oral contrast confirms
+
+--------------------------------------------------------------------------------
+
+QUESTION 87
+A 22 year old male patient presented with right lower quadrant abdominal pain of 1 week duration associated with low grade fever and anorexia. He also noticed a painful mass on the area for the past 3 days. The P/E BP-120/80mmhg, PR-86bpm, T-37.7°C and abdominal examination revealed an ill-defined 8x6cm tender mass over the right lower quadrant of the abdomen. Investigations done were WBC-12,000mm3 with neutrophil predominance and abdominal ultrasound showing thickened and matted bowel around the area of cecum, no fluid collection identified. What is the best initial treatment option in this patient?
+
+Choices:
+A. Parenteral antibiotics [CORRECT ANSWER]
+B. Appendectomy
+C. Ultrasound guided drainage
+D. Fast resuscitation with crystalloids
+
+Explanation:
+Correct answer: A
+A.  Parenteral antibiotics
+Clinical Analysis
+Appendicular phlegmon (inflammatory mass, no fluid collection) → IV antibiotics + interval appendectomy. NOT immediate surgery.
+Late-presenting appendicitis can wall off into either a phlegmon (inflammatory mass, no drainable pus) or abscess (fluid collection). Phlegmon: conservative management — IV antibiotics (ceftriaxone + metronidazole or ampicillin-sulbactam), bowel rest, serial monitoring. Mass typically resolves over 2-4 weeks. Interval appendectomy in 6-8 weeks (controversial — some centers omit if low cancer risk).
+Why not emergency surgery? Operating through a phlegmon is dangerous: adjacent bowel is friable and adherent; risk of injury to ileum, cecum, ureter; higher morbidity. Better to cool down the inflammation and operate electively.
+Why the Other Options are Incorrect
+B.  Appendectomy
+Appendectomy on a phlegmon is dangerous.
+C.  Ultrasound guided drainage
+No fluid collection on USS — nothing to drain.
+D.  Fast resuscitation with crystalloids
+Patient is hemodynamically stable; no need for fast resuscitation.
+Educational Objective
+•
+Phlegmon (no abscess) → antibiotics + interval appendectomy
+•
+Abscess (USS fluid collection) → drain + antibiotics + interval appendectomy
+•
+Emergency surgery on phlegmon = injury risk
+
+--------------------------------------------------------------------------------
+
+QUESTION 88
+A 25 years old primigravida is scheduled for elective C/S for an indication of transverse lie at term. She received spinal anesthesia with 3ml of bupivacaine 0.5% on sitting position and immediately made to lay down with a pillow under her head. Three minutes later the patient starts to complain breathlessness. She became diaphoretic. Her blood pressure dropped to 60/40 mmHg. Sensory level is difficult to assess as patient became confused. What is the most likely diagnosis?
+
+Choices:
+A. High spinal [CORRECT ANSWER]
+B. Supine hypotension syndrome
+C. Local anesthetic toxicity
+D. Anaphylaxis
+
+Explanation:
+Correct answer: A
+A.  High spinal
+Clinical Analysis
+Bupivacaine 0.5% is hyperbaric; head elevated puts thoracic spine at the lowest point — anesthetic rolls cephalad → high spinal.
+Hyperbaric spinal local anesthetics distribute by gravity. With the patient supine and head pillowed up, the thoracic spine becomes the lowest point — the heavy solution flows cephalad and blocks T1-T4 (cardiac accelerator fibers) and C3-C5 (phrenic). Result: profound hypotension from total sympathetic block, respiratory failure from diaphragm paralysis, confusion from cerebral hypoperfusion.
+Management: ABCs — intubate for respiratory failure, IV fluids fast, vasopressors (ephedrine, phenylephrine, sometimes epinephrine), atropine for bradycardia, Trendelenburg position. Resolves as anesthetic wears off (30-90 minutes for bupivacaine).
+Why the Other Options are Incorrect
+B.  Supine hypotension syndrome
+Supine hypotension syndrome: aortocaval compression in term pregnancy, less severe, no respiratory failure.
+C.  Local anesthetic toxicity
+LAST: from IV injection of LA — seizures, arrhythmias, not from spinal route.
+D.  Anaphylaxis
+Anaphylaxis: typically with rash, bronchospasm, GI signs.
+Educational Objective
+•
+Hyperbaric spinal + head-up position = cephalad spread = high spinal
+•
+High spinal: respiratory failure + profound hypotension
+•
+Management: intubate, fluids, vasopressors
+
+--------------------------------------------------------------------------------
+
+QUESTION 89
+A 50 years old female patient presented with 2 days history of sudden onset epigastric pain which became diffuse, associated with fever, vomiting and later failure to pass feces and flatus. On presentation BP was 60/40mmhg, PR-120bpm and feeble and T-38.5°C. She has also dry tongue and buccal mucosa with diffuse abdominal tenderness. For this bilateral IV line was secured and resuscitation started. After 4 bags of crystalloids reevaluation shows no significant improvement in patient's vital signs. What is the possible diagnosis in this patient?
+
+Choices:
+A. Septic shock [CORRECT ANSWER]
+B. Hypovolemic shock
+C. Neurogenic shock
+D. Cardiogenic shock
+
+Explanation:
+Correct answer: A
+A.  Septic shock
+Clinical Analysis
+Peritonitis (likely perforated viscus) + persistent shock despite 2 L of crystalloids = septic shock.
+Hypovolemic shock responds to volume — give crystalloid, BP improves. Septic shock is distributive: massive vasodilation from cytokines/endotoxin plus capillary leak plus myocardial depression. Fluid alone is insufficient — vasopressors (norepinephrine first-line, target MAP ≥65) are needed.
+Source: likely perforated viscus (peptic ulcer, diverticulitis) with peritonitis. Management: continue resuscitation, lactate, broad-spectrum antibiotics (piperacillin-tazobactam or carbapenem), CT to identify source, urgent surgical source control. Source control is the key — antibiotics alone don't clear an ongoing peritonitis from perforation.
+Why the Other Options are Incorrect
+B.  Hypovolemic shock
+Hypovolemic shock responds to fluids — this patient doesn't.
+C.  Neurogenic shock
+Neurogenic: spinal injury, warm extremities, bradycardia.
+D.  Cardiogenic shock
+Cardiogenic: signs of heart failure, elevated JVP.
+Educational Objective
+•
+Septic shock: fluid-refractory hypotension + signs of infection
+•
+Vasopressors: norepinephrine first-line, MAP ≥65
+•
+Source control mandatory in peritonitis
+
+--------------------------------------------------------------------------------
+
+QUESTION 90
+A 32 year old male patient presented to the emergency room with symptoms and signs of small bowel obstruction. With additional diagnosis of hypovolemic shock evidenced by unrecordable BP, he was given two bags of normal saline and urged to the operation room with BP of 80/60mmhg, PR-112bpm feeble and urine output not more than 10ml within 1 hour. The intraoperative finding was a viable small bowel volvulus but the BP became unrecordable and patient developed cardiac arrest and passed away on the operating table. What preventive measures should have been taken to avoid the bad outcome of this patient?
+
+Choices:
+A. Defer surgery and treat conservatively
+B. Adequately resuscitate prior to surgery [CORRECT ANSWER]
+C. Give broad spectrum antibiotics prior to surgery
+D. Start vasopressors early prior to surgery  (your answer)
+
+Explanation:
+Correct answer: B
+B.  Adequately resuscitate prior to surgery
+You chose D. Start vasopressors early prior to surgery
+Clinical Analysis
+You need a live patient to operate on. Adequate resuscitation BEFORE anesthesia is mandatory unless ongoing hemorrhage forces operating during resuscitation.
+Pre-operative resuscitation goals: SBP >90, HR <100, urine output >0.5 mL/kg/hr, correct major electrolyte and acid-base derangements. This patient went to surgery with SBP 80, HR 112 feeble, UOP <10 mL/hr — still profoundly hypoperfused. Induction of anesthesia adds vasodilation; surgery adds stress and blood loss. Result: cardiac arrest from inadequate physiologic reserve.
+In viable small bowel volvulus (vs gangrenous, where time is critical), 1-2 hours of vigorous resuscitation before surgery saves lives. Even in time-critical hemorrhage, "damage control resuscitation" runs alongside surgery — not zero resuscitation.
+Why the Other Options are Incorrect
+A.  Defer surgery and treat conservatively
+Volvulus needs surgery; can't treat conservatively.
+C.  Give broad spectrum antibiotics prior to surgery
+Antibiotics yes, but won't prevent cardiac arrest from hypovolemia.
+D.  Start vasopressors early prior to surgery  (your answer)
+Vasopressors mask hypovolemia and add organ injury; fix the volume first.
+Educational Objective
+•
+Pre-op resuscitation targets: SBP >90, HR <100, UOP >0.5 mL/kg/hr
+•
+Viable volvulus: time for adequate resuscitation
+•
+Damage control resuscitation: alongside surgery for ongoing hemorrhage
+
+--------------------------------------------------------------------------------
+
+QUESTION 91
+A 65 years old female patient was diagnosed to have hemorrhagic shock due to upper GI bleeding as a result of duodenal ulcer and needed urgent blood transfusion. It was difficult to neither determine the blood group of the patient nor do cross-match as the laboratory service was facing a temporary setback. With which blood type can she be safely transfused without cross-matching?
+
+Choices:
+A. AB-ve
+B. AB+ve  (your answer)
+C. O+ve [CORRECT ANSWER]
+D. A+ve
+
+Explanation:
+Correct answer: C
+C.  O+ve
+You chose B. AB+ve
+Clinical Analysis
+Emergency transfusion without crossmatching uses group O red cells, because they carry no A or B antigens. O-negative is ideal; O-positive is acceptable for men and for women past childbearing age, like this 65-year-old.
+The danger in an ABO-incompatible transfusion comes from the recipient's antibodies attacking the DONOR red cells. Group O cells have no A or B antigen, so they are safe for any ABO group: O is the universal RED-CELL donor.
+Group AB is the universal PLASMA donor (AB plasma has no anti-A or anti-B) and the universal recipient. AB red cells given to an O, A or B patient would be destroyed, causing acute haemolysis.
+Answer update: The original exam key was A (AB-ve). It has been changed to C to match current guidelines.
+Why the Other Options are Incorrect
+A.  AB-ve
+AB red cells carry A and B antigens; any non-AB recipient would haemolyse them.
+B.  AB+ve  (your answer)
+Same problem as AB-negative: AB red cells are only safe for AB recipients.
+D.  A+ve
+A red cells would haemolyse in a group O or B patient; blood group is unknown.
+Educational Objective
+•
+Universal red-cell donor = O (O-neg first choice)
+•
+Universal plasma donor = AB
+•
+O-pos is acceptable for men and post-menopausal women
+
+--------------------------------------------------------------------------------
+
+QUESTION 92
+A 26 Years old female patient came with a complaint of recurrent episodes of epigastric pain mostly after eating meal of 4 years duration. Pain usually gets alleviated after taking PPIs. Associated with this she also has occasional diarrhea which resolves by itself. Endoscopy was done and showed ulcer in the proximal duodenum. Triple contrast CT-Scan of the abdomen showed 2x3cm mass in the head of pancreas. What is the next step of investigation?
+
+Choices:
+A. Endoscopic Biopsy
+B. Fasting Serum glucose level
+C. Fasting Serum glucagon level  (your answer)
+D. Fasting serum Gastrin level [CORRECT ANSWER]
+
+Explanation:
+Correct answer: D
+D.  Fasting serum Gastrin level
+You chose C. Fasting Serum glucagon level
+Clinical Analysis
+Recurrent ulcers + diarrhea + pancreatic mass = Zollinger-Ellison syndrome. Confirm with fasting serum gastrin.
+Gastrinomas (most often in the "gastrinoma triangle" of the duodenum and pancreatic head) secrete gastrin → massive acid output → recalcitrant ulcers (often in unusual locations beyond bulb), reflux, and secretory diarrhea (acid overwhelms pancreatic bicarbonate). 20-30% are part of MEN1 (parathyroid, pituitary, pancreas).
+Diagnosis: fasting serum gastrin (>1000 pg/mL while off PPI is diagnostic; lower with gastric pH <2). Secretin stimulation test: gastrin paradoxically rises in ZES. Localization: CT, MRI, somatostatin receptor scintigraphy (octreoscan), endoscopic USS. Treatment: high-dose PPI for symptom control, surgical resection of tumor, octreotide for metastatic disease.
+Why the Other Options are Incorrect
+A.  Endoscopic Biopsy
+Endoscopic biopsy of pancreatic head difficult; biochemistry first.
+B.  Fasting Serum glucose level
+Glucose: for insulinoma.
+C.  Fasting Serum glucagon level  (your answer)
+Glucagon: for glucagonoma (necrolytic migratory erythema).
+Educational Objective
+•
+ZES: recurrent ulcers + diarrhea ± MEN1
+•
+Diagnosis: fasting gastrin off PPI; secretin stimulation
+•
+Always screen for MEN1 if young or family history
+
+--------------------------------------------------------------------------------
+
+QUESTION 93
+A 19 years old male patient came with complaint of left thigh swelling and pain of 3 months duration. The swelling increased gradually. On examination there is circumferential swelling over left distal thigh which is firm, non-mobile and has smooth surface. He was x-rayed and the radiograph shows a lesion at the distal femur. What is the most likely diagnosis?
+
+Choices:
+A. Chondrosarcoma
+B. Osteosarcoma [CORRECT ANSWER]
+C. Chondroblastoma
+D. Osteoblastoma  (your answer)
+
+Explanation:
+Correct answer: B
+B.  Osteosarcoma
+You chose D. Osteoblastoma
+Clinical Analysis
+Adolescent + distal femur + aggressive bone lesion = osteosarcoma (most common primary malignant bone tumor in young patients).
+Osteosarcoma has bimodal age distribution: adolescents/young adults (10-25, peak growth spurt) and older adults (often Paget-related). Most common location: metaphysis of long bones, distal femur leading, followed by proximal tibia and proximal humerus. Classic X-ray: aggressive periosteal reaction (sunburst, Codman triangle), mixed lytic-sclerotic, soft tissue mass.
+Workup: MRI (local extent, joint involvement), CT chest (mets — lungs are #1 site), bone scan, biopsy by specialist (tract must be excisable). Treatment: neoadjuvant chemo → limb-salvage surgery (or amputation) → adjuvant chemo. Survival ~70% in localized disease.
+Why the Other Options are Incorrect
+A.  Chondrosarcoma
+Chondrosarcoma: older adults (>40); cartilaginous matrix calcifications.
+C.  Chondroblastoma
+Chondroblastoma: epiphyseal, benign, smaller lesion.
+D.  Osteoblastoma  (your answer)
+Osteoblastoma: benign, often in spine.
+Educational Objective
+•
+Osteosarcoma: adolescent + distal femur + sunburst pattern
+•
+Lungs = #1 mets site
+•
+Neoadjuvant chemo → surgery → adjuvant chemo
+
+--------------------------------------------------------------------------------
+
+QUESTION 94
+A 30 years old daily laborer sustained fall down accident from third floor at construction site. He injured his left leg. On examination there was seven by five contaminated wound with exposed comminuted tibia fracture. What would be the first aim in treating this injury?
+
+Choices:
+A. Prevent infection [CORRECT ANSWER]
+B. Restore anatomy  (your answer)
+C. Functional recovery
+D. Soft tissue coverage
+
+Explanation:
+Correct answer: A
+A.  Prevent infection
+You chose B. Restore anatomy
+Clinical Analysis
+Open fracture, contaminated wound — prevent infection FIRST. Osteomyelitis is the worst outcome.
+Gustilo classification of open fractures: I (<1 cm clean), II (1-10 cm moderate), III (>10 cm or severe contamination/segmental/vascular) → IIIA (soft tissue covers bone), IIIB (no soft tissue coverage), IIIC (vascular injury). This 7x5 cm contaminated wound is Gustilo IIIB. Infection risk is the dominant threat — chronic osteomyelitis, non-union, limb loss.
+Order of action: IV antibiotics within 3 hours (reduces infection from 20% to <3%), tetanus prophylaxis, copious irrigation, debridement in OR, fracture stabilization (external fixator for severe contamination), planned soft-tissue coverage (flap), then bony reconstruction. Functional recovery is the endpoint but depends entirely on infection control first.
+Why the Other Options are Incorrect
+B.  Restore anatomy  (your answer)
+Anatomy restoration follows infection control.
+C.  Functional recovery
+Functional recovery is the endpoint, depends on infection control.
+D.  Soft tissue coverage
+Soft tissue coverage is step 3 after debridement and stabilization.
+Educational Objective
+•
+Open fracture: antibiotics within 3 hours
+•
+Gustilo III: external fixator, then planned coverage
+•
+"Solution to pollution is dilution" — copious irrigation
+
+--------------------------------------------------------------------------------
+
+QUESTION 95
+A 17 years old male sustained road traffic accident. He injured his left thigh. On examination the left limb was 5 cm shorter than the right and there was swelling and tenderness. Radiograph showed proximal femur shaft fracture. What is the definitive appropriate stabilization method?
+
+Choices:
+A. Hip spica cast  (your answer)
+B. External fixator
+C. Intramedullary nail [CORRECT ANSWER]
+D. Skeletal traction
+
+Explanation:
+Correct answer: C
+C.  Intramedullary nail
+You chose A. Hip spica cast
+Clinical Analysis
+Adolescent or adult femoral shaft fracture → rigid intramedullary nail. Gold standard, allows early mobilization.
+Femoral shaft fracture management by age: 0-5 years hip spica cast; 5-11 flexible (elastic) IM nail; ≥12 years rigid IM nail. At 17, the patient has nearly adult anatomy and a rigid reamed IM nail is the standard. Advantages: load-sharing, allows early weight bearing, controls length and rotation, low infection rate, excellent union rates.
+External fixator is for damage control in polytrauma, severe open fractures, or temporary stabilization. Skeletal traction is largely historical for definitive treatment (still used as a temporary measure when nail equipment unavailable). Hip spica is too restrictive for adolescents.
+Why the Other Options are Incorrect
+A.  Hip spica cast  (your answer)
+Hip spica for younger children.
+B.  External fixator
+External fixator temporary, not definitive for closed adult femur.
+D.  Skeletal traction
+Skeletal traction outdated as definitive treatment.
+Educational Objective
+•
+Adolescent/adult femoral shaft: rigid IM nail (gold standard)
+•
+Children 5-11: flexible IM nail
+•
+External fixator: damage control or severe open fractures
+
+--------------------------------------------------------------------------------
+
+QUESTION 96
+A 9 months male infant presented with a bulging mass on the right groin area after his family noticed it while they changed his diaper. On examination, the right testicular cord was palpable and thicker. The mass was reducible while the baby lying supine and bowel sound heard. What is the most likely diagnosis?
+
+Choices:
+A. Inguinal hernia [CORRECT ANSWER]
+B. Communicating hydrocele
+C. Undescended testis  (your answer)
+D. Lipoma
+
+Explanation:
+Correct answer: A
+A.  Inguinal hernia
+You chose C. Undescended testis
+Clinical Analysis
+Reducible groin mass + bowel sounds + thickened cord in an infant = indirect inguinal hernia. Right side, processus vaginalis patency.
+Pediatric inguinal hernias are almost all indirect (patent processus vaginalis), more common on the right (right testis descends later, processus stays patent longer), more common in boys. Reducible with supine positioning, bowel sounds audible, thick cord — all consistent. Surgical repair (high ligation, "herniotomy") is the standard, scheduled within weeks of diagnosis given incarceration risk.
+Communicating hydrocele: same mechanism (patent processus) but only fluid herniates → transilluminates, no bowel sounds, painless, may fluctuate with activity. Undescended testis: empty scrotum, testis not palpable in scrotum.
+Why the Other Options are Incorrect
+B.  Communicating hydrocele
+Hydrocele: fluid only, transilluminates, no bowel sounds.
+C.  Undescended testis  (your answer)
+Undescended testis: absent from scrotum, no mass usually.
+D.  Lipoma
+Lipoma: not reducible, no bowel sounds, no diaper-related change.
+Educational Objective
+•
+Pediatric inguinal hernia: patent processus, right > left, M > F
+•
+Reducible + bowel sounds = bowel in sac
+•
+Surgical repair (herniotomy) within weeks
+
+--------------------------------------------------------------------------------
+
+QUESTION 97
+An 18 years old male patient was admitted 15 days back for the diagnosis of 10% full thickness burn accident over the upper back. He was on wound care and the wound became clean. Skin graft was done and the patient was transferred to the ward. The dressing was clean and the patient lies supine most of the time. On the fifth day, the dressing was changed but the graft was failed. What is the most likely cause for graft failure in this patient?
+
+Choices:
+A. Infection  (your answer)
+B. Hematoma
+C. Shear force [CORRECT ANSWER]
+D. Anemia
+
+Explanation:
+Correct answer: C
+C.  Shear force
+You chose A. Infection
+Clinical Analysis
+Graft on the upper back + supine positioning = constant pressure and shear. Shear force is the cause — it disrupts neovascularization.
+Skin graft survival depends on three phases: plasmatic imbibition (first 48 hours — nutrition from wound bed serum), inosculation (48-72 hours — capillary connections form), revascularization (>72 hours). The graft-bed interface is fragile during this period; shear movement disrupts the developing capillary network and the fibrin adhesion layer.
+A graft on the upper back of a patient lying supine experiences shear with every roll, every movement, every shift of body weight against the bed. Prevention: bolster dressings (tie-over bolster), pressure-relieving devices, prone or lateral positioning if possible, immobilization. The wound bed was clean (excludes infection); careful technique excludes hematoma; otherwise stable patient excludes anemia as primary driver.
+Why the Other Options are Incorrect
+A.  Infection  (your answer)
+Dressing was clean — infection unlikely.
+B.  Hematoma
+Hematoma would have shown blood under the graft sooner.
+D.  Anemia
+Anemia can impair healing but the mechanical setup points to shear.
+Educational Objective
+•
+Graft survival: imbibition → inosculation → revascularization
+•
+Shear force in the first 5 days = graft loss
+•
+Prevent with bolster, positioning, immobilization
+
+--------------------------------------------------------------------------------
+
+QUESTION 98
+A 32 years old commercial sex worker came with a cauliflower like lesion over the genitalia of 6 months. Which of the following strains are usually associated with this condition?
+
+Choices:
+A. HPV 5 and 8  (your answer)
+B. HPV 11 and 6 [CORRECT ANSWER]
+C. HPV 16 and 18
+D. HPV 2 and 4
+
+Explanation:
+Correct answer: B
+B.  HPV 11 and 6
+You chose A. HPV 5 and 8
+Clinical Analysis
+Cauliflower genital warts (condyloma acuminata) = LOW-RISK HPV 6 and 11. High-risk strains (16, 18) cause cancer, not warts.
+HPV strain map: 6 and 11 — condyloma acuminata (genital warts), laryngeal papillomas; 16 and 18 — cervical, anal, oropharyngeal cancers (high-risk oncogenic strains, plus 31, 33, 45, 52, 58); 2 and 4 — common skin warts (verruca vulgaris); 5 and 8 — epidermodysplasia verruciformis (rare; can progress to SCC).
+Treatment of genital warts: patient-applied (podofilox, imiquimod, sinecatechins) or clinician-applied (TCA, cryotherapy, surgery, laser). HPV vaccine (Gardasil 9 covers 6, 11, 16, 18, 31, 33, 45, 52, 58) prevents both warts and cancer-causing strains. Screen for other STIs.
+Why the Other Options are Incorrect
+A.  HPV 5 and 8  (your answer)
+HPV 5, 8: epidermodysplasia verruciformis.
+C.  HPV 16 and 18
+HPV 16, 18: oncogenic, not the wart strains.
+D.  HPV 2 and 4
+HPV 2, 4: common skin warts.
+Educational Objective
+•
+
+--------------------------------------------------------------------------------

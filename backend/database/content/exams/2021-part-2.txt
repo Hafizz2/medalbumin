@@ -1,0 +1,2791 @@
+2021 EXAM PART 2
+================================================================================
+
+Formatted questions: 95
+Note: Repeated questions in the uploaded source have been removed. Questions have been renumbered sequentially.
+Choices are consolidated from the answer and explanation sections. The correct answer is marked; no choices have been invented.
+
+QUESTION 1
+A 22 year old patient presented with red macules and papules on the trunk and extremities symmetrically of 5 days duration. She was taking non-specific oral medication for an infection. What is the drug responsible for such reaction?
+
+Choices:
+A. Azithromycin (your answer)
+B. Ciprofloxacin
+C. Tetracycline
+D. Co-trimoxazole [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+Co-trimoxazole (sulfonamide) is the most common cause of morbilliform drug eruption — a symmetric erythematous maculopapular rash across the trunk and limbs.
+The presentation is a classic morbilliform (measles-like) drug eruption: symmetric, erythematous macules and papules appearing 1–2 weeks after starting an antibiotic. Sulfonamide-containing drugs, especially co-trimoxazole, are the top culprits for this reaction overall, and the risk is amplified in HIV-positive patients.
+Tetracycline causes photosensitivity rather than morbilliform rash. Azithromycin and ciprofloxacin are rarely associated with this pattern. In severe cases, co-trimoxazole-induced eruptions can progress to Stevens-Johnson Syndrome or TEN.
+Why the Other Options are Incorrect
+Azithromycin is rarely associated with morbilliform eruptions.
+Ciprofloxacin infrequently causes this pattern of drug rash.
+Tetracycline causes photosensitivity reactions, not morbilliform rash.
+Educational Objective
+•
+Morbilliform rash order of frequency: Co-trimoxazole > Amoxicillin/ampicillin > Beta-lactams > Anticonvulsants
+•
+SJS/TEN risk: Always consider with sulfonamides — watch for mucosal involvement
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 2
+A 59 year old male presented with a skin lesion of 1 year duration with weight loss and anorexia. On examination: darkly pigmented plaque with central fungating ulcer on the left plantar area and bilateral palpable inguinal lymph nodes. Skin biopsy showed oval to round cells with atypia and darkly pigmented cytoplasm. What is the most likely diagnosis?
+
+Choices:
+A. Pigmented basal cell carcinoma
+B. Acral lentiginous melanoma [CORRECT ANSWER]
+C. Squamous cell carcinoma
+D. Merkel cell carcinoma
+
+Explanation:
+Clinical Analysis
+A darkly pigmented, ulcerating plantar lesion with inguinal nodal metastasis and pigmented atypia on biopsy is the hallmark presentation of acral lentiginous melanoma.
+Acral lentiginous melanoma arises on the palms, soles, and nail beds — "acral" surfaces. It is the most common type of melanoma in dark-skinned (African and Asian) populations. The plantar location, fungating ulceration, bilateral inguinal lymphadenopathy (Stage III), and systemic features (weight loss, anorexia) all fit an advanced acral melanoma.
+Histology is confirmatory: oval-to-round melanocytes with nuclear atypia and darkly pigmented cytoplasm (melanin-laden). SCC would show polygonal squamous cells with keratinization; BCC shows palisading basaloid cells without heavy pigmentation.
+Why the Other Options are Incorrect
+Pigmented BCC lacks the deeply atypical melanocytic histology and rarely ulcerates so aggressively.
+SCC on the plantar surface would show squamous/keratinizing cells, not pigmented oval cells.
+Merkel cell carcinoma is a neuroendocrine tumor; it does not produce melanin pigmentation.
+Educational Objective
+•
+Acral lentiginous melanoma = most common melanoma in dark-skinned populations
+•
+Location mnemonic: Acral = Palms, Soles, Nail beds
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 3
+A 34 year old known asthmatic patient presented with newly erupting skin lesions over the arms and legs of two weeks duration. On evaluation: erythematous and edematous plaques topped with vesicles and erosions over antecubital and popliteal fossae bilaterally. What is the most likely diagnosis?
+
+Choices:
+A. Allergic contact dermatitis
+B. Irritant contact dermatitis
+C. Atopic dermatitis [CORRECT ANSWER]
+D. Steven Johnson syndrome
+
+Explanation:
+Clinical Analysis
+Bilateral flexural eczema (antecubital and popliteal fossae) in a patient with asthma is the pathognomonic presentation of atopic dermatitis.
+Atopic dermatitis is an IgE-mediated, chronic inflammatory skin disease strongly associated with the atopic triad: asthma, atopic dermatitis, and allergic rhinitis. The flexural distribution — bilateral antecubital and popliteal fossae — is pathognomonic in adults. The morphology (erythematous edematous plaques with vesicles and erosions) reflects acute eczema.
+Contact dermatitis (allergic or irritant) occurs at the exact site of allergen or irritant exposure and would not be bilaterally symmetric at the flexures without a specific exposure history. SJS involves mucosal erosions, target lesions, and widespread epidermal detachment — far more acute and severe than this presentation.
+Why the Other Options are Incorrect
+Allergic contact dermatitis occurs at the precise site of allergen contact, not symmetrically at flexures.
+Irritant contact dermatitis requires a clear irritant exposure history and is not flexural.
+SJS features mucosal involvement and epidermal detachment — absent here.
+Educational Objective
+•
+Atopic triad: Asthma + Atopic dermatitis + Allergic rhinitis
+•
+Flexural eczema in adults = antecubital/popliteal fossa distribution
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 4
+A 28 year old known RVI patient on HAART presented with abrupt generalized skin rash of 5 days, fever, myalgia and arthralgia. Temp=38.8°C. Multiple vesicles, erosions and crusts over face and trunk. Tzanck smear from the vesicles revealed multinucleated giant cells. What is the most likely etiology?
+
+Choices:
+A. Measles
+B. Varicella [CORRECT ANSWER]
+C. Syphilis (your answer)
+D. Tuberculosis
+
+Explanation:
+Clinical Analysis
+Generalized vesicular rash in multiple simultaneous stages (vesicles + erosions + crusts) with multinucleated giant cells on Tzanck smear points directly to varicella (VZV) in an immunocompromised patient.
+Varicella (chickenpox) is characterized by lesions in different stages simultaneously — vesicles, erosions, and crusts — at the same time across the face and trunk. This differs from herpes zoster, which is dermatomal. The Tzanck smear finding of multinucleated giant cells is pathognomonic for herpesvirus infections (both VZV and HSV). In an HIV/AIDS patient on HAART, VZV can reactivate or primary varicella can occur due to residual immunosuppression.
+Syphilis causes maculopapular rash (secondary syphilis), not vesicular lesions. TB does not cause a vesicular rash. Measles causes Koplik spots and a morbilliform (not vesicular) rash.
+Why the Other Options are Incorrect
+Measles causes morbilliform (not vesicular) rash with Koplik spots.
+Secondary syphilis presents as a maculopapular rash — not vesicular with Tzanck positivity.
+TB does not cause an acute vesicular skin eruption.
+Educational Objective
+•
+Varicella: Lesions in all stages simultaneously (vs. zoster: dermatomal)
+•
+Tzanck smear multinucleated giant cells = any herpesvirus (VZV or HSV)
+•
+Treatment in immunocompromised: IV Acyclovir
+
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 5
+A 25 year old known HIV-AIDS patient was referred for evaluation of mildly itchy skin lesions of 2 weeks. On examination: multiple annular plaques with central clearing and peripheral erythematous papules and tiny pustules. What is the most appropriate diagnostic test?
+
+Choices:
+A. Skin biopsy (your answer)
+B. VDRL
+C. Microscopy with 5 percent KOH [CORRECT ANSWER]
+D. Microscopy with modified Zheil Nelson staining
+
+Explanation:
+Clinical Analysis
+Annular plaques with central clearing and an active scaly-pustular border in an HIV patient are classic for tinea corporis — diagnosed with 5% KOH microscopy to reveal fungal hyphae.
+Tinea corporis (dermatophytosis) produces the characteristic "ringworm" pattern: annular plaques with central clearing and an active erythematous border with papules and pustules. It is more prevalent and extensive in immunocompromised patients. KOH preparation dissolves keratin, exposing fungal hyphae and spores under microscopy — rapid, inexpensive, and ~70–80% sensitive.
+Skin biopsy is reserved for atypical or KOH-negative cases. VDRL tests for syphilis, which does not cause annular plaque with central clearing. Modified Ziehl-Neelsen stains acid-fast organisms (TB, atypical mycobacteria), not fungi.
+Why the Other Options are Incorrect
+Biopsy is more invasive and reserved for atypical or KOH-negative presentations.
+VDRL tests for syphilis, which does not produce this annular pattern.
+Modified ZN staining targets acid-fast organisms, not dermatophytes.
+Educational Objective
+•
+Annular plaque with central clearing = classic tinea corporis ("ringworm")
+•
+KOH prep: dissolves keratin → reveals hyphae and spores
+•
+Definitive: fungal culture (slower but more specific)
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 6
+A 27 year old female patient with hypothyroidism came with asymptomatic whitening of the finger tips. On examination: depigmented macules and patches over the finger tips and lower lip. What is the most likely cause of the depigmentation?
+
+Choices:
+A. Decrease in size of melanosomes (your answer)
+B. Decrease in functions of melanocytes
+C. Absence of melanosomes
+D. Absence of melanocytes [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+Vitiligo — autoimmune destruction of melanocytes — causes complete depigmentation in acral and perioral sites, and clusters with other autoimmune diseases such as Hashimoto's thyroiditis.
+Vitiligo occurs when autoreactive CD8+ T cells destroy melanocytes in the basal epidermis, leaving no cells to produce melanin — hence chalk-white depigmented patches on Wood's lamp, and absent melanocytes on biopsy. The association with autoimmune hypothyroidism (Hashimoto's) is a hallmark "autoimmune cluster" (vitiligo + thyroid disease + T1DM + Addison's + pernicious anemia).
+In albinism, melanocytes are present but cannot synthesize melanin due to absent melanosomes or defective tyrosinase. In pityriasis versicolor, the function of melanocytes is reduced (not absent cells). Vitiligo specifically = melanocytes destroyed and absent.
+Why the Other Options are Incorrect
+Decreased melanosome size describes partial pigmentation disorders, not complete depigmentation.
+Decreased melanocyte function characterizes pityriasis versicolor.
+Absent melanosomes with present melanocytes describes albinism.
+Educational Objective
+•
+Vitiligo = absence of melanocytes (autoimmune destruction)
+•
+Albinism = absent melanosomes, melanocytes still present
+•
+Autoimmune cluster: vitiligo + Hashimoto's + T1DM + Addison's
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 7
+A 24 year old male presented with a painless genital ulcer of 1 week duration after unprotected sex a month back. He has a non-tender, indurated ulcer with a clean base over the shaft of the penis and contralateral inguinal lymphadenopathy with rubbery consistency. VDRL serology is non-reactive. What is the next appropriate investigation?
+
+Choices:
+A. FNA from the lymph node (your answer)
+B. Rapid plasma reagin test
+C. Urine microscopy
+D. Treponemal hemagglutination assay [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+A painless, indurated ulcer with clean base and rubbery inguinal adenopathy is a syphilitic chancre; a non-reactive VDRL in early primary syphilis must be followed by a specific treponemal test (TPHA) to confirm.
+Primary syphilis (chancre) classically presents as a painless, indurated, clean-based genital ulcer with ipsilateral non-tender rubbery lymphadenopathy. VDRL is a non-treponemal test that can be falsely negative in the early window period of primary syphilis before antibodies have reached detectable levels.
+TPHA (Treponema pallidum hemagglutination assay) is a specific treponemal test that detects antibodies directly against T. pallidum antigens. It is more sensitive than VDRL in early primary syphilis and remains positive for life after infection. FNA is for fluctuant or suspected malignant nodes. RPR is another non-treponemal test — also likely negative in the window period.
+Why the Other Options are Incorrect
+FNA is reserved for fluctuant, suppurative, or suspected malignant nodes — not the rubbery, non-tender nodes of primary syphilis.
+RPR is another non-treponemal test; likely also negative in early window period — same problem as VDRL.
+Urine microscopy has no role in diagnosing genital ulcer disease.
+Educational Objective
+•
+Non-reactive VDRL + classic chancre → go to treponemal test (TPHA/TPPA)
+•
+TPHA remains positive for life after syphilis
+•
+Window period: treponemal tests become positive before non-treponemal tests
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 8
+A 6 year old female child presented to ER with worsening shortness of breath of 3 weeks duration. She has stridor, BP=100/70, PR=119bpm, RR=32bpm, SpO2=86%. Fiberoptic examination showed a globular, smooth, vallecular mass pushing the epiglottis posteriorly and obscuring the laryngeal inlet. Oro-tracheal intubation was tried but failed. What is the BEST NEXT STEP for securing airway?
+
+Choices:
+A. Submental intubation (your answer)
+B. Needle cricothyrotomy
+C. Open cricothyrotomy
+D. Tracheostomy [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+Failed intubation in a child with a supraglottic mass and critical hypoxia requires tracheostomy — the definitive surgical airway below the obstruction — because open cricothyrotomy is contraindicated in children under 8.
+With a vallecular mass obscuring the laryngeal inlet and failed orotracheal intubation, a surgical airway is mandatory. In children younger than 8 years, open cricothyrotomy risks subglottic stenosis and is generally avoided. Tracheostomy creates a definitive airway below the level of supraglottic obstruction and is the preferred surgical airway in this scenario.
+Needle cricothyrotomy provides only short-term oxygenation (jet ventilation for minutes) and is not a definitive airway. Submental intubation is a niche technique for maxillofacial surgery with intact laryngeal anatomy — not applicable here.
+Why the Other Options are Incorrect
+Submental intubation is for maxillofacial surgery where the larynx is patent — not for supraglottic obstruction.
+Needle cricothyrotomy provides minutes of oxygenation, not a definitive airway.
+Open cricothyrotomy risks subglottic stenosis in children under 8 and is contraindicated here.
+Educational Objective
+•
+Children <8 years: Open cricothyrotomy avoided → tracheostomy preferred
+•
+Needle cricothyrotomy = temporary bridge only, not definitive
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 9
+A 40 year old female presented with swelling behind right ear of 3 years duration. Over the past 6 months the swelling is growing fast. On examination: firm, mobile 6x5cm anterior pre-auricular mass. What is the best next step?
+
+Choices:
+A. FNA cytology [CORRECT ANSWER]
+B. Neck Ultrasound
+C. Neck CT with contrast
+D. Excisional biopsy
+
+Explanation:
+Clinical Analysis
+For any parotid mass, FNA cytology is the first-line investigation — open biopsy risks facial nerve injury and is never performed on the parotid gland.
+This is a pre-auricular mass with recent accelerated growth — strongly suspicious for a parotid gland tumor (pleomorphic adenoma undergoing malignant change, or primary parotid malignancy such as mucoepidermoid carcinoma). FNA cytology is minimally invasive, provides cytological diagnosis, guides surgical planning, and has ~80–90% sensitivity for parotid malignancy.
+Excisional biopsy of the parotid is dangerous because CN VII (facial nerve) runs through the gland — open biopsy risks permanent facial palsy. The correct sequence is: FNA first → if malignant → superficial parotidectomy with facial nerve preservation. Ultrasound characterizes the mass (solid vs. cystic) but cannot provide histological diagnosis. CT follows FNA for surgical planning.
+Why the Other Options are Incorrect
+Ultrasound identifies solid vs. cystic but cannot replace cytological tissue diagnosis.
+CT with contrast is useful for surgical planning but is not the first investigative step.
+Open biopsy risks irreversible facial nerve injury — absolutely contraindicated for parotid masses.
+Educational Objective
+•
+Parotid mass → FNA FIRST, NEVER open biopsy (facial nerve runs through it)
+•
+FNA → malignant → superficial parotidectomy with CN VII preservation
+
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 10
+A 6 year old child presented with ear pain of a day duration. Initially throbbing and waking him from sleep, then became dull aching with high grade intermittent fever. He is fully vaccinated. Otoscopic examination: bulged, vascular injected tympanic membrane with air fluid level. What is the most likely etiologic agent?
+
+Choices:
+A. Parainfluenza virus
+B. Hemophilus influenza type B
+C. Streptococcus pneumoniae [CORRECT ANSWER]
+D. Staphylococcus aureus
+
+Explanation:
+Clinical Analysis
+Streptococcus pneumoniae remains the leading bacterial cause of acute otitis media even in fully vaccinated children, as vaccine coverage does not include all pneumococcal serotypes.
+Acute otitis media (bulging, injected TM with air-fluid level, otalgia, high fever) is most commonly caused by Streptococcus pneumoniae (~40–50% of cases), even in vaccinated children, because PCV covers major but not all serotypes — breakthrough infections with non-vaccine serotypes still occur. Second most common is non-typeable Haemophilus influenzae, third is Moraxella catarrhalis.
+Haemophilus influenzae type B (Hib) is covered by the Hib vaccine and primarily causes meningitis and epiglottitis — AOM from Hib type B is uncommon in vaccinated children. Staphylococcus aureus is more associated with otitis externa. Parainfluenza causes viral URTIs but is not the primary bacterial AOM pathogen.
+Why the Other Options are Incorrect
+Parainfluenza is a viral URTI pathogen, not a primary bacterial AOM agent.
+Hib vaccination is in the schedule; AOM from Hib type B is rare in vaccinated children.
+S. aureus is primarily associated with otitis externa, not acute otitis media.
+Educational Objective
+•
+AOM bacteria order: S. pneumoniae > Non-typeable H. influenzae > M. catarrhalis
+•
+Vaccinated ≠ immune to all pneumococcal serotypes
+
+
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 11
+A 16 year old female presented with scanty left side foul smelling ear discharge since childhood, initially white and odorless. Otoscope shows subtotal tympanic perforation with whitish flakes in the middle ear; Rinne negative and Weber lateralization to the left ear. What is the most likely diagnosis?
+
+Choices:
+A. Cholesteatoma [CORRECT ANSWER]
+B. Chronic mastoiditis (your answer)
+C. Chronic supportive otitis media
+D. Tympanosclerosis
+
+Explanation:
+Clinical Analysis
+Long-standing foul-smelling ear discharge with whitish keratin flakes visible in the middle ear on otoscopy is the hallmark of cholesteatoma.
+Cholesteatoma is an aberrant collection of keratinizing squamous epithelium in the middle ear. It presents with chronic foul-smelling discharge (keratin debris + secondary infection), tympanic membrane perforation, and whitish flakes (keratin debris) in the middle ear cavity — exactly as described. Conductive hearing loss results from ossicular erosion.
+Chronic mastoiditis and CSOM may also cause chronic discharge, but the pathognomonic finding here is the white flakes in the middle ear, which are keratin debris from cholesteatoma. Tympanosclerosis presents as white calcified plaques on the TM without foul discharge. Treatment requires mastoidectomy.
+Answer update: The original stem said Weber lateralised to the RIGHT ear. With left-sided disease and a negative Rinne on the left (conductive loss), Weber goes to the LEFT, so the stem has been corrected.
+Why the Other Options are Incorrect
+Chronic mastoiditis causes post-auricular tenderness/swelling but not visible white flakes in the middle ear.
+CSOM causes mucopurulent discharge but not keratin flakes in the middle ear.
+Tympanosclerosis presents as white calcified plaques on the TM, not foul discharge with middle ear debris.
+Educational Objective
+•
+Whitish flakes (keratin) in middle ear = cholesteatoma
+•
+Dangerous: erodes ossicles, mastoid, labyrinth, and can reach the brain
+•
+Treatment: mastoidectomy (surgery)
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 12
+A 40 year old male patient presented with vertigo of 3 days duration which often follows body position change and stays for about 30 seconds with no associated hearing loss or tinnitus. What is the most likely diagnosis?
+
+Choices:
+A. Benign paroxysmal positional vertigo [CORRECT ANSWER]
+B. Acute Serious labyrinthitis
+C. Meniere disease
+D. Acute Viral vestibulitis
+
+Explanation:
+Clinical Analysis
+Brief (<1 minute) position-triggered vertigo without hearing loss or tinnitus is the classic triad of BPPV — caused by displaced otoconia in the posterior semicircular canal.
+BPPV is the most common cause of vertigo: episodes triggered by head position changes (rolling over, looking up), lasting seconds to under 1 minute, with no cochlear symptoms (no hearing loss, no tinnitus). The Dix-Hallpike test reproduces the vertigo and reveals characteristic rotatory nystagmus. Treatment is the Epley maneuver (canalith repositioning).
+Menière's disease requires all three features of its triad: vertigo (lasting minutes to hours) + sensorineural hearing loss + tinnitus — none of which are present here. Vestibulitis and labyrinthitis typically cause prolonged continuous vertigo, not brief positional episodes.
+Why the Other Options are Incorrect
+Acute labyrinthitis causes prolonged continuous vertigo with or without hearing loss — not brief positional episodes.
+Menière's disease requires the full triad: prolonged vertigo + hearing loss + tinnitus.
+Viral vestibulitis causes sustained rotatory vertigo, not brief position-triggered episodes.
+Educational Objective
+•
+BPPV: position-triggered, <1 minute, no hearing loss, no tinnitus
+•
+Diagnosis: Dix-Hallpike test → rotatory geotropic nystagmus
+•
+Treatment: Epley maneuver (canalith repositioning)
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 13
+A 4 year old male child was brought to ER after he inserted a peanut into his right ear 6 hours back. On otoscopic examination, the peanut is visible at the right external auditory canal at level of the isthmus. What is the best tool to remove the peanut?
+
+Choices:
+A. Magill forceps
+B. Ear loop
+C. Crocodile forceps (your answer)
+D. Ear hook [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+A round, organic foreign body (peanut) impacted at the isthmus is best removed with an ear hook — passed beyond the object and withdrawn to pull it out from behind, without the risk of pushing it deeper.
+Peanuts are organic and absorb water, so irrigation is absolutely contraindicated (swelling worsens impaction). At the isthmus (the narrowest part of the ear canal), the ear hook is ideal: it can be slipped past the round object and then withdrawn to dislodge it from behind — avoiding the risk of pushing it deeper.
+Crocodile (alligator) forceps work well for soft, graspable objects but not for hard, round objects that can be pushed further in. Magill forceps are for airway foreign bodies. An ear loop is similar to a hook but less effective for objects firmly lodged at the isthmus.
+Why the Other Options are Incorrect
+Magill forceps are designed for airway (laryngeal/tracheal) foreign bodies, not ear canal.
+An ear loop is less suited to a hard, round, impacted peanut at the isthmus.
+Crocodile forceps may push a hard round object deeper rather than extracting it.
+Educational Objective
+•
+Organic FBs (peanut, bean): NEVER irrigate — they swell
+•
+Ear hook: pass BEYOND the object, then withdraw to pull it out
+•
+Crocodile forceps: for soft, graspable objects only
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 14
+A 14 year old male child presented with mild intermittent right side nasal bleeding following episodes of common cold during dry season. No other pertinent history. What is the most likely site of the bleeding?
+
+Choices:
+A. Roof of ethmoid
+B. Sphenopalatine area
+C. Anterio-inferior septum [CORRECT ANSWER]
+D. Inferior turbinate
+
+Explanation:
+Clinical Analysis
+Little's area (Kiesselbach's plexus) on the anterio-inferior nasal septum is the most common site of anterior epistaxis in children and adolescents, especially during dry seasons.
+Kiesselbach's plexus is a rich anastomotic network of five arteries on the anterio-inferior nasal septum, lying superficially and easily accessible. It dries out in dry weather, causing mucosal crusting and cracking, which leads to mild intermittent bleeding — exactly as described. This is the most common site of epistaxis in young patients.
+The sphenopalatine artery is the source of posterior epistaxis, which is more severe and occurs in older hypertensive patients. Ethmoid roof bleeding is rarer and typically from trauma. Inferior turbinate bleeding is uncommon as the sole source.
+Why the Other Options are Incorrect
+Ethmoid roof bleeding is rare and typically associated with trauma or tumors.
+Sphenopalatine area causes severe posterior epistaxis, not mild intermittent bleeding in a teenager.
+Inferior turbinate is not a common isolated source of epistaxis.
+Educational Objective
+•
+Anterior epistaxis in youth = Little's area (Kiesselbach's plexus) on anterio-inferior septum
+•
+Posterior epistaxis = sphenopalatine artery (older, hypertensive, more severe)
+•
+Treatment of anterior: pressure → packing → cauterization if recurrent
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 15
+A physician mistakenly ordered wrong medication contraindicated for the patient. The patient later developed serious adverse events. On recovery, the patient asks his physician why he became so ill. What should be the physician's most appropriate response?
+
+Choices:
+A. Explicitly deny the error and its consequences (your answer)
+B. Explain to the patient as such event can happen in few patients
+C. Explain to him as it happened following wrong routes of administration
+D. Explicitly acknowledge and explain the error and its consequences [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+Physicians have an absolute duty of candor — medical errors must be fully and honestly disclosed to patients, including what happened, why, and what is being done about it.
+The duty of candor is a cornerstone of medical ethics: when a medical error causes harm, the physician must explicitly acknowledge the error, explain its consequences, apologize, and outline steps to prevent recurrence. The patient has a fundamental right to know what happened to their body.
+Denying the error (option A) is active deception — a major ethical and legal violation. Minimizing it as something that "can happen in few patients" (option B) evades personal responsibility. Misattributing it to the wrong route of administration (option C) is inaccurate and evasive. Only option D fulfills the physician's ethical obligation.
+Why the Other Options are Incorrect
+Explicit denial of the error is deception — a serious ethical violation.
+Minimizing as a random event evades personal accountability for the specific error.
+Blaming the route of administration is inaccurate if the real error was the wrong drug.
+Educational Objective
+•
+Duty of candor: disclose medical errors honestly and completely
+•
+Disclosure includes: what happened, how it caused harm, what's being done, future prevention
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 16
+n a public hospital support group for substance abuse, religion comes up as a topic. One patient says "God takes care of us all." Another says "There is no God." The group facilitator is devoutly religious with a deep faith in God. What is the facilitator's best course of action?
+
+Choices:
+A. Explain to the group that this topic is inappropriate for the discussion (your answer)
+B. Quickly change topics without explanation
+C. Attempt to persuade them on your belief
+D. Facilitate continuation discussion holding neutrality [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+A support group facilitator must maintain therapeutic neutrality on personal, political, and religious matters regardless of their own beliefs — imposing personal views on vulnerable patients is a professional boundary violation.
+Religious and spiritual themes can be therapeutically meaningful in substance abuse recovery groups. The facilitator's role is to hold the space for patients to express and explore diverse perspectives — not to impose, validate, or invalidate any viewpoint. Maintaining neutrality while facilitating the discussion respects patient diversity and preserves the therapeutic relationship.
+Shutting down the topic (options A or B) may disrespect patients' experiences and waste a therapeutic opportunity. Attempting to persuade (option C) violates professional boundaries by imposing the facilitator's beliefs on vulnerable patients — this is unethical.
+Why the Other Options are Incorrect
+Abruptly labeling spiritual discussion as inappropriate may invalidate meaningful patient experiences.
+Changing topic without explanation is avoidant and misses a therapeutic opportunity.
+Persuading patients to adopt the facilitator's religious beliefs is a boundary violation.
+Educational Objective
+•
+Facilitator rule: Neutral, non-imposing, and therapeutically guided
+•
+Personal religious beliefs = irrelevant to group therapy facilitation
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 17
+You operated on a patient for removal of a large intracranial hemorrhage. The patient remained in a coma and was transferred to ICU. On the third day of ICU stay, while you are making rounds in ICU, the patient arrests and dies. As you exit the ICU, you meet the patient's wife. How should the bad news be disclosed?
+
+Choices:
+A. Inform her to gather her family (your answer)
+B. Let the ICU staff tell her
+C. Escort her to a private room and disclose [CORRECT ANSWER]
+D. Inform her husband's death on the spot
+
+Explanation:
+Clinical Analysis
+Breaking news of death requires a private, quiet setting — never in a hallway — where the family member can receive the news with dignity, privacy, and physician support.
+The SPIKES protocol for breaking bad news begins with Setting: a private room is essential for delivering news of death. The hallway or ICU exit is not appropriate — it offers no privacy, no chance for the family to grieve naturally, and no opportunity for the physician to provide emotional support or answer questions.
+Delegating this responsibility to ICU staff is inappropriate; the operating surgeon is the responsible physician and must deliver the news personally. Telling the wife on the spot in the corridor is impersonal and denies her the dignity of a private space. Gathering all family first is sometimes appropriate, but when the wife is right there, immediate private disclosure takes priority.
+Why the Other Options are Incorrect
+Gathering family can be appropriate but should not delay disclosure when the spouse is immediately available.
+The responsible surgeon must deliver the news — delegation to nursing staff is inappropriate.
+Delivering news of death in a public corridor disrespects the patient's family and is impersonal.
+Educational Objective
+•
+SPIKES for bad news: Setting → Perception → Invitation → Knowledge → Empathy → Summary
+•
+Death notification = private room + responsible physician + compassionate delivery
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 18
+A colleague regularly talks about her personal problems at workplace and mentions details of her impending divorce even to patients. What is the most appropriate measure?
+
+Choices:
+A. Inform to her supervisor to help her find counseling service [CORRECT ANSWER]
+B. Ignore her as her problems aren't yours
+C. Advise her to talk to someone who cares to listen
+D. Tell her to get help from a counselor
+
+Explanation:
+Clinical Analysis
+Sharing personal problems — including divorce details — with patients is a professional boundary violation that requires supervisor involvement to protect patients and get the colleague appropriate support.
+Disclosing personal information to patients crosses professional boundaries: patients come for care, not to hear about providers' personal difficulties. This behavior compromises patient-centered care and can damage the therapeutic relationship. Informing the supervisor is the appropriate channel because it simultaneously protects patients from the unprofessional behavior and ensures the colleague is connected with institutional support (employee assistance programs, counseling).
+Ignoring the behavior (option B) fails to protect patients. Simply advising her personally (options C or D) may not address the boundary violation with patients or ensure adequate support. Supervisor involvement provides both accountability and help.
+Why the Other Options are Incorrect
+Ignoring behavior that affects patient care is negligent.
+Informal advice does not address the patient care impact or ensure the colleague gets help.
+Telling her to get help alone leaves the boundary violation with patients unaddressed.
+Educational Objective
+•
+Professional boundary violation with patients → supervisor notification is the correct channel
+•
+Goal: protect patients AND support the colleague, not punish
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 19
+A 62 year old man had tumor biopsy of the thalamus diagnosed as Glioblastoma. As you exited the OR, his son begged you not to tell the diagnosis to his father because "the knowledge would kill him even faster." A family gathering is scheduled for that afternoon. What is the best way to handle this situation?
+
+Choices:
+A. Honor the request of the son who is protecting his beloved father from the bad news
+B. Withhold informing the patient until the family gathering happened
+C. Ask the patient how he wants to be informed about his disease [CORRECT ANSWER]
+D. Discuss with the rest of the family member on how to handle the information
+
+Explanation:
+Clinical Analysis
+A competent adult patient's right to information about his own diagnosis cannot be overridden by family — the physician must ask the patient directly how he wishes to be informed.
+Patient autonomy is paramount: a conscious, competent adult has the right to receive (or decline) information about his diagnosis. The correct approach is to ask the patient directly: "How much information would you like to know about your condition, and would you like family present?" This individualized disclosure process respects both those who want full information and those who prefer limited disclosure.
+The son's request, however well-intentioned, is paternalistic and cannot override the patient's rights. Withholding or delaying information based on a family gathering is not ethically justified. The family cannot substitute for the patient's own decision about his information preferences.
+Why the Other Options are Incorrect
+Family concern does not override the conscious patient's right to information about his diagnosis.
+Delaying disclosure for a social event is not ethically justified.
+Other family members cannot decide how the patient's information is managed.
+Educational Objective
+•
+Ask the PATIENT how he wants to be informed — family cannot override this
+•
+Patient may choose not to know — that is also his autonomous right
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 20
+A fully conscious adult patient with advanced renal cancer gave written wish not to receive chemotherapy or resuscitation preferring to die in peace. Few days later, he lost consciousness and the family requested to start chemotherapy. What is the appropriate next measure?
+
+Choices:
+A. Honor the family's request
+B. Seek for another physician's opinion (your answer)
+C. Honor the patient's wish [CORRECT ANSWER]
+D. Seek for legal advice
+
+Explanation:
+Clinical Analysis
+A written advance directive made by a competent patient is legally and ethically binding — when the patient loses capacity, the family cannot override these documented wishes.
+Advance directives are the patient's autonomous decision made while competent and are legally binding. When capacity is later lost, the written directive takes effect: the refusal of chemotherapy and resuscitation must be honored. The family's subsequent requests cannot override a valid, written, pre-existing advance directive.
+Seeking another opinion or legal advice would be unnecessary delay in respecting a clear legal document. Honoring the family's request would directly violate the patient's autonomous, documented wish — this is ethically and legally impermissible.
+Why the Other Options are Incorrect
+The family's current requests cannot override the patient's prior, competent, written wishes.
+A second opinion is not needed when a clear advance directive exists.
+Legal advice is not required to honor a valid, unambiguous advance directive.
+Educational Objective
+•
+Advance directive = legally binding when made by a competent patient
+•
+Family cannot override a valid written directive after capacity is lost
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 21
+A 45 year old man was found dead in his home. A cornea-donor card from the eye bank was found in his wallet indicating his desire to donate. The eye bank was contacted to harvest the cornea. But family members threatened to sue the team if they take the cornea. What should be done?
+
+Choices:
+A. Honor the wishes of the family [CORRECT ANSWER]
+B. Honor the wishes of the man
+C. Seek court order to overrule the family
+D. Consult with a legal person
+
+Explanation:
+Clinical Analysis
+When the family of a deceased donor strongly objects (here threatening to sue), the practical and ethical standard is not to proceed: honour the family's wishes. Corneas are not taken against a family's objection.
+In most countries, including Ethiopia, there is no opt-out law and tissue banks require family consent at the time of death. Even where a donor card is legally sufficient (e.g. US first-person authorisation), teams almost never proceed against a family's objection: it causes harm to the grieving family, conflict, and loss of public trust in donation programmes.
+The team should sensitively explain the man's documented wish, but if the family still refuses, the donation does not go ahead. Court orders are not used for this.
+Answer update: The original exam key was B (honour the wishes of the man). Four ERMP questions ask this; they are now all keyed "honour the family" for consistency.
+Why the Other Options are Incorrect
+The man's wish is ethically important, but in practice tissue is not taken against an objecting family.
+Seeking a court order is not appropriate and is not done for donation.
+Legal advice does not change the practical rule; the donation does not proceed against the family's objection.
+Educational Objective
+•
+Family objection → donation does not proceed
+•
+Explain the donor card to the family, but do not override them
+•
+No court orders for organ/tissue donation
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 22
+A primigravida at 30 weeks with advanced esophageal cancer (very low survival) refused chemotherapy not to jeopardize the fetus. She decided to undergo cesarean section to deliver the baby before she dies so her generation continues. She was counseled on all risks, signed written consent. The husband disagrees. What is the appropriate course of action?
+
+Choices:
+A. Get legal advice to obtain a court order
+B. Honor her wishes and do the cesarean section [CORRECT ANSWER]
+C. Delay until husband and wife agree
+D. Seek advice from a medical board and decide accordingly
+
+Explanation:
+Clinical Analysis
+A fully competent woman who has received complete counseling and provided written informed consent for her own procedure cannot be overruled by her husband — patient autonomy governs decisions about one's own body.
+This woman is fully conscious and competent, has been comprehensively counseled about surgical and fetal risks, and has provided written informed consent for cesarean delivery. Her decision is rational (she prioritizes her child's survival before her own death), value-based, and legally actionable. A husband cannot veto a competent wife's informed medical decision about her own body.
+At 30 weeks, the neonate has reasonable survival prospects in an NICU. There is no indication for court orders — those are for situations where capacity is in question or consent is disputed. Delaying for marital agreement indefinitely compromises both her declining health and fetal wellbeing.
+Why the Other Options are Incorrect
+Court orders are for situations where capacity is questioned — not applicable to a competent patient with written consent.
+Indefinitely delaying harms both mother (declining health) and fetus (increasing gestational risk).
+Medical board consultation is not required when a competent patient has given documented informed consent.
+Educational Objective
+•
+Competent patient + informed written consent = proceed, regardless of spousal objection
+•
+Spouses cannot override competent medical decisions about one's own body
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 23
+When passing by a ward where you are not on duty, you notice a patient seems to be in respiratory distress. The only resident on duty in that ward is attending another patient. What is the right action to follow?
+
+Choices:
+A. Attend the patient [CORRECT ANSWER]
+B. Inform the resident on duty
+C. Call the senior on duty (your answer)
+D. Call the nurse
+
+Explanation:
+Clinical Analysis
+A physician has a professional duty to respond immediately to a patient in life-threatening distress, regardless of ward assignment or duty status — beneficence demands direct action.
+Respiratory distress is a time-critical emergency: hypoxia causes brain damage and death within minutes. When a physician directly observes a patient in respiratory distress, the immediate ethical and professional obligation is to attend the patient — begin assessment and basic resuscitation while simultaneously having nursing staff alert the on-duty resident.
+Routing through the nurse or senior first wastes critical time in a life-threatening emergency. The physician's duty of care transcends ward boundaries. Attend first, then escalate.
+Why the Other Options are Incorrect
+Routing to the on-duty resident first wastes critical time in an active respiratory emergency.
+Calling the senior while the patient deteriorates is inappropriate when a physician is already present.
+Asking the nurse to manage an active respiratory emergency without physician involvement delays care.
+Educational Objective
+•
+Physician duty to act in emergencies regardless of ward assignment
+•
+Life-threatening emergency: attend FIRST, call for help simultaneously
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 24
+A 30 year old unconscious man with GCS=9/15 (brought by police) has right side acute subdural hematoma on CT. Emergency craniotomy is planned. How do you proceed with obtaining consent?
+
+Choices:
+A. Ask the police man to sign the consent (your answer)
+B. Treating physician can sign on the patient's behalf
+C. A team of three physicians sign the consent [CORRECT ANSWER]
+D. Wait for family members to sign the consent
+
+Explanation:
+Clinical Analysis
+When a patient lacks decision-making capacity, no surrogate is available, and a life-threatening emergency requires immediate surgery, a team of three or more physicians can sign consent on the patient's behalf — this is the Ethiopian protocol for emergency medical consensus.
+This patient cannot consent (GCS 9/15), has no family present, and has a life-threatening acute subdural hematoma requiring craniotomy. The standard emergency exception applies: life-threatening situation + no surrogate = proceed in the patient's best interest. In Ethiopian medical practice, a team of three physicians signing consent provides the medico-legal documentation and shared accountability needed to proceed.
+Police have no medical authority and cannot sign medical consent. A single treating physician signing alone lacks sufficient accountability. Waiting for family members is not an option — delay will result in death or irreversible brain injury.
+Why the Other Options are Incorrect
+Police have no medical authority; their signature has no legal medical consent value.
+A single physician signing alone lacks the accountability structure required for consent without a patient or surrogate.
+Waiting for family will result in death or irreversible harm — time is not available.
+Educational Objective
+•
+Emergency consent without surrogate (Ethiopian framework): 3-physician team consent
+•
+Police have no medical consent authority
+•
+Cannot wait for family in a life-threatening emergency
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 25
+You are in the ICU. You have one vacant bed. A senior informed you to reserve it for Patient A: 68-year-old COPD in acute distress with 20% survival. While processing, you received a call to reserve it for Patient B: 35-year-old with polytrauma, 50% survival. What is the most appropriate decision?
+
+Choices:
+A. Let families make an appeal for priority
+B. Admit Patient B [CORRECT ANSWER]
+C. Admit Patient A (your answer)
+D. Decide with lottery method
+
+Explanation:
+Clinical Analysis
+In ICU resource scarcity, utilitarian triage prioritizes the patient with the greatest likelihood of benefit — here Patient B has higher survival probability, a reversible condition, and more life-years potentially gained.
+ICU triage in resource-limited settings follows utilitarian principles: allocate where the intervention will do the most good. Patient B (35 years old, polytrauma, 50% survival) has twice the survival probability, a reversible acute injury, and significantly more potential life-years remaining compared to Patient A (68 years old, chronic COPD, 20% survival with a non-reversible underlying disease).
+Lottery allocation is not ethical medical practice. Family appeals are not a triage method. The senior's initial instruction can be reconsidered in light of the new clinical information — ethical triage is not first-come-first-served.
+Why the Other Options are Incorrect
+Family appeals are not a legitimate basis for ICU allocation.
+Patient A has lower survival probability, a chronic irreversible condition, and fewer life-years to gain.
+Random lottery ignores clinical benefit and is not an acceptable medical allocation method.
+Educational Objective
+•
+ICU triage principles: survival likelihood + reversibility + life-years gained
+•
+Lottery and family appeals are not ethically valid triage methods
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 26
+You are director at a COVID-19 treatment center overwhelmed with patients requiring ventilation and running out of ventilators and oxygen. The emergency response team is on its way bringing in more patients. What is the most appropriate response?
+
+Choices:
+A. Tell them you have run out of supplies and can't admit patients
+B. Check with your logistics team for an inventory of consumables before you respond
+C. Prepare to assess incoming patients and communicate with nearby facilities for possible transfer [CORRECT ANSWER]
+D. Advice the team to send patients back to their families for home-based care
+
+Explanation:
+Clinical Analysis
+In a surge crisis, the ethical and practical response is to continue receiving and triaging patients while actively coordinating inter-facility transfers — not to refuse or abandon incoming patients.
+Even in an overwhelmed facility, abandoning incoming critically ill patients is ethically impermissible. The correct response is to prepare for triage on arrival (some patients may not need ventilation), prioritize the most critical, and simultaneously contact nearby facilities for urgent transfer of those who can be safely moved. This approach continues care for all patients while optimizing the system.
+Refusing admission ("we can't admit") is patient abandonment. Sending patients home with COVID-related respiratory failure is clinically and ethically wrong. Only checking inventory without planning reception wastes time when patients are en route.
+Why the Other Options are Incorrect
+Refusing all incoming patients constitutes abandonment of critically ill individuals.
+Inventory check is useful but cannot precede patient reception preparation when patients are already en route.
+Sending COVID respiratory failure patients home is clinically dangerous and ethically unacceptable.
+Educational Objective
+•
+Surge crisis ethics: Triage + Assess + Transfer coordination — never abandon
+•
+Overwhelmed ≠ closed — continue receiving and actively coordinate transfers
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 27
+An 18 year old pregnant lady at 31 weeks came to terminate her pregnancy stating she was raped. What is the next best action?
+
+Choices:
+A. Counsel on the risks and if she gives written consent, perform the procedure [CORRECT ANSWER]
+B. Inform her, contact social service to address her concerns and facilitate term delivery
+C. Find and consult a more experienced senior to perform the procedure (your answer)
+D. Report to the police and ascertain if it was rape before deciding
+
+Explanation:
+Clinical Analysis
+Ethiopian law permits abortion for rape on the woman's own statement — no police report is required; the physician's role is thorough counseling about the risks of late termination, followed by respecting informed written consent.
+Ethiopia's revised Penal Code (2005) allows safe abortion for rape, with the woman's own statement sufficient — police verification is not required. However, at 31 weeks gestation, late termination carries significant maternal risks (hemorrhage, infection, uterine injury) and will likely result in a very premature neonate. Comprehensive counseling covering all these risks and alternatives is mandatory before proceeding.
+If after thorough counseling she maintains her decision and signs written informed consent, the procedure is legal and ethically appropriate. Social services and facilitated term delivery are alternatives she should be informed of, but the decision is hers. Requiring police confirmation before acting violates Ethiopian law.
+Answer update: On current guidance: Ethiopian law permits termination after rape on the woman's statement, without proof or a police report. At 31 weeks the fetus is viable, so the procedure is induction of labour/delivery rather than abortion, and many facilities refer late cases to a senior team. Counselling and written consent remain the first step.
+Why the Other Options are Incorrect
+Social services and term delivery are options to present, but the final decision is the patient's.
+There is no legal or ethical need to defer to a senior — the duty is to counsel and respect her consent.
+Requiring police confirmation before respecting her request violates Ethiopian law on rape abortion.
+Educational Objective
+•
+Ethiopian law: rape abortion legal on woman's statement — no police report needed
+•
+At 31 weeks: counsel extensively on risks before proceeding
+•
+Informed written consent → proceed
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 28
+A 72 year old patient with metastatic cancer needs surgical treatment. His family requested to withhold disclosing the state of his terminal illness for fear of declining consent. What is the appropriate approach?
+
+Choices:
+A. Discuss with the family and proceed with the surgery (your answer)
+B. Respect the family's request and proceed the surgery
+C. Counsel the patient and respect his decision [CORRECT ANSWER]
+D. Advise him and proceed with the surgery
+
+Explanation:
+Clinical Analysis
+Informed consent for surgery requires full disclosure of diagnosis and prognosis — family requests to withhold this information invalidate the consent and cannot be honored.
+For informed consent to be valid, the patient must understand his diagnosis (metastatic cancer), the surgical procedure and its risks, and the prognosis with and without treatment. Withholding this information makes the consent not truly informed — and therefore legally and ethically invalid. The family cannot substitute for the patient's own right to informed decision-making.
+The correct approach is to counsel the patient directly: disclose the diagnosis and prognosis, allow questions, and respect his decision — he may consent to surgery, decline it, or choose how much detail he wishes to hear. If the patient himself chooses not to know specifics, that is his autonomous right.
+Why the Other Options are Incorrect
+Proceeding without full patient disclosure makes the consent uninformed and invalid.
+Respecting the family's request to withhold diagnosis violates informed consent principles.
+Advising and proceeding without proper disclosure bypasses the informed consent process.
+Educational Objective
+•
+Informed consent = patient must understand diagnosis, procedure, risks, and prognosis
+•
+Family cannot veto the patient's right to information for consent
+•
+Patient may choose limited disclosure — that is his own autonomous decision
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 29
+A 45 year old woman has bruises and ecchymoses on multiple sites. The physician suspected physical abuse. She admitted it was inflicted by her husband. As the bread winner, she pleads not to report the incident. How should the doctor handle this?
+
+Choices:
+A. Counsel her to resolve their conflict (your answer)
+B. Manage only her medical condition
+C. Report the abuse to police
+D. Advise her to report to police [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+A competent adult victim of intimate-partner violence decides for herself whether to report. The doctor treats her injuries, documents them carefully, assesses her safety, gives information and support, and advises (encourages) her to report — but does not report against her wishes.
+WHO guidelines on intimate-partner violence: first-line support (LIVES — Listen, Inquire about needs, Validate, Enhance safety, Support/referral). Mandatory reporting by the clinician without consent is not recommended for competent adults, because it can increase danger and drive women away from care.
+Exceptions where reporting without consent may be justified: children at risk, life-threatening injuries, use of weapons, or where national law requires it.
+Answer update: The original exam key was C (report the abuse to the police).
+Why the Other Options are Incorrect
+Couples counselling can increase danger in abusive relationships and is not recommended.
+Treating only the injuries ignores her safety and support needs.
+Reporting against a competent adult's wishes can increase her danger and is not standard without children or life at risk.
+Educational Objective
+•
+Competent adult IPV victim: respect her choice about reporting
+•
+WHO LIVES: Listen, Inquire, Validate, Enhance safety, Support
+•
+Document injuries carefully; make a safety plan
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 30
+During a major round, a senior asked for the renal function test values. Your friend responded that the patient's creatinine is 8mg/dL, but you know he has not seen the result. A decision was about to be made on the patient's management. What immediate action would you take?
+
+Choices:
+A. Tell the senior that the results are not yet collected [CORRECT ANSWER]
+B. Discuss with your colleague after the round is completed
+C. Report the issue to the chief resident
+D. Report the issue to the hospital ethics committee
+
+Explanation:
+Clinical Analysis
+When a fabricated or unverified lab value is about to drive a clinical management decision, the immediate patient safety imperative is to speak up now — not after the round.
+A false creatinine of 8mg/dL could lead to immediate harmful decisions: nephrotoxic drug avoidance, dialysis initiation, fluid restriction — all of which require accurate data. The decision is happening in real time, so the only appropriate action is to immediately and diplomatically inform the senior that the results are not yet available: "I don't think the results have been collected yet."
+Waiting until after the round to address this with your colleague may allow a harmful management decision to be made and acted upon. Reporting to chief resident or ethics committee is appropriate for persistent problems — not an immediate live patient safety event.
+Why the Other Options are Incorrect
+Waiting until after the round allows a harmful clinical decision to proceed on false data.
+Chief resident reporting is for persistent issues, not an immediate active error.
+Ethics committee is for formal, structural concerns — not a live patient safety emergency.
+Educational Objective
+•
+Immediate patient safety threat: speak up NOW, not later
+•
+Tip: phrase diplomatically — "I don't think the results are back yet" protects the colleague while correcting the record
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 31
+A seriously ill patient who received care for months at a hospital brought cakes and flowers to the health care team in appreciation. What is the most appropriate response?
+
+Choices:
+A. Accept the cake as a gesture of gratitude [CORRECT ANSWER]
+B. Accept the cake but only after thoroughly discussing the meaning of the gift
+C. Decline the cake as it is ethical breach to accept gift from a patient
+D. Consult with ethics committee at the hospital before making decision
+
+Explanation:
+Clinical Analysis
+Modest, symbolic gifts (cake and flowers) from a grateful long-term patient are generally acceptable — the key ethical boundary is gifts of significant monetary value or those that create a conflict of interest.
+The nature and context of a gift determine its ethical appropriateness. Cake and flowers offered after months of care are of nominal value and represent genuine cultural gratitude — not an attempt to influence future clinical decisions. Refusing such a gift can be hurtful, culturally insensitive, and creates an uncomfortable dynamic.
+What is prohibited: expensive gifts, cash, or gifts intended to influence ongoing treatment. Ethics committee consultation would be disproportionate for a modest token of appreciation. Lengthy discussions about the "meaning" of the gift are unnecessarily clinical for a simple genuine gesture of thanks.
+Why the Other Options are Incorrect
+Extensive discussion of gift meaning is unnecessarily clinical for a small, genuine gesture of gratitude.
+Cake and flowers do not constitute an ethical breach — that standard applies to significant monetary value or conflict-of-interest situations.
+Ethics committee consultation is grossly disproportionate for a modest token of appreciation.
+Educational Objective
+•
+Modest token gifts from grateful patients = acceptable
+•
+Prohibited: high-value gifts, cash, gifts that create conflict of interest
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 32
+You evaluated and ordered lab tests for an 18 year old university student who came alone. Next day, the father comes to inquire about test results for his son. The patient didn't inform you or sign consent that family members could collect results. How do you proceed?
+
+Choices:
+A. Give him the copy of the test results (your answer)
+B. Give him the original test results once you prove he is a true guardian
+C. Give him the result if you have permission from the patient [CORRECT ANSWER]
+D. Inform him the copy is only given to the patient
+
+Explanation:
+Clinical Analysis
+An 18-year-old is legally an adult with full confidentiality rights — his medical results cannot be shared with a parent without the patient's explicit permission, regardless of family relationship.
+At 18 years of age, this patient has full adult confidentiality rights over his medical information. A parent, however caring, has no automatic legal right to an adult child's medical results. The correct approach is to contact the patient (by phone if available), explain the situation, and ask whether he consents to share the results with his father. If he says yes — share them; if no — politely decline.
+Simply handing over the results without the patient's knowledge violates confidentiality. Refusing outright without even checking with the patient is unnecessarily rigid — the patient may be happy for his father to receive them. The key is getting the patient's own authorization.
+Why the Other Options are Incorrect
+Sharing without the patient's authorization violates adult confidentiality.
+Even a verified guardian has no automatic right to an adult's medical results.
+Outright refusal without checking with the patient is unnecessarily rigid — permission may easily be obtained.
+Educational Objective
+•
+Adult patient results = confidential — share only with patient's explicit permission
+•
+Family relationship does NOT equal automatic access to adult medical information
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 33
+An 11 year old presented with cheesy white-yellow vaginal discharge with severe itching and burning sensation in the vaginal area. What is the management?
+
+Choices:
+A. Sitz bath (your answer)
+B. Metronidazole
+C. Nystatin [CORRECT ANSWER]
+D. Cleaning the perineum
+
+Explanation:
+Clinical Analysis
+Cheesy, white-yellow vaginal discharge with intense pruritus is the classic presentation of vulvovaginal candidiasis — treated with nystatin (antifungal), not metronidazole (antibacterial).
+Candida albicans produces a characteristic cottage cheese-like (curd-like) white-yellow discharge with intense vulvar pruritus and burning. Nystatin is a polyene antifungal that is safe and effective for pediatric candidal vulvovaginitis, applied topically or as vaginal pessaries. Clotrimazole and miconazole are acceptable alternatives.
+Metronidazole treats bacterial vaginosis (clue cells, fishy odor, alkaline pH) and trichomoniasis (frothy green discharge) — it has no antifungal activity. Sitz bath and perineal cleaning are supportive measures only and do not eradicate the infection.
+Why the Other Options are Incorrect
+Sitz bath is a comfort measure; it does not treat the underlying fungal infection.
+Metronidazole is antibacterial/antiprotozoal, not antifungal — no effect on Candida.
+Perineal cleaning is hygiene support, not definitive treatment for candidal infection.
+Educational Objective
+•
+Cheesy/curd-like white discharge + pruritus = Candida → antifungal (nystatin/azoles)
+•
+Metronidazole ≠ antifungal — ineffective for candidiasis
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 34
+A 2 month old baby was brought with sudden stopping of breathing of 30 minutes duration. The neonate was relatively ok before. He was on exclusive breast feeding with normal anthropometric measurements. Postmortem examination revealed nothing as to the cause of the death. What possible risk factor might be associated with the death?
+
+Choices:
+A. Arrhythmia (your answer)
+B. Unnoticed aspiration
+C. No specific cause [CORRECT ANSWER]
+D. Asphyxiation
+
+Explanation:
+Clinical Analysis
+Sudden, unexplained death of a healthy infant under 1 year with a completely unrevealing postmortem examination is the definition of SIDS — no specific cause can be identified.
+Sudden Infant Death Syndrome (SIDS) is defined as the sudden, unexpected death of an infant under 12 months that remains unexplained after thorough autopsy, death scene investigation, and clinical history review. The key finding here is a completely unrevealing postmortem — which is the defining feature of SIDS. Peak incidence is 2–4 months of age, fitting this 2-month-old.
+SIDS risk factors (though no cause is identified): prone sleeping, soft bedding, overheating, parental smoking, preterm birth. Aspiration would show evidence on autopsy (food material, airway inflammation). Arrhythmia may underlie some SIDS cases (e.g., LQTS) but without autopsy findings, the death remains unexplained.
+Why the Other Options are Incorrect
+Arrhythmia may underlie some SIDS cases, but without autopsy evidence, this cannot be identified as the cause.
+Aspiration would show food material or inflammatory changes on postmortem — absent here.
+Asphyxiation would have detectable findings (petechiae, airway obstruction) on postmortem.
+Educational Objective
+•
+SIDS: sudden infant death + completely unrevealing postmortem = no specific cause
+•
+Peak age: 2–4 months
+•
+Back to sleep: strongest modifiable risk factor reduction
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 35
+A 3 month old infant brought with cough, shortness of breath and feeding difficulty of 3 days. He had repeated respiratory tract infections. PR=140bpm, RR=60bpm; accentuated P2 and soft blowing holosystolic murmur. What is the most likely cause?
+
+Choices:
+A. Ventricular Septal Defect [CORRECT ANSWER]
+B. Pulmonary Hypertension
+C. Tetralogy of Fallot
+D. Patent ductus arteriosus
+
+Explanation:
+Clinical Analysis
+A holosystolic murmur with accentuated P2 and recurrent chest infections in a 3-month-old is the classic presentation of a large VSD causing left-to-right shunt and pulmonary hypertension.
+VSD produces a left-to-right shunt at the ventricular level throughout systole → holosystolic (pansystolic) murmur at the left lower sternal border. The increased pulmonary blood flow raises pulmonary vascular resistance → accentuated P2 (loud pulmonary component of S2). Volume overload leads to heart failure symptoms: tachycardia, tachypnea, feeding difficulty. Pulmonary congestion causes recurrent lower respiratory tract infections.
+PDA causes a continuous "machinery" murmur (both systolic and diastolic). Tetralogy of Fallot presents with cyanosis and a harsh ejection systolic murmur. Pulmonary hypertension alone is a consequence, not the primary diagnosis — VSD is the underlying cause here.
+Why the Other Options are Incorrect
+Pulmonary hypertension is a consequence of VSD, not the primary etiology.
+TOF causes cyanosis (right-to-left shunt) with harsh ejection systolic murmur — not holosystolic.
+PDA produces a continuous machinery murmur, not a purely holosystolic one.
+Educational Objective
+•
+VSD: holosystolic murmur + accentuated P2 + recurrent RTIs in infant
+•
+PDA: continuous machinery murmur (systolic + diastolic)
+•
+TOF: cyanosis + boot-shaped heart on CXR
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 36
+Hand hygiene can be performed with alcohol-based hand rub or washing with soap and water. Which disease condition warrants MANDATORY HAND WASHING even after use of alcohol-based hand rub?
+
+Choices:
+A. COVID 19 (your answer)
+B. Staphylococcal sepsis
+C. diff spores: resistant to alcohol → soap and water is MANDATORY [CORRECT ANSWER]
+D. Acute watery diarrhea
+
+Explanation:
+Clinical Analysis
+Clostridium difficile (pseudomembranous colitis) produces alcohol-resistant spores — only mechanical removal with soap and water eliminates them from hands.
+SARS-CoV-2 (COVID-19) is an enveloped virus — its lipid envelope is disrupted by alcohol, making hand rub fully effective. S. aureus is also alcohol-susceptible. For norovirus (a common cause of watery diarrhea), soap and water is also recommended, but the most classic and tested answer for mandatory hand washing is C. difficile.
+Why the Other Options are Incorrect
+SARS-CoV-2 is an enveloped virus fully inactivated by alcohol-based rubs.
+S. aureus is susceptible to alcohol-based hand hygiene products.
+Rotavirus/E. coli watery diarrhea pathogens are generally alcohol-susceptible; C. difficile is the classic mandatory washing indication.
+Educational Objective
+•
+•
+COVID-19 and S. aureus: alcohol hand rub effective
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 37
+A 7 year old child on follow up in cardiac clinic missed two regular visits and was reported suddenly dead. His chart showed elongated facies, droopy lids, mild kyphoscoliosis. Ophthalmologic evaluation showed severe myopia, flat cornea, hypoplastic iris and cataract features. What is the most common cause of death?
+
+Choices:
+A. Aortic dissection [CORRECT ANSWER]
+B. Long QT syndromes
+C. Complete AV block
+D. Aortic stenosis
+
+Explanation:
+Clinical Analysis
+Marfan syndrome — identified by the elongated facies, kyphoscoliosis, and ocular features (myopia, lens dislocation) — kills primarily through aortic root dilatation and aortic dissection.
+The combination of elongated facies, ptosis, kyphoscoliosis, severe myopia, flat cornea, hypoplastic iris, and lens features (ectopia lentis is pathognomonic for Marfan syndrome) identifies this as Marfan syndrome — a fibrillin-1 gene mutation causing connective tissue weakness. The aortic wall, lacking proper connective tissue support, progressively dilates and is at high risk of dissection and rupture — the leading cause of sudden death in Marfan syndrome.
+Long QT syndrome causes arrhythmic sudden death but is not specifically associated with Marfan's. AV block and aortic stenosis are not characteristic Marfan cardiovascular complications. Aortic root dilatation → dissection is the primary lethal mechanism.
+Why the Other Options are Incorrect
+Long QT causes arrhythmic sudden death but is not a feature of Marfan syndrome.
+AV block is not a characteristic cardiovascular complication of Marfan syndrome.
+Aortic stenosis is not a typical Marfan cardiovascular manifestation; aortic regurgitation (from root dilatation) is.
+Educational Objective
+•
+Marfan = fibrillin-1 mutation → aortic root dilatation → dissection = leading cause of death
+•
+Eye finding: ectopia lentis (lens dislocation) is pathognomonic
+•
+Management: beta-blockers, losartan, prophylactic aortic root repair
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 38
+A 6 month old infant brought with shortness of breath, body swelling and high grade fever. History of preceding URTI. RR=60bpm, PR=140bpm, T=36.2°C. He has bilateral crepitation and palpable liver of 5cm and palmar pallor. What is the most important management in this infant?
+
+Choices:
+A. Furosemide 1mg/kg/day IV (your answer)
+B. Digoxin 0.125 mg PO
+C. Ceftriaxone 75mg/kg/day IV [CORRECT ANSWER]
+D. Salbutamol puffs
+
+Explanation:
+Clinical Analysis
+An infant with severe pneumonia causing bilateral crepitations, hepatomegaly, and heart failure after a preceding URTI needs IV ceftriaxone first — treating the underlying infection is the most important intervention.
+This infant has severe pneumonia (preceded by URTI, bilateral crepitations, tachypnea, tachycardia) complicated by cardiac involvement (hepatomegaly from right heart failure or myocarditis). The most important management step is addressing the underlying infectious cause with IV ceftriaxone at 75mg/kg/day — the standard pediatric dose for severe pneumonia. Treating the infection is the highest priority.
+Furosemide addresses fluid overload but is secondary to treating the cause. Digoxin is for chronic heart failure management, not acute severe infection. Salbutamol treats bronchospasm and is not the primary intervention here.
+Why the Other Options are Incorrect
+Furosemide treats fluid overload symptomatically but does not address the infectious etiology.
+Digoxin is for chronic heart failure — not for acute infection-driven cardiac decompensation.
+Salbutamol treats bronchospasm; the primary issue here is bacterial pneumonia.
+Educational Objective
+•
+Underlying infection driving heart failure → antibiotics are the most important treatment
+•
+Ceftriaxone 75mg/kg/day IV = standard severe pediatric pneumonia dosing
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 39
+A 3 year old child comes with vomiting, fast breathing and fatiguability. The parents stated she has had bed wetting in the past couple of months and weight loss. Vitals: RR=40bpm, PR=120bpm, dry buccal mucosa. Urinalysis: albumin +, glucose +++, ketone + and WBC 5-7/HPF. ABG: PH=7.32, PCO2=20, HCO3=19. What investigation result can CONFIRM the diagnosis?
+
+Choices:
+A. Hemoglobin A1c greater than or equal to 6 percent (your answer)
+B. Random plasma glucose greater than or equal to 200 mg/dL [CORRECT ANSWER]
+C. Fasting (at least 8 hr) plasma glucose greater than or equal to 120 mg/dL
+D. 2 hr plasma glucose during OGTT greater than or equal to 180 mg/dL
+
+Explanation:
+Clinical Analysis
+A random plasma glucose ≥200 mg/dL with classic symptoms of diabetes (polyuria, polydipsia, weight loss) confirms diabetes without any additional testing — and these ADA cutoffs in options A, C, and D contain deliberate errors.
+This child has DKA: polyuria (enuresis), polydipsia (dry mucosa), weight loss, glucosuria +++, ketonuria, and metabolic acidosis with Kussmaul breathing (compensatory low pCO2). The ADA diagnostic criteria for diabetes include: fasting glucose ≥126 mg/dL (not 120), HbA1c ≥6.5% (not 6%), OGTT 2-hour ≥200 mg/dL (not 180), or random glucose ≥200 mg/dL with classic symptoms.
+Option B is the only one with the correct cutoff AND the right clinical scenario: random ≥200 plus classic symptoms = diabetes confirmed, no repeat testing needed. Options A (HbA1c ≥6%), C (fasting ≥120), and D (OGTT ≥180) all contain incorrect threshold values.
+Why the Other Options are Incorrect
+HbA1c diagnostic cutoff is ≥6.5%, not ≥6%.
+Fasting plasma glucose cutoff for diabetes is ≥126 mg/dL, not ≥120 mg/dL.
+2-hour OGTT cutoff is ≥200 mg/dL, not ≥180 mg/dL.
+Educational Objective
+•
+ADA DM diagnosis: Random ≥200 + symptoms; OR Fasting ≥126; OR HbA1c ≥6.5%; OR OGTT 2h ≥200
+•
+Random ≥200 + classic symptoms = confirmed diagnosis, no repeat needed
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 40
+A 10 month old infant admitted with watery diarrhea and vomiting for 2 days. Mother replaced losses with water at home. On examination: PR=140bpm-full volume, RR=34bpm and Weight=9kg. What is the expected hemodynamic state?
+
+Choices:
+A. Hyponatremic dehydration [CORRECT ANSWER]
+B. Hypernatremic dehydration
+C. Isotonic dehydration
+D. Hypovolemic shock
+
+Explanation:
+Clinical Analysis
+Replacing sodium-containing losses (diarrhea and vomiting) with plain water dilutes the remaining body sodium — the classic mechanism of hyponatremic dehydration.
+Diarrhea and vomiting cause sodium-rich fluid losses. When the mother replaces these losses with plain water (no electrolytes), the remaining body sodium is diluted → serum Na falls below 135 mEq/L → hyponatremic dehydration. This type causes relatively greater symptoms (cellular swelling) and risks hyponatremic seizures if severe (Na <120).
+Hypernatremic dehydration occurs when water is lost more than sodium (e.g., fever, inadequate breastfeeding) — presents with doughy skin, extreme irritability. The full pulse volume here argues against frank hypovolemic shock.
+Why the Other Options are Incorrect
+Hypernatremic dehydration requires water loss exceeding sodium loss — opposite of what plain water replacement causes.
+Isotonic dehydration occurs when losses are replaced with isotonic fluids — not plain water.
+The full pulse volume argues against frank hypovolemic shock at this stage.
+Educational Objective
+•
+Plain water replacement of electrolyte-containing losses → hyponatremic dehydration
+•
+Hyponatremic dehydration: seizure risk if Na <120 mEq/L
+•
+Hypernatremic: water > sodium loss (fever, inadequate feeding)
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 41
+A 1 year old child comes with generalized body swelling of 1 week with new onset of watery diarrhea. He is lethargic with PR=145bpm and cool extremities. The mother noted sunken eyes recently. What is the appropriate rehydration fluid choice?
+
+Choices:
+A. Hypotonic solution with added potassium (your answer)
+B. Isotonic solution with added potassium
+C. Isotonic solution with added bicarbonate, glucose and potassium
+D. Hypotonic solution with added bicarbonate, glucose and potassium [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+Generalised oedema (oedematous SAM) with new diarrhoea, lethargy, tachycardia and cool extremities = SAM with shock. The WHO fluid is HYPOTONIC with glucose, potassium and a bicarbonate precursor: half-strength Darrow's with 5% dextrose (or RL with 5% dextrose), 15 ml/kg over 1 hour.
+Malnourished children have too much body sodium and too little potassium, and are prone to hypoglycaemia and acidosis. Half-strength Darrow's with 5% dextrose supplies less sodium (hypotonic), extra potassium, glucose, and lactate (which is converted to bicarbonate).
+Give 15 ml/kg over 1 hour, reassess every 5-10 minutes; if improving, repeat and then switch to ReSoMal; if not, give blood 10 ml/kg over 3 hours.
+Answer update: The original exam key was B (isotonic solution with added potassium).
+Why the Other Options are Incorrect
+Hypotonic with potassium alone lacks glucose and a bicarbonate source.
+Isotonic fluid gives too much sodium to a malnourished child.
+Isotonic fluid gives too much sodium; the WHO fluid is hypotonic.
+Educational Objective
+•
+SAM shock fluid: ½-strength Darrow's + 5% dextrose (or RL + 5% dextrose)
+•
+15 ml/kg over 1 hour, reassess, repeat once
+•
+No response → blood 10 ml/kg over 3 h
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 42
+An infant is able to sit with support only in a bed. What is the estimated age of the child?
+
+Choices:
+A. 10 (your answer)
+B. 8
+C. 6
+D. 4 [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+Sitting with support (propped up) = about 4 months. Sitting with the help of the hands (tripod) is about 5-6 months, and sitting without support is about 6-7 months.
+Head control is complete by about 4 months, so a 4-month-old can sit when propped up. By 6 months the child sits briefly leaning on the hands, by 7 months sits without support, and by 8-9 months gets into sitting alone and crawls.
+Answer update: The original exam key was C (6 months), which is the age for tripod/unsupported sitting.
+Why the Other Options are Incorrect
+By 10 months a child sits well, gets to sitting alone and pulls to stand.
+By 8 months a child sits without support.
+At 6 months most children sit with their own hand support (tripod) or briefly alone, not only when propped.
+Educational Objective
+•
+Sits with support 4 mo; tripod 5-6 mo; without support 6-7 mo
+•
+Gets to sitting alone 8-9 mo
+•
+Not sitting unsupported by 9 months = delay
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 43
+Routine physical examination of a female newborn revealed epicanthal folds, high arched palate, low set ears and systolic murmur at the left sternal border. What is the most likely diagnosis?
+
+Choices:
+A. Turner Syndrome (your answer)
+B. Patau syndrome
+C. Down syndrome [CORRECT ANSWER]
+D. Edward's syndrome
+
+Explanation:
+Clinical Analysis
+Epicanthal folds, high arched palate, and low-set ears with a congenital heart defect (systolic murmur) in a newborn is the classic Down syndrome (Trisomy 21) dysmorphic cluster.
+Down syndrome features include epicanthal folds, upward-slanting palpebral fissures, flat nasal bridge, protruding tongue, single palmar crease, low-set ears, hypotonia, and congenital heart disease in ~50% of cases. The most common CHD is atrioventricular septal defect (AVSD/endocardial cushion defect), followed by VSD and ASD.
+Turner syndrome (45,X0) presents with webbed neck, streak ovaries, and short stature — no epicanthal folds or systolic murmur as a primary feature. Patau (Trisomy 13) features cleft lip/palate and polydactyly. Edwards (Trisomy 18) presents with clenched fists and rocker-bottom feet — usually fatal early.
+Why the Other Options are Incorrect
+Turner syndrome features webbed neck and short stature; not the dysmorphic features described.
+Patau syndrome (Trisomy 13) features cleft lip/palate and polydactyly.
+Edwards syndrome (Trisomy 18) presents with clenched fists, rocker-bottom feet, and rarely survives infancy.
+Educational Objective
+•
+Down syndrome CHD: AVSD most common, also VSD, ASD, PDA
+•
+Epicanthal folds + CHD in newborn = Think Trisomy 21
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 44
+A 12 year old male known cirrhosis patient with portal hypertension presented with progressive abdominal distension and fever. Paracentesis revealed cloudy fluid sent for analysis and culture. What will be the commonest etiologic agent expected from the culture?
+
+Choices:
+A. Pseudomonas (your answer)
+B. Escherchia coli [CORRECT ANSWER]
+C. Staphylococcus aureus
+D. Pneumococcus
+
+Explanation:
+Clinical Analysis
+E. coli is the most common organism in spontaneous bacterial peritonitis (SBP), reaching ascitic fluid through bacterial translocation from the gut — the most abundant Gram-negative enteric bacterium.
+SBP occurs when gut bacteria translocate into ascitic fluid in a cirrhotic patient with portal hypertension. E. coli, as the predominant Gram-negative organism in the intestinal flora, undergoes translocation most frequently and accounts for 40–50% of SBP cases. Second is Streptococcus pneumoniae; third is Klebsiella pneumoniae.
+Diagnosis of SBP requires PMN count ≥250 cells/mL in ascites. Treatment: third-generation cephalosporins (ceftriaxone or cefotaxime) cover Gram-negative enteric bacteria. Pseudomonas, S. aureus, and Pneumococcus are less common causes of SBP.
+Why the Other Options are Incorrect
+Pseudomonas is not a common SBP pathogen; it is a nosocomial/immunocompromised organism.
+S. aureus is not a primary SBP organism; it is more associated with skin and catheter infections.
+Pneumococcus is the 2nd most common cause but less frequent than E. coli.
+Educational Objective
+•
+SBP organisms: E. coli (most common) > S. pneumoniae > Klebsiella
+•
+SBP treatment: 3rd-gen cephalosporin (ceftriaxone/cefotaxime)
+•
+Diagnosis: ascitic PMN ≥250 cells/mL
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 45
+A 5 week old infant came to high risk infant clinic for non-projectile non-bilious vomiting soon after breast feeding since 3 weeks of life. Examination revealed a swelling over epigastric area. Contrast USS showed "string sign" and "double tract sign". What is the most likely diagnosis?
+
+Choices:
+A. Pyloric duplication (your answer)
+B. Pyloric stenosis [CORRECT ANSWER]
+C. Duodenal stenosis
+D. Pyloric web
+
+Explanation:
+Clinical Analysis
+Non-bilious vomiting starting at 3 weeks of age, an olive-shaped epigastric mass, and "string sign" with "double tract sign" on ultrasound are pathognomonic for infantile hypertrophic pyloric stenosis.
+IHPS typically manifests at 3–6 weeks of age with non-bilious (obstruction above the ampulla of Vater), often progressively projectile vomiting after feeds. The hypertrophied pyloric muscle palpates as an "olive" in the right upper quadrant. Ultrasound criteria: muscle thickness >3mm and channel length >14mm; the string sign (narrow compressed channel) and double tract sign (mucosa on either side) are characteristic findings.
+Metabolic consequence: hypochloremic, hypokalemic metabolic alkalosis from HCl loss. Management: correct metabolic derangements first, then Ramstedt pyloromyotomy. Duodenal stenosis causes bilious vomiting (below ampulla). Pyloric web and duplication are rare and have different imaging findings.
+Why the Other Options are Incorrect
+Pyloric duplication is extremely rare and would not produce the classic string sign.
+Duodenal stenosis causes bilious vomiting (obstruction is distal to ampulla of Vater).
+Pyloric web is a rare incomplete membrane; the ultrasound findings here are specific for IHPS.
+Educational Objective
+•
+IHPS: non-bilious + projectile + olive mass + string sign on USS
+•
+Metabolic: hypochloremic hypokalemic metabolic alkalosis
+•
+Tx: correct metabolic derangements FIRST, then Ramstedt pyloromyotomy
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 46
+A mother brought her 13 months old male infant for poor weight gain. He wasn't exclusively breast fed, was taking goat's milk since birth. Physical examination showed some palmar pallor. Peripheral morphology shows large RBCs and hypersegmented neutrophils. What is the most likely diagnosis for the underlying cause?
+
+Choices:
+A. Iron deficiency anemia (your answer)
+B. Folate deficiency anemia [CORRECT ANSWER]
+C. Vit B-12 deficiency anemia
+D. Aplastic anemia
+
+Explanation:
+Clinical Analysis
+Goat's milk is notoriously low in folate — infants fed exclusively on it develop megaloblastic anemia from folate deficiency, characterized by macrocytosis and hypersegmented neutrophils.
+Megaloblastic anemia is diagnosed by large RBCs (macrocytosis) and hypersegmented neutrophils (≥5 lobes in >5% of neutrophils) on peripheral smear. In this clinical context, goat's milk feeding since birth is the critical clue: goat's milk contains adequate B12 but is very low in folate — making folate deficiency the classic etiology in this scenario.
+B12 deficiency in infants typically occurs from a strict vegan breastfeeding mother (B12-deficient breast milk) or pernicious anemia — not from goat's milk feeding. Iron deficiency causes microcytic hypochromic anemia — opposite morphology. Aplastic anemia involves all cell lines and would show pancytopenia.
+Why the Other Options are Incorrect
+Iron deficiency causes microcytic (small) hypochromic RBCs — opposite of macrocytosis.
+B12 deficiency in infants is from B12-deficient breast milk (strict vegan mother), not goat's milk feeding.
+Aplastic anemia causes pancytopenia — all cell lines, not just macrocytic anemia.
+Educational Objective
+•
+Goat's milk + infant + megaloblastic anemia = folate deficiency
+•
+Folate vs B12: goat's milk is LOW in folate, adequate in B12
+•
+Megaloblastic smear: macrocytes + hypersegmented neutrophils
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 47
+A 16 year old girl presented with progressive numbness, tingling, and pain in both feet of one week. Over the next 10 days, her lower extremities became weaker. She had a diarrheal illness 12 days before onset. Temp=37°C, power 2/5 over lower extremities and absent reflexes bilaterally in both upper and lower extremities. CSF: WBC=5/HPF, protein=63mg/dL, glucose=60mg/dL. What is the most likely etiology?
+
+Choices:
+A. Escherichia coli (your answer)
+B. Salmonella typhimurium
+C. Campylobacter jejuni [CORRECT ANSWER]
+D. Yersinia enterocolitica
+
+Explanation:
+Clinical Analysis
+Post-diarrheal ascending weakness with areflexia and CSF albuminocytologic dissociation is Guillain-Barré syndrome — Campylobacter jejuni is the single most common preceding infectious trigger.
+GBS is diagnosed by the combination of ascending flaccid weakness, generalized areflexia, and CSF albuminocytologic dissociation (elevated protein with normal or near-normal WBC). Campylobacter jejuni gastroenteritis precedes GBS in ~30% of post-infectious cases worldwide — the classic timing is 1–4 weeks after the GI infection, matching this patient (diarrhea 12 days ago).
+The mechanism is molecular mimicry: C. jejuni surface lipopolysaccharides share antigenic epitopes with gangliosides (GM1, GD1a) in peripheral nerve myelin, triggering an autoimmune attack. Salmonella, E. coli, and Yersinia can also cause diarrheal illness but are not the primary GBS-triggering organisms.
+Why the Other Options are Incorrect
+E. coli is not a primary trigger for GBS.
+Salmonella can cause diarrheal illness but is not a recognized major GBS trigger.
+Yersinia enterocolitica causes diarrheal illness and reactive arthritis; not a primary GBS trigger.
+Educational Objective
+•
+GBS post-diarrheal: Campylobacter jejuni = #1 trigger
+•
+CSF albuminocytologic dissociation: high protein + normal WBC = pathognomonic for GBS
+•
+Molecular mimicry: C. jejuni LPS mimics gangliosides GM1/GD1a
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 48
+A 2 year old male child with low grade fever, irritability and drowsiness had neck stiffness. CSF: leukocyte count=500 cells/mL (70% lymphocyte), low glucose, markedly elevated protein. No organism on gram stain. What is the most likely diagnosis?
+
+Choices:
+A. Viral meningitis (your answer)
+B. Bacterial meningitis
+C. Tuberculous meningitis [CORRECT ANSWER]
+D. Cryptococcal meningitis
+
+Explanation:
+Clinical Analysis
+Lymphocytic pleocytosis with markedly low glucose, very high protein, and negative Gram stain is the characteristic CSF pattern of tuberculous meningitis — especially in a high TB-burden setting.
+TBM produces a specific CSF pattern: lymphocytic pleocytosis (not neutrophilic), significantly low glucose (often <45 mg/dL), markedly elevated protein (100–500+ mg/dL), and a negative standard Gram stain. This distinguishes it from bacterial meningitis (neutrophilic, Gram stain often positive) and viral meningitis (normal glucose, only mildly elevated protein).
+Cryptococcal meningitis also causes lymphocytic, low-glucose, high-protein CSF but is diagnosed by India ink positivity and cryptococcal antigen — more common in immunocompromised adults. In a 2-year-old in Ethiopia, TBM is the most clinically appropriate answer for this CSF pattern. AFB stain or TB culture/PCR on CSF would be the diagnostic next step.
+Why the Other Options are Incorrect
+Viral meningitis has normal glucose and only mildly elevated protein — not the markedly low glucose and very high protein seen here.
+Bacterial meningitis features neutrophilic pleocytosis (>80% PMNs) and usually a positive Gram stain.
+Cryptococcal meningitis is similar to TBM on CSF but is diagnosed by India ink/cryptococcal antigen and is rare in immunocompetent 2-year-olds.
+Educational Objective
+•
+TBM CSF: lymphocytic + very low glucose + markedly high protein + negative Gram stain
+•
+Bacterial: neutrophilic + low glucose + positive Gram stain
+•
+Viral: lymphocytic + normal glucose + mildly elevated protein
+
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 49
+A 3 year old child admitted two days ago for hypospadias repair started to have fever with no other symptoms. T=38.2°C, other vital signs all normal. What is the initial step?
+
+Choices:
+A. Give antipyretics and proceed with the surgery (your answer)
+B. Discharge and reschedule
+C. Investigate for hospital associated infection [CORRECT ANSWER]
+D. Start broad spectrum antibiotics
+
+Explanation:
+Clinical Analysis
+New-onset fever in a hospitalized child after a urological procedure demands investigation for hospital-acquired infection before any surgical or antibiotic decisions are made.
+New fever developing 48 hours after admission (hospital-acquired fever) must be investigated for a source before treatment. After a urological procedure (hypospadias repair involving the urethra), catheter-associated UTI is the most likely source. The workup should include urine analysis and culture, blood cultures, wound site inspection, and CXR if respiratory symptoms develop.
+Surgery cannot proceed in the presence of active infection (increased risk of surgical site infection and sepsis). Starting broad-spectrum antibiotics without investigation violates antibiotic stewardship principles — the organism and sensitivity must guide treatment. Discharging and rescheduling ignores the active problem.
+Why the Other Options are Incorrect
+Proceeding with surgery despite active fever risks surgical site infection and septic complications.
+Discharging without investigating an active hospital-acquired infection is inappropriate.
+Starting antibiotics without identifying the source violates antibiotic stewardship and risks inadequate coverage.
+Educational Objective
+•
+Post-urological hospital-acquired fever: UTI is the most likely source → urine culture first
+•
+Surgery cannot proceed with unresolved active infection
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 50
+A 3-year-old boy presents with ongoing wheezing with intermittent fevers for 6 weeks. Scattered wheeze over the chest. CBC reveals marked eosinophilia. ESR=40 in the first hour. CXR has no abnormality. What is the best treatment?
+
+Choices:
+A. Salbutamol (your answer)
+B. Diphenhydramine
+C. Albendazole [CORRECT ANSWER]
+D. Praziquantel
+
+Explanation:
+Clinical Analysis
+Persistent wheezing with marked eosinophilia and normal CXR in a toddler is visceral larva migrans (Toxocariasis/Löffler's syndrome) — treated with albendazole, a broad-spectrum antihelminthic.
+Toxocara canis/cati larvae are ingested from soil contaminated with dog/cat feces — common in toddlers who play in dirt. The larvae migrate through tissues including the lungs (visceral larva migrans), causing eosinophilic inflammation → persistent wheeze, fever, and marked eosinophilia (>1500/μL). CXR may be normal or show transient infiltrates. Albendazole 400mg BID for 5 days is the drug of choice.
+Salbutamol treats bronchospasm symptomatically but does not address the parasite. Praziquantel is for cestodes (tapeworms) and trematodes (flukes) — not effective against nematodes like Toxocara. Diphenhydramine is an antihistamine, not an antihelminthic.
+Why the Other Options are Incorrect
+Salbutamol treats bronchospasm symptomatically but does not eradicate the larval parasite.
+Diphenhydramine is an antihistamine with no antihelminthic activity.
+Praziquantel is for cestodes and trematodes — not effective against Toxocara (a nematode).
+Educational Objective
+•
+Toxocariasis (VLM): toddler + marked eosinophilia + wheeze + normal CXR = Löffler's syndrome
+•
+Tx: albendazole (not praziquantel — that's for tapeworms/flukes)
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 51
+The parents of a healthy 4 year old girl weighing 22kg are planning to travel to Arba-Minch (chloroquine-resistant P. falciparum area) and want malaria prophylaxis. What is the most appropriate drug?
+
+Choices:
+A. Doxycycline (your answer)
+B. Sulfadoxine/Pyridoxine
+C. Mefloquine
+D. Atovaquone/proguanil [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+Atovaquone/proguanil (Malarone) is the preferred prophylaxis for children traveling to chloroquine-resistant falciparum areas — doxycycline is absolutely contraindicated in children under 8.
+For chloroquine-resistant P. falciparum areas, the pediatric prophylaxis options are atovaquone/proguanil or mefloquine. Atovaquone/proguanil (Malarone) is preferred: it has a pediatric formulation, is taken daily starting 1–2 days before travel through 7 days after return, and has a favorable tolerability profile. It is safe for children ≥5kg.
+Doxycycline is absolutely contraindicated in children under 8 years — it causes permanent tooth discoloration and enamel hypoplasia in developing teeth. This child is 4 years old, so doxycycline is ruled out. Mefloquine is an alternative but has significant neuropsychiatric side effects. Sulfadoxine/pyrimethamine is not a standard prophylactic agent.
+Why the Other Options are Incorrect
+Doxycycline is absolutely contraindicated in children under 8 years old.
+Sulfadoxine/pyrimethamine (SP) is used for intermittent preventive treatment in pregnancy, not as a prophylactic agent for travelers.
+Mefloquine is an alternative but has significant neuropsychiatric adverse effects; atovaquone/proguanil is preferred.
+Educational Objective
+•
+Child <8 years + chloroquine-resistant area = atovaquone/proguanil (NOT doxycycline)
+•
+Doxycycline contraindicated <8 years: permanent tooth staining
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 52
+A 2 year old male child presented with cough and fast breathing of 3 hours duration after he drank from a can where parents stored kerosene. RR=52, SpO2=85%, chest was clear. CXR was sent. What abnormality do you expect on CXR?
+
+Choices:
+A. Coalescing nodular opacities (your answer)
+B. Normal CXR finding [CORRECT ANSWER]
+C. Pneumatoceles
+D. Costophrenic angle obliteration
+
+Explanation:
+Clinical Analysis
+At 3 hours after kerosene ingestion, the CXR is expected to be normal — radiological changes of aspiration pneumonitis from hydrocarbon ingestion typically appear 4–8 hours after ingestion, despite early respiratory symptoms.
+Kerosene (petroleum hydrocarbon) aspiration causes chemical pneumonitis, but there is a temporal lag between aspiration and radiological manifestation. Tachypnea and desaturation at 3 hours reflect early chemical airway irritation, not yet consolidated infiltrates. Radiological changes (perihilar infiltrates, lower lobe opacities) typically develop 4–24 hours after ingestion.
+This timing distinction is clinically important: the child is symptomatic but the CXR appears normal at 3 hours. Treatment is supportive: oxygen, bronchodilators if bronchospasm; do NOT induce vomiting (increases aspiration risk). Serial CXR in 6–12 hours will show evolving changes.
+Why the Other Options are Incorrect
+Coalescing nodular opacities (as seen in aspiration pneumonitis) appear later — not at 3 hours.
+Pneumatoceles are late complications of staphylococcal pneumonia, not early hydrocarbon aspiration.
+Costophrenic angle obliteration (pleural effusion) is not an early finding of kerosene aspiration.
+Educational Objective
+•
+Kerosene + CXR at 3 hours = normal (changes appear at 6–24 hours)
+•
+NEVER induce vomiting for hydrocarbon ingestion — increases aspiration
+•
+Treatment: supportive, oxygen, bronchodilators
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 53
+A 14 year old female lost consciousness of 1 hour after taking unknown substance. Parents noticed increased urination. On examination: confused, increased secretions from nose and mouth, chest has transmitted sounds, reactive and DILATED pupils, GCS=12/15. What is the most likely agent ingested?
+
+Choices:
+A. Lead (your answer)
+B. Opioids
+C. Organophosphate [CORRECT ANSWER]
+D. Anticonvulsant drug
+
+Explanation:
+Clinical Analysis
+Increased secretions (sialorrhea, rhinorrhea), bronchospasm, urinary frequency, and altered consciousness compose the cholinergic toxidrome — pointing to organophosphate poisoning.
+Organophosphates inhibit acetylcholinesterase, causing accumulation of acetylcholine at muscarinic and nicotinic receptors. Muscarinic effects: increased secretions (sialorrhea, rhinorrhea), bronchorrhea/bronchospasm (transmitted sounds), urinary frequency/incontinence, GI hypermotility. CNS effects: confusion, seizures, coma. Although classic organophosphate toxicity causes miosis (pinpoint pupils), in severe poisoning nicotinic overstimulation can produce mydriasis — making the dilated pupils in this case consistent with organophosphate.
+Opioids cause miosis (pinpoint pupils), respiratory depression, and reduced secretions — the opposite profile. Lead causes chronic toxicity (anemia, encephalopathy), not acute hypersecretion. Anticonvulsants do not produce the hypersecretory cholinergic syndrome.
+Why the Other Options are Incorrect
+Lead poisoning is chronic and does not cause an acute hypersecretory syndrome.
+Opioids cause miosis, respiratory depression, and decreased (not increased) secretions.
+Anticonvulsants (e.g., phenytoin, carbamazepine) do not cause cholinergic hypersecretion.
+Educational Objective
+•
+Organophosphate: DUMBELS — Diarrhea, Urination, Miosis, Bradycardia, Emesis, Lacrimation, Salivation
+•
+Treatment: atropine (muscarinic block) + pralidoxime (reactivate AChE)
+•
+Pupils in organophosphate: usually miosis, but severe cases may have mydriasis
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 54
+A mother brought her 2 days old neonate. She had a forceps delivery at health center. Examination: neonate had internally rotated adducted left shoulder, extended elbow and flexed hands at the wrist (Moro absent on left side). What is the most likely diagnosis?
+
+Choices:
+A. Klumpke's paralysis (your answer)
+B. Left shoulder dislocation
+C. Left humeral fracture
+D. Erb's palsy [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+The classic "waiter's tip" position — arm adducted, internally rotated, elbow extended, wrist flexed — following an assisted delivery is pathognomonic for Erb's palsy (C5-C6 upper brachial plexus injury).
+Erb's palsy results from excessive downward traction on the head during delivery → stretching of C5-C6 nerve roots (upper brachial plexus). Affected muscles: deltoid (abduction lost), external rotators, biceps (elbow flexion lost), supinators — leaving the arm adducted and internally rotated with extended elbow. Wrist and finger flexion (C7-C8) is preserved, producing the wrist-flexed "waiter's tip" position. Absent Moro on the affected side confirms unilateral upper limb weakness.
+Klumpke's palsy affects C8-T1 (lower brachial plexus) → claw hand, wrist drop, from upward traction during breech delivery. Shoulder dislocation or humeral fracture would not produce the specific nerve distribution pattern.
+Why the Other Options are Incorrect
+Klumpke's palsy affects C8-T1 (lower plexus) → claw hand, not the waiter's tip position.
+Shoulder dislocation would cause pain and restricted range of motion, not a specific nerve-distribution weakness pattern.
+Humeral fracture would not produce the characteristic nerve-distribution findings of upper plexus palsy.
+Educational Objective
+•
+Erb's palsy: C5-C6, "waiter's tip" = adducted + internally rotated + extended elbow + flexed wrist
+•
+Klumpke's: C8-T1, "claw hand" = wrist drop, intrinsic hand weakness
+•
+Most recover spontaneously by 3 months; surgical referral if no recovery by 3–6 months
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 55
+A 48 hour old male neonate delivered via assisted vaginal delivery is admitted to NICU with swelling over his head of a day duration. On examination: RR=70bpm, PR=166bpm, firm localized swelling over right parieto-occipital area, warm extremities. Hgb=9mg/dL. You gave oxygen via nasal prong. What is the next step?
+
+Choices:
+A. Transfuse with 10ml/kg of PRBC over 3 hours [CORRECT ANSWER]
+B. Give 10ml/kg of normal saline as fast as possible
+C. Supplement with iron
+D. Administer IV antibiotics
+
+Explanation:
+Clinical Analysis
+Neonatal cephalohematoma with Hgb 9 g/dL and signs of cardiovascular compromise (tachycardia, tachypnea) indicates significant blood loss anemia requiring PRBC transfusion.
+Cephalohematoma is a subperiosteal hematoma (firm, does not cross suture lines) from birth trauma, commonly seen with assisted deliveries. Blood loss into the cephalohematoma can be significant. A neonatal Hgb of 9 g/dL (normal: 14–20 g/dL) with tachycardia (PR 166) and tachypnea (RR 70) indicates symptomatic anemia from blood loss — the threshold for transfusion in a symptomatic neonate. PRBC at 10mL/kg over 3 hours is the standard neonatal transfusion protocol.
+Normal saline addresses volume only, not oxygen-carrying capacity — the primary deficit here is anemia. Iron supplementation treats chronic iron deficiency, not acute hemorrhagic anemia. Antibiotics have no role in the absence of infection signs.
+Why the Other Options are Incorrect
+Normal saline expands volume but cannot replace the oxygen-carrying capacity lost from hemorrhagic anemia.
+Iron supplementation is for chronic iron deficiency, not acute blood loss anemia.
+There are no signs of infection; antibiotics are not indicated.
+Educational Objective
+•
+Symptomatic neonatal anemia (Hgb <10 + tachycardia/tachypnea) → PRBC 10mL/kg over 3 hours
+•
+Cephalohematoma: firm, does NOT cross suture lines (vs. caput: crosses suture lines, soft)
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 56
+An intern came for consultation about a neonate being managed for neurosyphilis. What measure could have PREVENTED such condition?
+
+Choices:
+A. Prevent acquisition of syphilis in a woman of child bearing age
+B. Prompt diagnosis and treatment of both parents (your answer)
+C. Prompt diagnosis and treatment of the mother [CORRECT ANSWER]
+D. Prompt diagnosis and follow with treponemal tests
+
+Explanation:
+Clinical Analysis
+Congenital syphilis is prevented by prompt detection and treatment of the MOTHER during pregnancy — treating the mother is the most direct intervention to prevent transplacental transmission.
+Treponema pallidum crosses the placenta and causes congenital syphilis when the mother has untreated infection during pregnancy. Universal antenatal syphilis screening (RPR/VDRL at the first ANC visit) followed by benzathine penicillin treatment of seropositive mothers is the most effective preventive strategy. Treating the mother prevents transplacental transmission to the fetus.
+Treating both parents is important for STI control and preventing maternal reinfection, but congenital syphilis specifically is prevented by treating the mother — it is the mother's blood-placenta-fetus interface that matters. Prevention of acquisition and serological follow-up are also important but are not as directly causal as maternal treatment.
+Why the Other Options are Incorrect
+Primary prevention of maternal acquisition is ideal but more distal than treating established infection during pregnancy.
+Paternal treatment prevents reinfection of the mother but does not directly prevent fetal transmission if the mother is already infected.
+Serological follow-up with treponemal tests monitors response but is not the primary preventive measure.
+Educational Objective
+•
+Congenital syphilis prevention = antenatal screening + maternal treatment with penicillin
+•
+Mother's treatment directly blocks transplacental transmission to the fetus
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 57
+A 7 year old female child comes with fatigue, tinnitus and palpitation. She has failure to thrive and severe pallor. Height=125cm, weight=25kg, serum creatinine=1mg/dL. What is her estimated glomerular filtration rate?
+
+Choices:
+A. 51 [CORRECT ANSWER]
+B. 61
+C. 55
+D. 65
+
+Explanation:
+Clinical Analysis
+Bedside Schwartz formula: eGFR = 0.413 x height (cm) / serum creatinine (mg/dl) = 0.413 x 125 / 1 = 51.6 ml/min/1.73 m², so about 51.
+The updated (bedside) Schwartz constant 0.413 is used with enzymatic creatinine assays in children 1-18 years. Older constants (0.55 for children, 0.70 for adolescent boys) give higher values (about 69 here), but none of them gives 61.
+An eGFR around 51 (CKD stage 3a) fits a child with failure to thrive and severe pallor (anaemia of CKD).
+Answer update: The original exam key was B (61). It has been changed to A to match current guidelines.
+Why the Other Options are Incorrect
+61 does not result from any standard Schwartz constant (0.413 gives 51.6; 0.55 gives 68.75).
+55 is not the result of the calculation.
+65 is close to the old 0.55 constant (68.75) but is still not the correct answer.
+Educational Objective
+•
+Bedside Schwartz: eGFR = 0.413 x height(cm) / Cr(mg/dl)
+•
+Height in cm, creatinine in mg/dl
+•
+eGFR 45-59 = CKD stage 3a
+
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 58
+A newborn weighing 3500gm is on NGT feeding for treatment of sepsis. You want to provide 120Kcal/kg/day fed every 3 hours. How much breast milk is required per feed?
+
+Choices:
+A. 80 mL [CORRECT ANSWER]
+B. 60 mL
+C. 50 mL
+D. 70 mL
+
+Explanation:
+Clinical Analysis
+120 kcal/kg/day x 3.5 kg = 420 kcal/day. Breast milk gives about 0.67 kcal/ml (20 kcal/oz) → 420 / 0.67 = about 630 ml/day. Fed every 3 hours = 8 feeds → about 78 ml per feed ≈ 80 ml.
+Step by step: energy need = 120 x 3.5 = 420 kcal/day. Volume = 420 / 0.67 = 627 ml/day. Per feed = 627 / 8 = 78 ml, so 80 ml is the closest option.
+70 ml per feed would come from 150 ml/kg/day of fluid (525 ml / 8 = 66 ml), which is a fluid calculation, not the 120 kcal/kg energy target asked for.
+Answer update: The original exam key was D (70 ml).
+Why the Other Options are Incorrect
+60 ml x 8 = 480 ml ≈ 320 kcal = about 92 kcal/kg/day, below the target.
+50 ml x 8 = 400 ml ≈ 268 kcal = about 77 kcal/kg/day, far below the target.
+70 ml x 8 = 560 ml ≈ 375 kcal = about 107 kcal/kg/day, below 120.
+Educational Objective
+•
+Breast milk / standard formula ≈ 0.67 kcal/ml (20 kcal/oz)
+•
+Term neonate energy need ≈ 100-120 kcal/kg/day
+•
+Every 3 hours = 8 feeds per day
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 59
+A mother brought her 6 month old infant to the vaccination center. The baby was born preterm. What infant feeding practice is advised?
+
+Choices:
+A. Introduce low calorie diet (your answer)
+B. Discourage phytate diet
+C. Give cow's milk no more than 200 ml/day
+D. Continue exclusive breast feeding [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+For preterm infants, exclusive breastfeeding continues until 6 months of corrected age — not chronological age — making continuation of exclusive breastfeeding the correct advice at 6 months chronological age.
+WHO guidelines recommend exclusive breastfeeding for the first 6 months. For preterm infants, this applies to 6 months of corrected age (chronological age minus the weeks of prematurity). A preterm infant who is 6 months chronological age may still be at less than 6 months corrected age, so exclusive breastfeeding should continue. Breast milk also provides critical protection against necrotizing enterocolitis and infections in preterm infants.
+Cow's milk is inappropriate for infants under 12 months. Complementary foods are introduced at 6 months corrected age, not chronological age, for preterm babies. Low-calorie diets are contraindicated for growing preterm infants who have increased caloric needs.
+Why the Other Options are Incorrect
+Low-calorie diet contradicts the increased caloric needs of a preterm infant for catch-up growth.
+Phytate reduction is relevant for complementary feeding timing; this infant is not yet at complementary feeding age.
+Cow's milk is inappropriate for infants under 12 months and should not be introduced at 6 months.
+Educational Objective
+•
+Preterm infant feeding: exclusive breastfeeding until 6 months CORRECTED age
+•
+Corrected age = chronological age − weeks of prematurity
+•
+Cow's milk: not appropriate before 12 months
+
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 60
+A 5 week old female infant was brought to OPD with audible breathing sound since birth. Mother reported she is gaining weight and feeds well but frequently spits up. Examination shows subcostal retraction and stridor. What is the most likely diagnosis?
+
+Choices:
+A. Laryngomalacia [CORRECT ANSWER]
+B. Subglottic hemangioma
+C. Tracheomalacia
+D. Vascular ring
+
+Explanation:
+Clinical Analysis
+Inspiratory stridor present since birth with normal weight gain and associated GER in a 5-week-old is the classic presentation of laryngomalacia — the most common cause of congenital stridor.
+Laryngomalacia accounts for >60% of congenital laryngeal anomalies. Immature, floppy supraglottic cartilage collapses during inspiration → inspiratory stridor. The key reassuring features here are: onset at birth (neonatal), maintaining normal weight and feeding (mild form), and associated GER (due to vagal tone dysregulation — very common in laryngomalacia). It typically resolves spontaneously by 12–18 months.
+Tracheomalacia causes expiratory stridor (trachea collapses during exhalation) and often a barky cough. Subglottic hemangioma worsens progressively between 2–4 months — not present since birth. Vascular ring is usually associated with biphasic stridor and feeding difficulties.
+Why the Other Options are Incorrect
+Subglottic hemangioma typically presents at 2–4 months with progressive biphasic stridor; not since birth.
+Tracheomalacia produces expiratory stridor (trachea collapses on exhalation), not inspiratory.
+Vascular ring typically presents with biphasic stridor and prominent feeding difficulties from esophageal compression.
+Educational Objective
+•
+Laryngomalacia: onset at birth + inspiratory stridor + normal growth + GER = reassuring mild form
+•
+Self-resolves by 12–18 months in most cases
+•
+Tracheomalacia: expiratory (not inspiratory) stridor
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 61
+A 4 year old male child was brought to ER with difficulty swallowing, drooling of saliva and fever of a day duration. He is sitting upright in a tripod position, chin up, T=39°C. What is the initial step in management?
+
+Choices:
+A. IV antibiotics (your answer)
+B. IM Dexamethasone
+C. Oral suction in the OR
+D. Direct laryngoscopy in the OR [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+Suspected epiglottitis (tripod position, drooling, chin up, high fever): first secure the airway in the operating room by direct laryngoscopy and intubation by the most experienced person, with surgical airway ready.
+Anything that upsets the child (lying them down, examining the throat, IV cannulation) can trigger complete obstruction. Keep the child calm on the parent's lap with blow-by oxygen and move straight to the OR.
+IV antibiotics (ceftriaxone) and cultures are given immediately AFTER the airway is secure. Steroids have no proven role.
+Answer update: The original exam key was A (IV antibiotics). It has been changed to D to match current guidelines.
+Why the Other Options are Incorrect
+Antibiotics are essential but come after airway control; IV cannulation may provoke obstruction.
+Steroids do not treat epiglottitis and delay airway management.
+Suction does not relieve supraglottic swelling; the problem is the swollen epiglottis.
+Educational Objective
+•
+Epiglottitis: airway FIRST, in the OR
+•
+No IV, no throat exam, no lying flat before airway control
+•
+Antibiotics right after intubation
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 62
+A 1 year old female child presented with cough and fever of 2 days. She had frequent treatment with antibiotics at a health center for recurrent cough. She is not vaccinated at all. What vaccine should be provided as a catch-up strategy?
+
+Choices:
+A. OPV0, DPT1, HIB1, Hep1, PCV1, Rota1 and measles vaccine (your answer)
+B. OPV1, DPT1, HIB1, Hep1, PCV1, Rota1 and measles vaccine
+C. BCG, OPV0, DPT1, HIB1, Hep1, PCV1, Rota1 and measles vaccine
+D. BCG, OPV1, DPT1, HIB1, Hep1, PCV1, Rota1 and measles vaccine [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+For an unvaccinated 1-year-old, the catch-up schedule includes BCG (still beneficial), OPV1 (not OPV0, which is the birth dose), all primary series dose 1 vaccines, and measles vaccine (due at 9 months).
+Key distinctions for this question: (1) BCG — can be given at any age in unvaccinated children; still protects against severe TB (meningitis, miliary TB). (2) OPV0 is specifically the birth dose given within 14 days of birth; at 1 year, give OPV1 as the start of the primary series — not OPV0. (3) All primary series vaccines (DPT/Penta1, Hib1, Hep B1, PCV1, Rota 1) start from dose 1. (4) Measles vaccine — due at 9 months and this child is 12 months, unvaccinated → give now.
+The combination BCG + OPV1 + DPT1 + HIB1 + Hep1 + PCV1 + Rota1 + Measles represents the complete catch-up for a fully unvaccinated 1-year-old in the Ethiopian EPI schedule.
+Why the Other Options are Incorrect
+OPV0 is a birth-specific dose; at 1 year, the primary series starts with OPV1. Also missing BCG.
+Correct OPV1, but missing BCG — which is still indicated for unvaccinated children.
+Includes BCG and most vaccines but incorrectly uses OPV0 (the birth-specific dose) instead of OPV1.
+Educational Objective
+•
+OPV0 = birth dose only (within 14 days); at 1 year → start with OPV1
+•
+BCG: give at any age in unvaccinated children
+•
+Measles: due at 9 months — give immediately if missed
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 63
+A 3 year-old male child is brought after swallowing 1 Birr coin. Where is the most likely area the coin will be stuck?
+
+Choices:
+A. The lower third esophagus (your answer)
+B. The upper third esophagus [CORRECT ANSWER]
+C. Abdominal esophagus
+D. The mid esophagus
+
+Explanation:
+Clinical Analysis
+Ingested coins in children most commonly lodge at the upper esophageal sphincter (cricopharyngeus muscle) — the narrowest point of the entire esophagus, located in the upper third.
+There are three anatomical narrowings in the esophagus where foreign bodies impact: (1) Cricopharyngeal sphincter (C6) — the narrowest, in the upper third; (2) Aortic arch/left main bronchus level (mid-esophagus, T4-5); (3) Lower esophageal sphincter at the diaphragm (T10). In children, the cricopharyngeal sphincter (upper third) is the most frequent site of coin impaction due to its relatively small caliber.
+If coins pass through the UES, they often pass the remainder of the GI tract without further impaction. Endoscopic retrieval is needed for coins stuck at the UES or causing symptoms.
+Why the Other Options are Incorrect
+Lower third impaction occurs at the LES — less common for swallowed coins in children.
+The abdominal esophagus (below diaphragm) is a less common impaction site.
+Mid-esophageal impaction at the aortic arch is the second most common site, not the most common.
+Educational Objective
+•
+Coin FBs in children: most common impaction site = upper third esophagus (cricopharyngeus)
+•
+3 esophageal narrowings: upper (cricopharyngeus) → mid (aortic arch) → lower (LES)
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 64
+A 36 year old known RVI patient had incision and drainage for perianal abscess 6 months ago. The wound healed except at the center of the scar where there is a 1x2cm persistent opening that discharges small amount of offensive fluid. He has no pain. What is the best diagnostic test for this patient's condition?
+
+Choices:
+A. Fistulography (your answer)
+B. Transrectal ultrasound
+C. Pelvic CT scan
+D. Pelvic MRI [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+Pelvic MRI is the gold standard for mapping anal fistula anatomy — it defines the tract, its relationship to the sphincters, and secondary extensions critical for surgical planning.
+This is a classic anal fistula: persistent external opening with offensive discharge following a drained perianal abscess. In an HIV patient, complex or high fistulas are more common. Pelvic MRI provides superior soft tissue resolution for: identifying the primary tract, secondary horseshoe extensions, residual abscess, the internal opening's relationship to the sphincter complex (intersphincteric vs. transsphincteric vs. suprasphincteric), and the circumferential resection margin. This is critical information for surgery to avoid iatrogenic fecal incontinence.
+Fistulography (contrast injection into the external opening) is less accurate than MRI for complex tracts and sphincter relationships. CT provides good cross-sectional imaging but inferior soft tissue resolution compared to MRI. Transrectal ultrasound is useful but operator-dependent and less accurate for high fistulas.
+Why the Other Options are Incorrect
+Fistulography is less accurate than MRI for complex fistulas and cannot demonstrate sphincter anatomy.
+Transrectal ultrasound is useful for simple fistulas but inferior to MRI for complex tracts.
+Pelvic CT has inferior soft tissue resolution compared to MRI for fistula mapping.
+Educational Objective
+•
+Anal fistula staging = pelvic MRI (gold standard)
+•
+MRI shows: tract, sphincter relationship, secondary extensions, residual abscess
+•
+Parks classification: intersphincteric → transsphincteric → suprasphincteric → extrasphincteric
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 65
+A 46 year old female patient has swelling in the upper part of the thigh near the groin for one year. Physical examination: reducible and non-tender mass lateral and inferior to the symphysis pubis. What is the most likely diagnosis?
+
+Choices:
+A. Direct inguinal hernia (your answer)
+B. Indirect inguinal hernia
+C. Obturator hernia
+D. Femoral hernia [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+A reducible groin mass located below and lateral to the pubic tubercle in a middle-aged woman is a femoral hernia — more common in women due to the wider female femoral canal.
+Femoral hernias protrude through the femoral canal, which lies below the inguinal ligament, medial to the femoral vessels, and lateral to the pubic tubercle. The landmark "lateral and inferior to the symphysis pubis" distinguishes femoral from inguinal hernias: inguinal hernias are located above the inguinal ligament and medial to the femoral vessels. Femoral hernias are more common in women (wider pelvis → wider femoral canal) and carry a high risk of incarceration and strangulation due to the rigid femoral ring.
+Inguinal hernias (direct or indirect) emerge above the inguinal ligament. Obturator hernia typically presents in elderly thin women with the Howship-Romberg sign (medial thigh pain with hip extension).
+Why the Other Options are Incorrect
+Direct inguinal hernia: above the inguinal ligament, through Hesselbach's triangle.
+Indirect inguinal hernia: above the inguinal ligament, through the deep inguinal ring.
+Obturator hernia: presents with Howship-Romberg sign (medial thigh pain), not a reducible groin lump.
+Educational Objective
+•
+Femoral hernia: below inguinal ligament, lateral to pubic tubercle — more common in women
+•
+Inguinal hernia: above inguinal ligament — more common in men
+•
+Femoral hernias: high incarceration risk due to rigid femoral ring
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 66
+A 39 year old farmer had on-and-off groin swelling for 2 years. Since 2 days the swelling became painful and non-reducible. He has crampy abdominal pain and 2 episodes of vomiting but is passing faces and flatus. Vital signs stable, soft abdomen and tender groin mass. What is the best management?
+
+Choices:
+A. Admit for close observation (your answer)
+B. Manual reduction of the mass with analgesics
+C. Emergency surgery [CORRECT ANSWER]
+D. Re-assure him
+
+Explanation:
+Clinical Analysis
+A groin hernia that has been painful and IRREDUCIBLE for 2 days with colicky abdominal pain and vomiting = incarcerated hernia with early obstruction. Treatment is emergency surgery.
+Taxis (manual reduction) is only considered early (within a few hours) in a hernia without signs of strangulation. After prolonged irreducibility there is a real risk of reducing dead bowel back into the abdomen ("reduction en masse"), so emergency herniotomy/herniorrhaphy with inspection of the bowel is done.
+Passing flatus does not exclude incarceration or strangulation (e.g. Richter's hernia).
+Answer update: The original exam key was B (manual reduction with analgesics).
+Why the Other Options are Incorrect
+Observation risks strangulation and bowel necrosis.
+After 2 days, taxis risks reducing compromised bowel.
+Reassurance is unsafe for an incarcerated hernia.
+Educational Objective
+•
+Incarcerated >6 h or obstruction signs → emergency surgery
+•
+Taxis only early and without strangulation signs
+•
+Beware reduction en masse and Richter's hernia
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 67
+An adult male who is fasting presented with severe sharp epigastric pain that gradually involved the whole abdomen of 6 hours duration. On examination: vital signs within normal range but diffuse abdominal tenderness with board-like rigidity. What is the next best step?
+
+Choices:
+A. Start broad spectrum antibiotics (your answer)
+B. Resuscitate with crystalloids
+C. Send for chest X-ray [CORRECT ANSWER]
+D. Send for ultrasound
+
+Explanation:
+Clinical Analysis
+Board-like rigidity with epigastric-origin pain radiating to the whole abdomen in a fasting patient is perforated peptic ulcer until proven otherwise — an erect CXR to detect free air under the diaphragm is the immediate next step.
+Perforated peptic ulcer presents with sudden severe epigastric pain spreading to the whole abdomen, board-like rigidity (generalized peritonitis from chemical peritonitis of gastric acid), and often occurs in fasting patients (empty stomach prevents omental sealing). The most important immediate investigation is an erect (upright) chest X-ray: free air (pneumoperitoneum) under the diaphragm is seen in ~75–80% of cases and confirms the diagnosis.
+The CXR establishes the diagnosis and triggers the decision for emergency laparotomy. IV fluids and antibiotics will follow, but the diagnostic step is first. Ultrasound can detect free fluid but is less sensitive for free air; CXR is faster and the standard first test for suspected perforation.
+Why the Other Options are Incorrect
+Antibiotics are needed but come after confirming the diagnosis with CXR.
+Resuscitation follows, but the diagnostic step to guide surgical decision is the CXR.
+Ultrasound is inferior to CXR for detecting free air and is not the first choice for suspected perforation.
+Educational Objective
+•
+Perforated viscus = erect CXR first → free air under diaphragm (pneumoperitoneum)
+•
+Present in ~75–80% of perforated peptic ulcers
+•
+After CXR: IV fluids + antibiotics + emergency laparotomy
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 68
+A 23 year old male is scheduled for emergency surgery under general anesthesia for acute appendicitis after being symptomatic for 36 hours. He has taken solid food an hour back. What is the appropriate alternative to minimize complication?
+
+Choices:
+A. Rapid sequence induction of anesthetic agents [CORRECT ANSWER]
+B. Bag ventilation before giving muscle relaxant
+C. Keep him NPO for the next six hours
+D. Use un-cuffed endotracheal tube
+
+Explanation:
+Clinical Analysis
+A full stomach combined with the need for emergency surgery requires rapid sequence induction (RSI) — the technique specifically designed to minimize pulmonary aspiration risk by eliminating the window of unprotected airway.
+RSI technique: pre-oxygenate → simultaneous IV induction agent + rapid-acting neuromuscular blocker (succinylcholine) → cricoid pressure (Sellick's maneuver) → immediate intubation without bag-mask ventilation. This minimizes the time the airway is unprotected in a patient with a full stomach (eaten 1 hour ago) at high risk for aspiration (Mendelson's syndrome).
+Bag-mask ventilation before the muscle relaxant inflates the stomach, increasing regurgitation risk. Waiting 6 hours NPO is not possible with acute appendicitis (perforation risk increases every hour). An uncuffed ETT would allow gastric acid to pass into the lungs during ventilation — the opposite of what is needed.
+Why the Other Options are Incorrect
+Bag ventilation before muscle relaxant inflates the stomach and increases aspiration risk — contraindicated in RSI.
+Acute appendicitis with 36-hour history cannot wait 6 hours NPO — perforation risk is high.
+Uncuffed ETT fails to protect the airway from aspiration of gastric contents.
+Educational Objective
+•
+Full stomach + emergency surgery = RSI (Rapid Sequence Induction)
+•
+RSI: pre-O2 → induction + succinylcholine simultaneously → cricoid pressure → immediate intubation
+•
+NO bag-mask ventilation in RSI (risks gastric inflation → aspiration)
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 69
+An apparently healthy young man underwent fistulectomy. Fifteen minutes after spinal anesthesia, he developed hypotension. What is the best initial management?
+
+Choices:
+A. Fluid Administration [CORRECT ANSWER]
+B. Initiating vasopressor
+C. Putting the patient in Trendelenburg position
+D. Cardiologist consultation
+
+Explanation:
+Clinical Analysis
+Spinal anesthesia-induced hypotension results from sympathetic blockade causing vasodilation — the first-line response is IV crystalloid fluid administration to restore intravascular volume and venous return.
+Spinal anesthesia blocks sympathetic ganglia → peripheral vasodilation → decreased venous return → reduced cardiac output → hypotension. The initial treatment is rapid IV fluid administration (crystalloid pre-loading or co-loading), which expands intravascular volume, increases venous return, and restores blood pressure. This is the standard first-line response before vasopressors.
+Vasopressors (ephedrine or phenylephrine) are second-line when fluids alone are insufficient. Trendelenburg position is a helpful adjunct (improves venous return) but is not the primary treatment. Cardiology consultation is not indicated for routine spinal hypotension.
+Why the Other Options are Incorrect
+Vasopressors are second-line after fluid challenge fails or hypotension is severe.
+Trendelenburg is a useful positional adjunct but not the primary initial treatment.
+Cardiologist consultation is not indicated for routine spinal anesthesia-induced hypotension.
+Educational Objective
+•
+Spinal hypotension: vasodilation from sympathetic block → treat with IV fluids first
+•
+Vasopressors (ephedrine/phenylephrine): second-line if fluids insufficient
+•
+Target MAP ≥65 mmHg (or ≥80 mmHg in elderly/hypertensive)
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 70
+A 60 year old male presented with vomiting of ingested matter of two months worsened in the last two weeks. Hct=27%, upper GI endoscopy showed pyloric thickening and difficult to pass the scope. What is the expected electrolyte imbalance?
+
+Choices:
+A. Hypochloremic and hyperkalemic metabolic alkalosis (your answer)
+B. Hypochloremic and hyperkalemic metabolic acidosis
+C. Hypochloremic and hypokalemic metabolic alkalosis [CORRECT ANSWER]
+D. Hypochloremic and hypokalemic metabolic acidosis
+
+Explanation:
+Clinical Analysis
+Persistent vomiting of gastric contents from pyloric/gastric outlet obstruction causes the classic triad: hypochloremic, hypokalemic metabolic alkalosis — from loss of HCl with subsequent renal and transcellular K+ depletion.
+Gastric juice contains HCl: prolonged vomiting → loss of Cl⁻ (hypochloremia) and H⁺ (metabolic alkalosis). Potassium is lost through: direct loss in gastric fluid + transcellular shift (alkalosis drives H⁺ out of cells → K⁺ enters cells) + renal loss (volume depletion activates aldosterone → Na⁺ saved at cost of K⁺ excretion) → hypokalemia. The classic "paradoxical aciduria" occurs as kidneys excrete H⁺ to save Na⁺ and K⁺ despite systemic alkalosis.
+This metabolic profile is mandatory to correct before any surgical intervention (e.g., resection of the obstructing pyloric lesion). Treatment: IV normal saline with KCl supplementation.
+Why the Other Options are Incorrect
+Hyperkalemia does not occur in gastric outlet obstruction — K⁺ is lost, not retained.
+Metabolic acidosis is not produced by pyloric obstruction; HCl loss produces alkalosis.
+Metabolic acidosis is not the result of gastric juice (HCl) loss.
+Educational Objective
+•
+Gastric outlet obstruction vomiting = hypochloremic + hypokalemic metabolic alkalosis + paradoxical aciduria
+•
+Mechanism: HCl loss → ↓Cl⁻, ↑pH; K⁺ lost in gastric fluid + renal + transcellular shifts
+•
+Correct before surgery with NS + KCl
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 71
+A 65 year old male patient with gangrenous small bowel primary volvulus underwent distal ileal resection and ileostomy. On his 7th post-operative day he starts to have constipation, weakness and fatigue. On physical examination, diminished tendon reflexes. What is the most likely cause?
+
+Choices:
+A. Hypocalcaemia (your answer)
+B. Hypochloromia
+C. Hypokalemia [CORRECT ANSWER]
+D. Hypomagnesaemia
+
+Explanation:
+Clinical Analysis
+Ileostomy output is rich in potassium — post-operative hypokalemia causes the classic triad of constipation (ileus), muscle weakness, fatigue, and hyporeflexia seen here on day 7.
+Ileostomy drains small intestinal contents with high potassium and sodium content. Progressive K⁺ depletion causes: (1) smooth muscle dysfunction → constipation/ileus; (2) skeletal muscle weakness and fatigue; (3) neuromuscular: diminished tendon reflexes (hyporeflexia). ECG changes (flat T-waves, U-waves, prolonged QT) may also occur.
+Hypocalcemia causes hypERreflexia (not hypo), tetany, and paresthesias — opposite neuromuscular findings. Hypomagnesemia can also cause hyporeflexia but is less directly related to high-output ileostomy. Hypochloremia does not produce this specific constellation of findings.
+Why the Other Options are Incorrect
+Hypocalcemia causes hyperreflexia (not hyporeflexia), tetany, and positive Chvostek/Trousseau signs.
+Hypochloremia alone does not explain constipation, weakness, and hyporeflexia.
+Hypomagnesemia can cause some overlapping features but is less directly caused by ileostomy losses than hypokalemia.
+Educational Objective
+•
+Ileostomy → K⁺ loss → hypokalemia: constipation + weakness + hyporeflexia + U-waves on ECG
+•
+Hypocalcemia → hyperreflexia (opposite) + Chvostek/Trousseau signs
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 72
+A 50 year old male presented with failure to pass feces and flatus of two days. Abdomen grossly distended and tympanitic. Plain abdominal X-ray: distended bowel loops with multiple peripheral air fluid levels. Surgery is planned. When should prophylactic antibiotic be administered?
+
+Choices:
+A. 30 minutes before induction (your answer)
+B. 60 minutes before induction
+C. 30 minutes before incision [CORRECT ANSWER]
+D. 60 minutes before incision
+
+Explanation:
+Clinical Analysis
+Surgical antibiotic prophylaxis must be administered 30–60 minutes before skin incision — not before induction — to ensure peak tissue drug levels at the moment of bacterial contamination.
+Evidence-based guidelines (WHO, CDC) specify that prophylactic antibiotics should be given within 60 minutes before incision, with most beta-lactams (cefazolin) ideally given 30 minutes before incision to allow infusion completion and peak tissue concentrations. The reference point is the INCISION — not induction of anesthesia, which occurs several minutes before cutting.
+If antibiotics are given "before induction," they may be administered >60 minutes before incision, allowing tissue levels to fall below effective concentrations by the time the wound is made. Vancomycin requires 60 minutes before incision due to its slower infusion rate. Standard cephalosporins: 30 minutes before incision.
+Why the Other Options are Incorrect
+Before induction may be >60 min before incision — tissue levels can fall below effective range by the time of cutting.
+60 min before induction is too early and risks subtherapeutic levels at the time of incision.
+60 min before incision is the timing for vancomycin, not standard cephalosporins.
+Educational Objective
+•
+Surgical prophylaxis: 30 min before INCISION (not induction) for cephalosporins
+•
+Vancomycin: 60 min before incision (slow infusion)
+•
+Reference point = skin incision, not anesthesia induction
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 73
+A 30 year old male was operated for perforated appendicitis on IV antibiotics. On 5th postoperative day, he started to have wound site purulent discharge. WBC=13,000 cells/mL and abdominal USS was unremarkable. What will be the next step?
+
+Choices:
+A. Relaparatomy and lavage (your answer)
+B. Change the antibiotics
+C. Open and wash the wound [CORRECT ANSWER]
+D. Continue with the antibiotics for five more days
+
+Explanation:
+Clinical Analysis
+A superficial surgical site infection with visible pus and a normal abdominal ultrasound requires wound opening and drainage — antibiotics alone cannot resolve established wound pus.
+This is a superficial SSI: purulent discharge at the wound site with no deep abdominal pathology on ultrasound (no abscess, no anastomotic leak). The correct treatment is to open the wound (remove sutures/staples), irrigate with saline, and pack with moist gauze for secondary intention healing. Established wound pus under pressure requires surgical drainage — antibiotics cannot penetrate pus effectively.
+Relaparotomy is for deep abdominal pathology (intra-abdominal abscess, anastomotic leak, retained foreign body) — the normal USS rules this out. Changing or continuing antibiotics without wound drainage is insufficient for established SSI with pus.
+Why the Other Options are Incorrect
+USS is normal — no intra-abdominal pathology to justify relaparotomy.
+Changing antibiotics without wound drainage cannot resolve pus under skin closure.
+Continuing the same antibiotics for 5 more days without drainage will not resolve the established wound infection.
+Educational Objective
+•
+Superficial SSI + pus: open and drain the wound (primary treatment)
+•
+Antibiotics alone are inadequate for established wound infection with pus
+•
+Relaparotomy: only for deep intra-abdominal pathology (abscess, leak)
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 74
+A 25 year old male came to ER after sustaining RTA of 12 hours. BP=80/50mmHg, PR=100bpm, GCS=14/15. He has soft tissue injuries at multiple sites. Suspected closed femoral fracture and lung contusion. What is the best MEASURE OF OUTCOME of the management?
+
+Choices:
+A. Urine output [CORRECT ANSWER]
+B. Blood pressure
+C. Oxygen saturation
+D. Pulse rate
+
+Explanation:
+Clinical Analysis
+Urine output is the gold-standard outcome measure for hemorrhagic shock resuscitation — it directly reflects end-organ renal perfusion, which is the most sensitive indicator of adequate tissue perfusion.
+In hemorrhagic shock, adequate resuscitation must restore organ perfusion — not just normalize blood pressure. Urine output (target ≥0.5 mL/kg/hour in adults, ~30–50 mL/hour) directly reflects renal perfusion, which is a proxy for overall tissue perfusion. Blood pressure can normalize via vasoconstriction even when tissues remain under-perfused (compensated shock), making it an unreliable sole endpoint.
+SpO2 reflects oxygenation status, not perfusion adequacy. Heart rate is useful for trending but normalizes with stress response even without adequate fluid resuscitation. Urine output is the most reliable, direct, and clinically actionable measure of resuscitation success.
+Why the Other Options are Incorrect
+BP can be maintained by vasoconstriction despite inadequate tissue perfusion.
+SpO2 reflects respiratory/oxygenation status — not circulatory perfusion adequacy.
+Heart rate normalizes but is non-specific and not the best perfusion endpoint.
+Educational Objective
+•
+Resuscitation endpoint: urine output ≥0.5 mL/kg/hr (adults) = adequate organ perfusion
+•
+BP can be normal despite inadequate perfusion (vasoconstriction) — less reliable
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 75
+A 35 year old female presented with painful anterior neck swelling of 4 weeks after history of upper respiratory tract infection. Vitals stable, tender, firm and mildly enlarged goiter. CBC and thyroid function test are normal. What is the best initial treatment?
+
+Choices:
+A. Glucocorticoid (your answer)
+B. Amoxicillin
+C. Aspirin [CORRECT ANSWER]
+D. Acyclovir
+
+Explanation:
+Clinical Analysis
+Subacute (De Quervain's) thyroiditis — painful tender goiter following a viral URTI — is treated with aspirin or NSAIDs as the first-line anti-inflammatory agent for mild-to-moderate cases.
+De Quervain's thyroiditis is a viral-triggered (mumps, Coxsackievirus, Echovirus) granulomatous inflammation of the thyroid. Hallmarks: painful tender goiter 1–6 weeks after URTI, elevated ESR, transient hyperthyroidism followed by hypothyroidism. Treatment is anti-inflammatory: aspirin (ASA) or NSAIDs for 2–4 weeks for mild-moderate disease.
+Glucocorticoids (prednisolone) are reserved for severe symptoms unresponsive to NSAIDs — not first-line. Amoxicillin treats bacterial infections; subacute thyroiditis is viral — antibiotics are inappropriate. Acyclovir treats herpesvirus infections and has no role here.
+Why the Other Options are Incorrect
+Glucocorticoids are reserved for severe or aspirin-refractory subacute thyroiditis.
+Amoxicillin has no role in viral thyroiditis.
+Acyclovir treats herpesvirus infections; subacute thyroiditis is not caused by herpesviruses.
+Educational Objective
+•
+De Quervain's thyroiditis: URTI → painful thyroid → treat with aspirin/NSAIDs first
+•
+Glucocorticoids: second-line for severe or aspirin-unresponsive cases
+•
+Antibiotics: NO role — this is viral, not bacterial
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 76
+A 30 year old female presented with serosanguinous nipple discharge from right breast. On examination: nipple discharge but no palpable mass. Ultrasound non-revealing. Mammography with contrast injected to the duct revealed filling defect and ectasia in the nipples. What is the most likely diagnosis?
+
+Choices:
+A. Intra ductal stone (your answer)
+B. Intraductal papilloma [CORRECT ANSWER]
+C. Lobar mass
+D. Nipple mass
+
+Explanation:
+Clinical Analysis
+Serosanguinous nipple discharge with a ductal filling defect on galactography is the pathognomonic presentation of intraductal papilloma.
+Intraductal papilloma is the most common cause of bloody or serosanguinous nipple discharge in women aged 30–50. It is a benign ductal epithelial tumor near the nipple. Galactography (ductography) is the gold standard: contrast injected into the discharging duct reveals a filling defect (the papilloma) within a dilated duct (ectasia from obstruction) — exactly as described.
+No palpable mass is typical of small central papillomas. Normal ultrasound is also common for these small lesions. Intraductal stones would not produce the serosanguinous bloody discharge pattern. Treatment: surgical excision of the affected duct (microdochectomy).
+Why the Other Options are Incorrect
+Intraductal stones do not cause serosanguinous discharge and have a different imaging appearance.
+A lobar mass would be visible on ultrasound and produce a palpable finding.
+A nipple mass would be clinically palpable — absent here.
+Educational Objective
+•
+Serosanguinous nipple discharge + filling defect on galactography = intraductal papilloma
+•
+Most common cause of bloody nipple discharge in women 30–50
+•
+Galactography: gold standard for ductal pathology
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 77
+A 63 year old woman presented with rectal bleeding of 2 months. Colonoscopy revealed a 7cm fungating mass at the anal verge and biopsy showed adenocarcinoma. What is the best investigation for LOCAL STAGING?
+
+Choices:
+A. Pelvic MRI [CORRECT ANSWER]
+B. Pelvic CT scan
+C. Transvaginal ultrasound
+D. PET Scan
+
+Explanation:
+Clinical Analysis
+Pelvic MRI is the gold standard for local staging of rectal cancer — it precisely defines the tumor's relationship to the mesorectal fascia and sphincter complex, which determines surgical approach and neoadjuvant therapy.
+Local staging of rectal cancer requires imaging that can assess: T stage (depth of invasion), N stage (mesorectal lymph nodes), circumferential resection margin (CRM — relationship to mesorectal fascia), and sphincter involvement. Pelvic MRI provides the superior soft tissue resolution needed for all of these, making it the gold standard for local staging.
+CT is better for detecting distant metastases (liver, lung) but has inferior soft tissue resolution for local assessment. PET scan is for restaging and detecting distant/occult metastases. Transvaginal ultrasound has no role in rectal cancer staging.
+Why the Other Options are Incorrect
+Pelvic CT has inferior soft tissue resolution — less accurate for sphincter and CRM assessment.
+Transvaginal ultrasound has no established role in rectal cancer staging.
+PET scan is used for restaging after treatment or detecting distant metastases — not primary local staging.
+Educational Objective
+•
+Rectal cancer LOCAL staging = pelvic MRI (gold standard)
+•
+Pelvic MRI defines: T stage, CRM involvement, sphincter invasion, mesorectal nodes
+•
+CT: better for DISTANT metastases (liver, lung)
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 78
+A mother brought her 1 month old infant with bilateral feet deformity since birth. She had ANC follow up and vaginal delivery with breech presentation. On examination, the infant's feet were in varus, equinus and supinated position. The infant had no back problem. What is the next appropriate step?
+
+Choices:
+A. Hip examination for DDH [CORRECT ANSWER]
+B. Knee examination for congenital knee dislocation
+C. Hip US for DDH
+D. Knee US for congenital knee dislocation
+
+Explanation:
+Clinical Analysis
+Congenital talipes equinovarus (club foot) in a breech-delivered infant requires screening for co-existing DDH — a clinical hip examination (Barlow/Ortolani) is the first step, before ultrasound.
+Club foot (CTEV: varus + equinus + supination + adduction) and developmental dysplasia of the hip (DDH) frequently co-exist because both are positional deformities from abnormal fetal positioning. Breech presentation is a risk factor for both. The first step is a clinical hip examination: Barlow test (provoke dislocation) and Ortolani test (reduce dislocated hip).
+If the clinical examination is abnormal or equivocal in this high-risk infant (breech + club foot), then hip ultrasound (gold standard for DDH in infants <6 months) is the next step. Ultrasound is not the first step — clinical examination comes first. Knee dislocation is uncommon and not the priority association here.
+Why the Other Options are Incorrect
+Congenital knee dislocation is uncommon and not the primary co-existing condition to screen for with club foot.
+Hip USS is the confirmatory step after an abnormal clinical exam — clinical examination comes first.
+Knee USS is not indicated as a first-line screening step in this scenario.
+Educational Objective
+•
+Club foot + breech presentation = high risk for DDH → screen clinically first
+•
+DDH screening: Barlow (provoke) + Ortolani (reduce) → if abnormal → hip USS
+•
+Hip USS: gold standard for DDH in infants <6 months
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 79
+A 45 year old man admitted for right femoral shaft fracture fixation ten days back. He suddenly started to have shortness of breath and palpitation. RR=35bpm, PR=100bpm, SpO2=85%. He is restless with right side crepitation. His right lower limb was on skeletal traction. What is the most likely diagnosis?
+
+Choices:
+A. Pulmonary thrombo-embolism [CORRECT ANSWER]
+B. Fat embolism syndrome
+C. Hospital acquired infection
+D. Pulmonary edema
+
+Explanation:
+Clinical Analysis
+Sudden dyspnoea, tachycardia and hypoxia on day 10 of immobilisation in skeletal traction = pulmonary thromboembolism from DVT. Fat embolism appears 24-72 hours after the fracture.
+Femoral fracture + prolonged bed rest/traction is a very high-risk setting for DVT (Virchow's triad). PE typically presents suddenly in the second week with dyspnoea, tachycardia and hypoxaemia.
+Fat embolism syndrome (respiratory distress, confusion, petechiae) usually begins 1-3 days after the injury and is reduced by early fixation. On day 10 it would be very late.
+Answer update: The original exam key was B (Fat embolism syndrome). It has been changed to A to match current guidelines.
+Why the Other Options are Incorrect
+Fat embolism occurs within about 72 hours of the fracture, not on day 10.
+Pneumonia develops gradually with fever and cough, not sudden collapse.
+Nothing suggests fluid overload or heart failure in this young man.
+Educational Objective
+•
+Fat embolism: 24-72 h after long-bone fracture
+•
+PE: often 1-2 weeks after immobilisation
+•
+Give thromboprophylaxis to every immobilised trauma patient
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 80
+A 40 year old computer engineer came with left wrist swelling of 3 weeks duration. The swelling gradually increased in size and attained the current size. On examination the swelling is cystic and trans-illuminates. What is the most likely diagnosis?
+
+Choices:
+A. Epidermal cyst (your answer)
+B. Ganglion cyst [CORRECT ANSWER]
+C. Giant cell tumor of tendon sheath
+D. Anomalous extensor tendon
+
+Explanation:
+Clinical Analysis
+A cystic, transilluminating wrist swelling in a person with repetitive wrist movements is a ganglion cyst — the most common soft tissue tumor of the wrist, filled with clear viscous mucin that allows transillumination.
+Ganglion cysts are mucin-filled cysts arising from joint capsules or tendon sheaths. The dorsal wrist is the most common location (70%). They are fluid-filled and contain hyaluronic acid, which is optically clear — hence positive transillumination. Repetitive wrist use (as in computer work) is a recognized predisposing factor.
+Epidermal cysts arise from the skin (epidermis), contain keratin/cholesterol (opaque), and do not transilluminate well. Giant cell tumor of tendon sheath is a solid, firm mass — not cystic, does not transilluminate. An anomalous tendon would be solid and cord-like.
+Why the Other Options are Incorrect
+Epidermal cysts contain keratin — opaque, do not transilluminate; located in skin, not deep wrist.
+Giant cell tumor of tendon sheath is solid and firm — not cystic, does not transilluminate.
+An anomalous extensor tendon is a cord-like structure, not a cystic swelling.
+Educational Objective
+•
+Ganglion cyst: cystic + transilluminates + wrist = most common wrist soft tissue swelling
+•
+Location: dorsal wrist (70%), volar wrist, finger tendon sheaths
+•
+Contains hyaluronic acid → clear → transilluminates
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 81
+A 29 year old accountant sustained road traffic injury one day prior to presentation. He injured his left lower limb. On examination the left thigh is swollen and is shorter than the contralateral limb. X-ray of the thigh shows the injury. What is the appropriate DEFINITIVE management?
+
+Choices:
+A. Intramedullary fixation [CORRECT ANSWER]
+B. Hemi-arthroplasty
+C. Plate and screw
+D. External fixation
+
+Explanation:
+Clinical Analysis
+Intramedullary nailing is the gold standard definitive treatment for femoral shaft fractures — it is a load-sharing device that allows early mobilization with excellent healing rates.
+Femoral shaft fractures (swelling + shortening of the thigh) are definitively managed with intramedullary (IM) nailing. A metal rod is inserted within the medullary canal and locked proximally and distally with interlocking screws. Advantages: load-sharing (allows weight-bearing through the bone), early mobilization, minimal soft tissue dissection, low infection rate, and excellent union rates.
+Plate and screw fixation is used for periarticular fractures (proximal or distal femur) — not the shaft. External fixation is temporary (damage control for open fractures or polytrauma) — not definitive for a closed shaft fracture. Hemi-arthroplasty is for femoral neck fractures in elderly patients.
+Why the Other Options are Incorrect
+Hemi-arthroplasty is for displaced femoral neck fractures in elderly — not a shaft fracture.
+Plate fixation is for periarticular (distal/proximal) femoral fractures, not shaft.
+External fixation is a temporary damage-control measure, not the definitive treatment for a closed femoral shaft fracture.
+Educational Objective
+•
+Femoral shaft fracture = IM nail (gold standard definitive treatment)
+•
+Plate and screw: periarticular fractures (not shaft)
+•
+External fixation: temporary/damage control only
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 82
+An 85 year old female patient presented with right side groin pain of 5 months duration. She is taking NSAIDs and is ambulatory using a cane. She has no history of trauma. Physical examination was non-revealing. Pelvic X-ray was taken (presumably showing osteoporosis/osteopenia). What is the next appropriate step?
+
+Choices:
+A. Bed rest (your answer)
+B. Steroid injection
+C. Vitamin D supplementation
+D. Calcium supplementation [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+In an 85-year-old postmenopausal woman with osteoporotic changes on pelvic X-ray and hip/groin pain, calcium supplementation is the foundational next step in osteoporosis management.
+This elderly postmenopausal woman almost certainly has osteoporosis given her age, sex, and pelvic X-ray findings. Groin pain is often referred hip pain in this demographic. Calcium supplementation (1000–1200 mg/day in divided doses) is the foundational therapy for osteoporosis and bone health in the elderly — it addresses the primary calcium deficit driving bone loss.
+Both calcium and vitamin D are typically co-prescribed for osteoporosis; the question asks for the single next step and the answer key indicates calcium. Complete management would add vitamin D and, based on fracture risk assessment, bisphosphonates. Bed rest worsens bone loss and muscle deconditioning. Steroid injection is for localized joint pathology.
+Why the Other Options are Incorrect
+Bed rest accelerates bone loss and muscle wasting — contraindicated in osteoporosis management.
+Steroid injection is for focal inflammatory joint pathology, not systemic osteoporosis management.
+Vitamin D is also correct and typically co-prescribed, but the answer key identifies calcium as the primary next step.
+Educational Objective
+•
+Osteoporosis foundational therapy: Calcium 1000–1200 mg/day + Vitamin D
+•
+Both usually co-prescribed; calcium is the primary bone-building substrate
+•
+Bisphosphonates: added if high fracture risk
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 83
+A 5 year old male child is brought with right side severe scrotal pain of 5 hours duration. No history of trauma. On examination: tenderness in the right scrotum, horizontally positioned testis and absent cremasteric reflex. What is the most appropriate next step?
+
+Choices:
+A. Doppler ultrasound (your answer)
+B. Scrotal exploration [CORRECT ANSWER]
+C. Antibiotics and analgesics
+D. Reduction of the mass
+
+Explanation:
+Clinical Analysis
+Classic signs of testicular torsion — horizontal lie and absent cremasteric reflex — mandate immediate scrotal exploration without wasting time on Doppler ultrasound.
+Testicular torsion is a surgical emergency with time-sensitive viability: >95% salvage within 6 hours, <10% after 24 hours. The combination of sudden severe scrotal pain + horizontal (transverse) lie of the testis (bell-clapper deformity) + absent cremasteric reflex (most sensitive sign, ~99%) is diagnostic. When clinical signs are this classic, proceed directly to emergency scrotal exploration and orchiopexy — every minute of delay risks irreversible ischemia.
+Doppler ultrasound is used only when the diagnosis is clinically uncertain — it should never delay surgery when classical signs are present. Antibiotics and analgesics treat epididymo-orchitis, not torsion. Manual reduction (detorsion) can be attempted as a temporizing bridge to OR but should not replace definitive surgical fixation.
+Why the Other Options are Incorrect
+Doppler adds time without benefit when clinical findings are already diagnostic — do not wait.
+Antibiotics/analgesics treat epididymo-orchitis (fever + gradual onset) — not torsion.
+Manual reduction is a temporizing measure only; definitive treatment is surgical exploration and bilateral orchiopexy.
+Educational Objective
+•
+Testicular torsion: horizontal testis + absent cremasteric reflex = go directly to OR
+•
+Doppler: only for uncertain diagnosis — never delays surgery when signs are classic
+•
+Salvage: >95% at <6h, <50% at >12h, <10% at >24h
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 84
+An 11 month old male infant was brought with abdominal distention and vomiting of offensive fecal matter. On PR examination, blast sign was positive. Plain abdominal X-ray showed both small bowel and large bowel dilation. What complication is most likely to happen?
+
+Choices:
+A. Bowel perforation [CORRECT ANSWER]
+B. Necrotizing Enterocolitis
+C. Ischemic colitis
+D. Secondary peritonitis
+
+Explanation:
+Clinical Analysis
+Hirschsprung's disease with massive bowel dilation (both small and large bowel) and positive blast sign is at high risk of bowel perforation — the most dangerous complication of toxic megacolon.
+This is Hirschsprung's disease: absent ganglion cells in the distal colon → functional obstruction → progressive proximal distension. The blast sign (explosive decompression of gas and stool on rectal tube withdrawal) is characteristic. Both small and large bowel dilation on X-ray indicates very advanced obstruction approaching toxic megacolon. The greatest immediate risk is bowel wall ischemia from massively elevated intraluminal pressure → wall necrosis → perforation → peritonitis.
+Bowel perforation (not secondary peritonitis) is the primary complication — peritonitis would be the consequence of perforation. NEC primarily affects premature neonates, not 11-month-olds. Ischemic colitis is an adult vascular disease.
+Why the Other Options are Incorrect
+NEC primarily affects premature infants in the neonatal period, not 11-month-old term infants.
+Ischemic colitis is a vascular disease of adults, not infants.
+Secondary peritonitis is the consequence of perforation, not the primary complication itself.
+Educational Objective
+•
+Hirschsprung's + blast sign + massive dilation = high risk for bowel perforation
+•
+Blast sign: explosive gas/stool release on PR exam = classic Hirschsprung's finding
+•
+Definitive treatment: pull-through surgery (Swenson, Soave, Duhamel procedures)
+
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 85
+A 20 year old male came with difficulty of urination, dribbling, hesitancy and nocturia. He has history of trauma while riding a bicycle 3 months ago. What is the best diagnostic test?
+
+Choices:
+A. IVP (your answer)
+B. Contrast Urography [CORRECT ANSWER]
+C. Urodynamic study
+D. CT urography
+
+Explanation:
+Clinical Analysis
+A straddle injury (bicycle perineal trauma) causing obstructive urinary symptoms 3 months later is a bulbar urethral stricture — diagnosed definitively by retrograde urethrography (contrast urography).
+Bicycle straddle injury → compression/crush of the bulbar urethra against the pubic arch → urethral wall injury → fibrosis → stricture → obstructive symptoms (hesitancy, poor stream, dribbling, nocturia). Retrograde urethrography (RUG) is the gold standard: contrast is injected retrogradely into the external urethral meatus, and X-ray shows the location, length, and severity of the stricture.
+IVP and CT urography evaluate the upper urinary tract (kidneys, ureters, bladder) — they do not adequately visualize the urethra. Urodynamic study assesses bladder function and voiding dynamics but does not visualize or diagnose a stricture anatomically.
+Why the Other Options are Incorrect
+IVP images the upper urinary tract (kidneys, ureters) — not designed for urethral evaluation.
+Urodynamic study assesses bladder function and voiding dynamics but does not anatomically visualize a urethral stricture.
+CT urography images the upper urinary tract and cannot adequately assess the urethra for stricture.
+Educational Objective
+•
+Perineal straddle injury + obstructive symptoms = urethral stricture → RUG (retrograde urethrography)
+•
+RUG shows: location, length, severity of stricture
+•
+IVP/CT urography: upper tract imaging — cannot diagnose urethral stricture
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 86
+A 12 year old boy is evaluated for recurrent nephrolithiasis. He spontaneously passed three stones in the last 4 years and has had shockwave lithotripsy twice. He was treated with an unknown medication but it was discontinued. Urinalysis demonstrates hexagonal crystals. What is the most likely metabolic condition?
+
+Choices:
+A. Hypocitraturia (your answer)
+B. Hyperoxaluria
+C. Hyperuricosuria
+D. Cystinuria [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+Hexagonal crystals on urinalysis are pathognomonic for cystinuria — an autosomal recessive defect in amino acid transport causing recurrent cystine stone formation.
+Cystinuria is caused by mutations in SLC3A1 or SLC7A9 genes impairing renal reabsorption of COLA amino acids: Cystine, Ornithine, Lysine, Arginine. Excess cystine in urine precipitates in acidic conditions → cystine stones. The pathognomonic finding is hexagonal (6-sided) crystals on urinalysis. Cystine stones are resistant to ESWL (explaining recurrent lithotripsy failures) and form in childhood. The "unknown medication that was discontinued" is likely D-penicillamine or tiopronin (chelating agents that form soluble mixed disulfides with cysteine).
+Hyperoxaluria causes calcium oxalate stones (envelope-shaped crystals). Hyperuricosuria causes uric acid stones (rhomboid/needle-shaped crystals). Hypocitraturia predisposes to calcium stones without specific crystal morphology. None produce hexagonal crystals.
+Why the Other Options are Incorrect
+Hypocitraturia predisposes to calcium oxalate/phosphate stones — no hexagonal crystals.
+Hyperoxaluria causes envelope-shaped calcium oxalate crystals.
+Hyperuricosuria causes uric acid stones with rhomboid or needle-shaped crystals.
+Educational Objective
+•
+Hexagonal crystals = cystinuria (pathognomonic)
+•
+COLA: Cystine, Ornithine, Lysine, Arginine — all malabsorbed
+•
+Treatment: D-penicillamine or tiopronin + alkalinization + high fluid intake
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 87
+A 40 year old male was in a motor bicycle accident presented to ER with decreased mentation and unable to move his lower extremities. BP=70/40mmHg, PR=80bpm, RR=20bpm with WARM EXTREMITIES. Sensory level at T4 and per rectal examination showed loose perianal tone. What is the most appropriate next step?
+
+Choices:
+A. Secure central IV access (your answer)
+B. Pulse Methylprednisolone
+C. Applying spinal brace
+D. Vasopressor [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+Hypotension with warm extremities, normal/low heart rate, and sensory level at T4 after spinal trauma is neurogenic shock — vasopressors restore the lost vasomotor tone that IV fluids alone cannot correct.
+Neurogenic shock results from disruption of descending sympathetic pathways at T4 level → peripheral vasodilation (warm extremities = vasomotor paralysis) + bradycardia or normal heart rate (cardiac sympathetics also disrupted) + hypotension. This is the opposite of hemorrhagic shock (cool extremities + tachycardia). After initial IV fluid resuscitation, vasopressors (norepinephrine first-line, or phenylephrine) are required to restore vascular tone. Target MAP ≥85–90 mmHg to preserve spinal cord perfusion.
+Spinal shock vs neurogenic shock — this patient has BOTH. Spinal shock is a NEUROLOGICAL state: flaccid paralysis, areflexia and lax anal tone below the injury, with return of the bulbocavernosus reflex marking its end. It does NOT cause hypotension, and it has no specific treatment — only observation. Neurogenic shock is the HAEMODYNAMIC state: loss of sympathetic tone (injury above T6) → hypotension + no tachycardia + warm skin. The loose anal tone here describes spinal shock; the BP 70/40 with HR 80 and warm extremities is neurogenic shock, and that is what can kill him now. So the next step treats the hypotension.
+Spinal immobilization (collar, spine board, log-roll) is part of the primary survey and is already in place from arrival; a spinal brace is later, definitive management, not the next step in a patient with BP 70/40. Low blood pressure also worsens the spinal cord injury itself, so correcting it protects the cord. Methylprednisolone is no longer routinely recommended for acute spinal cord injury. Central IV access is a procedure that supports treatment — two large-bore peripheral lines are enough to start — not the treatment itself.
+Why the Other Options are Incorrect
+Securing IV access facilitates treatment but is not the treatment itself for neurogenic shock.
+Methylprednisolone is no longer routinely recommended for acute spinal cord injury and does nothing for the hypotension.
+Spinal immobilization is already done in the primary survey, and spinal shock itself has no treatment beyond observation. A brace does nothing for BP 70/40, which is the immediate threat (and also worsens cord ischaemia).
+Educational Objective
+•
+Neurogenic shock hallmark: hypotension + WARM extremities + bradycardia (not tachy)
+•
+Treatment: vasopressors (norepinephrine/phenylephrine) after initial fluids
+•
+Spinal shock = areflexia + lax anal tone (neurological, no BP effect); neurogenic shock = hypotension + no tachycardia + warm skin
+•
+Target MAP ≥85–90 mmHg for spinal cord perfusion
+
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 88
+A 30 year old male sustained fall from 4 meter tree with chest pain. On examination BP=130/90mmHg, PR=88bpm, RR=20bpm, SpO2=95%. Chest was clear with multiple segment rib fractures. After 6 hours he developed frothy cough, tachypnea and shortness of breath. What is the most likely diagnosis?
+
+Choices:
+A. Flail chest (your answer)
+B. Hemopneumothorax
+C. Pulmonary contusion [CORRECT ANSWER]
+D. Tension pneumothorax
+
+Explanation:
+Clinical Analysis
+Delayed respiratory deterioration (6 hours) with frothy pink sputum following blunt chest trauma and rib fractures is the hallmark presentation of pulmonary contusion — the initial stability is characteristic.
+Pulmonary contusion is alveolar hemorrhage and edema from direct blunt chest trauma. Its classic presentation is a delayed deterioration: relatively stable initially (BP and SpO2 near normal at presentation) followed by progressive worsening over 12–24 hours as alveolar flooding develops. Frothy/pink sputum indicates alveolar hemorrhage. CXR shows patchy fluffy infiltrates in the same temporal pattern.
+Flail chest causes IMMEDIATE paradoxical respiratory distress from the flail segment — not delayed. Tension pneumothorax causes immediate hemodynamic collapse (tracheal deviation, absent breath sounds, hypotension) — not delayed frothy sputum. Hemopneumothorax would show absent breath sounds and dullness immediately.
+Why the Other Options are Incorrect
+Flail chest causes immediate paradoxical chest wall movement and respiratory distress — not delayed.
+Hemopneumothorax would cause immediate absent breath sounds and dullness — not delayed frothy sputum.
+Tension pneumothorax causes immediate hemodynamic collapse with tracheal deviation — not a 6-hour delayed onset.
+Educational Objective
+•
+Pulmonary contusion: blunt chest trauma → initially stable → delayed deterioration at 6–24h
+•
+Frothy pink sputum = alveolar hemorrhage
+•
+Flail chest/tension pneumothorax: IMMEDIATE (not delayed) respiratory compromise
+
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 89
+A 20 year old female sustained blunt abdominal injury from a road traffic accident. Emergency laparotomy and splenectomy was done. For which organisms do you want to vaccinate this patient?
+
+Choices:
+A. Streptococcus pneumoniae [CORRECT ANSWER]
+B. Staphylococcus aureus
+C. Pseudomonas aeroginosa
+D. Escherichia Coli
+
+Explanation:
+Clinical Analysis
+Post-splenectomy patients are at highest risk for overwhelming infection from encapsulated bacteria — Streptococcus pneumoniae is the most important and most dangerous, causing >50% of post-splenectomy sepsis deaths.
+The spleen is the primary organ for opsonization and phagocytosis of encapsulated bacteria. After splenectomy, the three mandatory vaccines against encapsulated organisms are: (1) Pneumococcal vaccine (PCV13 + PPSV23) — most critical; (2) Haemophilus influenzae type b (Hib); (3) Meningococcal vaccine (MenACWY + MenB). S. pneumoniae accounts for 50–90% of overwhelming post-splenectomy infection (OPSI) deaths.
+S. aureus, Pseudomonas, and E. coli are not encapsulated in the clinically relevant sense for post-splenectomy infection and are not the primary OPSI pathogens. No vaccines are available for these organisms in the post-splenectomy context.
+Why the Other Options are Incorrect
+S. aureus is not encapsulated and not a primary OPSI pathogen; no post-splenectomy vaccine exists.
+Pseudomonas is a nosocomial/immunocompromised pathogen, not an OPSI organism; no vaccine available.
+E. coli K1 has a capsule but is not a primary OPSI pathogen; no specific post-splenectomy vaccine.
+Educational Objective
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 90
+•A 34 year old male sustained electric burn while maintaining a high voltage line. He is communicative with stable vital signs. He has 3x4cm wound on his right hand and 4x6cm wound on his left leg. What is the next most appropriate management?
+
+Choices:
+A. Admit and start digoxin (your answer)
+B. Admit for wound care
+C. Discharge after wound care
+D. Admit and follow urine output [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+High-voltage electrical burns cause massive internal muscle destruction far exceeding the external wound size — admission and close urine output monitoring is essential to detect myoglobinuria and prevent rhabdomyolysis-induced acute kidney injury.
+High-voltage electrical injury produces entry and exit wounds (right hand + left leg), but the external wounds are deceiving: electrical current tracks through the body causing extensive deep tissue and muscle necrosis along the conduction pathway. Myoglobin released from destroyed muscle → myoglobinuria → renal tubular obstruction → acute kidney injury. Target urine output: ≥1–1.5 mL/kg/hour (higher than standard burns) to flush myoglobin. Dark brown/tea-colored urine = myoglobinuria → urgent IV fluid resuscitation.
+Cardiac monitoring is also essential (arrhythmias from electrical current through the heart). Wound care alone (admission only for wound care or discharge) misses the life-threatening internal injury. Digoxin has no role in electrical burns.
+Why the Other Options are Incorrect
+Digoxin has no therapeutic role in electrical burn management.
+Admission for wound care alone ignores the life-threatening risk of rhabdomyolysis and AKI.
+Discharge is dangerous — internal injury and delayed renal failure risk cannot be assessed after simple wound care.
+Educational Objective
+•
+High-voltage burns: external wounds mislead — massive internal muscle destruction
+•
+Myoglobinuria → AKI: monitor urine output + color (dark = act urgently)
+•
+Target UO ≥1–1.5 mL/kg/hr; also monitor cardiac rhythm
+
+
+
+
+Post-splenectomy vaccines: Pneumococcus + Hib + Meningococcus
+•
+OPSI: pneumococcus causes 50–90% of deaths
+•
+Vaccines ideally given 2 weeks before elective splenectomy; ASAP after emergency splenectomy
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 91
+A 56 year old female was cut by a knife at her distal forearm. Since the accident she has loss of sensation over her thumb and the two adjacent fingers. What is the most likely cause?
+
+Choices:
+A. Ulnar nerve injury (your answer)
+B. Median nerve injury [CORRECT ANSWER]
+C. Radial nerve injury
+D. Lateral cutaneous nerve injury
+
+Explanation:
+Clinical Analysis
+Sensory loss over the thumb, index finger, and middle finger follows the median nerve distribution at the wrist — the radial 3.5 digits on the palmar surface.
+Median nerve sensory territory at the wrist: palmar surface of the thumb (1st digit), index finger (2nd), middle finger (3rd), and radial half of the ring finger (4th) — the radial 3.5 digits. A distal forearm laceration injuring the median nerve produces exactly this sensory pattern: thumb + 2 adjacent fingers (index + middle). Motor loss would also include the thenar muscles (abductor pollicis brevis, opponens pollicis).
+Ulnar nerve (C8-T1): sensory territory = little finger + medial half of ring finger (ulnar 1.5 digits). Radial nerve: sensory territory = dorsum of radial 3.5 digits (not palmar surface). Lateral cutaneous nerve of forearm (musculocutaneous nerve terminal): lateral forearm skin, not digits.
+Why the Other Options are Incorrect
+Ulnar nerve supplies the little finger and medial ring finger — not the thumb and index.
+Radial nerve supplies the DORSAL (back of hand) surface — not the palmar surface described.
+Lateral cutaneous nerve of forearm supplies forearm skin, not digit sensation.
+Educational Objective
+•
+Median nerve at wrist: palmar thumb + index + middle + radial half ring (radial 3.5 digits)
+•
+Ulnar nerve: palmar little finger + medial ring (ulnar 1.5 digits)
+•
+Radial nerve: DORSAL (not palmar) surface of radial digits
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 92
+A 54 year old female sustained scald burn in her left arm 2 years ago. She treated the wound with homemade remedies. The wound formed unstable scar and frequently ulcerates. In the past 3 months the recurrent ulcer persisted. Which skin cancer is the patient most likely to develop?
+
+Choices:
+A. Squamous cell carcinoma [CORRECT ANSWER]
+B. Basal cell carcinoma
+C. Melanoma
+D. Merkel cell carcinoma
+
+Explanation:
+Clinical Analysis
+Malignant transformation in a chronic burn scar — Marjolin's ulcer — is squamous cell carcinoma: a well-recognized consequence of non-healing wounds, scars, and chronic ulcers.
+Marjolin's ulcer is the development of SCC in areas of chronic tissue injury: burn scars, chronic venous ulcers, osteomyelitis sinuses, and fistula tracts. The characteristics of Marjolin's SCC: (1) Long latency — typically years after the initial injury; (2) Painless (denervation of scar tissue); (3) Aggressive — higher rate of regional lymph node metastasis than de novo SCC; (4) Well-differentiated histologically.
+This patient: 2-year-old burn scar → unstable, recurrently ulcerating scar → persistent non-healing ulcer for 3 months → classic Marjolin's ulcer timeline. BCC arises in sun-exposed areas from basal epithelium — not from burn scars. Melanoma arises from melanocytes. Merkel cell carcinoma is a rare neuroendocrine skin tumor unrelated to burn scar transformation.
+Why the Other Options are Incorrect
+BCC arises in sun-exposed areas from basal keratinocytes — not from thermal burn scar transformation.
+Melanoma arises from melanocytes — not from scar tissue transformation.
+Merkel cell carcinoma is a neuroendocrine tumor unrelated to chronic wound transformation.
+Educational Objective
+•
+Marjolin's ulcer: SCC arising in chronic burn scar/non-healing wound
+•
+Key features: painless (denervation), long latency, aggressive metastatic behavior
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 93
+A 50 year old male has a pigmented skin lesion on the scalp that has recently changed in color, become itchy and started to bleed. There are few small black spots irregularly scattered around the lesion. What is the most likely diagnosis?
+
+Choices:
+A. Bowen's disease (your answer)
+B. Extra mammary Paget's disease
+C. Malignant melanoma [CORRECT ANSWER]
+D. Basal cell carcinoma
+
+Explanation:
+Clinical Analysis
+Recent color change, itching, bleeding, and satellite black spots scattered around a pigmented scalp lesion are the ABCDE alarm features of malignant melanoma with local satellite spread.
+ABCDE of melanoma: Asymmetry, Border irregularity, Color change (polychromia), Diameter, Evolution. This lesion demonstrates all of them plus: pruritus (can occur in melanoma), bleeding (ulceration), and satellite lesions (small irregular black spots scattered around the primary — indicating local lymphatic or in-transit metastases in aggressive melanoma).
+BCC presents as a pearly, flesh-colored nodule with telangiectasia — not deeply pigmented with satellite spread. Bowen's disease (SCC in situ) is a scaly erythematous plaque without polychromia or satellite pigmented lesions. Extra-mammary Paget's disease is an erythematous eczematous condition of the anogenital region/axilla.
+Why the Other Options are Incorrect
+Bowen's disease is scaly and erythematous (SCC in situ) — not polychromic with satellite pigmented spread.
+Extra-mammary Paget's disease affects the anogenital region and axilla — not the scalp.
+BCC has a pearly border with telangiectasia and central ulceration — not deeply pigmented with satellite lesions.
+Educational Objective
+•
+Melanoma ABCDE: Asymmetry, Border irregularity, Color change, Diameter >6mm, Evolution
+•
+Satellite lesions = local in-transit metastases → aggressive disease
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 94
+A 10 month old male infant is scheduled for orchidopexy for undescended testis. The mother is concerned about the risk if the child doesn't undergo surgery. What risks would you tell the mother?
+
+Choices:
+A. Testicular torsion (your answer)
+B. Testicular cancer [CORRECT ANSWER]
+C. Testicular infection
+D. Testicular rupture
+
+Explanation:
+Clinical Analysis
+The primary and most important risk of undescended testis to communicate to parents is testicular malignancy — cryptorchidism carries a 3–5 times higher risk of testicular cancer, and orchidopexy facilitates future monitoring.
+Undescended testis (cryptorchidism) risks: (1) Testicular cancer (most important to communicate): 3–5 × increased risk, mainly seminoma and non-seminomatous germ cell tumors. Orchidopexy does not fully eliminate malignancy risk but reduces it and crucially brings the testis to a palpable position for monitoring. Risk is higher when orchidopexy is delayed beyond 2 years of age. (2) Infertility: heat exposure impairs spermatogenesis, especially with bilateral cryptorchidism. (3) Testicular torsion: abnormal attachment predisposes to torsion.
+The recommended timing for orchidopexy is 6–18 months to optimally preserve fertility and reduce malignancy risk. Testicular rupture and infection are not primary risks of cryptorchidism. Torsion is a risk but malignancy is the primary communication point.
+Why the Other Options are Incorrect
+Testicular torsion is a risk but not the primary concern communicated to parents about undescended testis.
+Testicular infection is not a primary complication of cryptorchidism.
+Testicular rupture is not a recognized complication of undescended testis.
+Educational Objective
+•
+Cryptorchidism: primary risk = testicular cancer (3–5× increased)
+•
+Orchidopexy at 6–18 months: reduces cancer risk + allows palpation for monitoring
+•
+Also: infertility risk (especially bilateral) + torsion risk
+
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 95
+A 5 month old male infant brought with vomiting of ingested matter and eager to suck breast milk since age 3 weeks. He is wasted with sunken eyes, skin pinch returns in 3 seconds. On palpation: typical "olive" in the right upper quadrant with visible gastric waves. What is the fluid of choice to prepare this patient for surgery?
+
+Choices:
+A. 10% DNS with added potassium of 2-4 mEq/kg (your answer)
+B. 5% DNS with added potassium of 2-4 mEq/kg [CORRECT ANSWER]
+C. 10% DNS with added bicarbonate of 2-4 mEq/kg
+D. 5% DNS with added bicarbonate of 2-4 mEq/kg
+
+Explanation:
+Clinical Analysis
+5% DNS (dextrose normal saline) with added potassium is the pre-operative fluid for IHPS — it corrects dehydration, hypochloremia, and hypokalemia while providing dextrose to prevent hypoglycemia in the infant.
+Infantile hypertrophic pyloric stenosis (olive mass + visible gastric waves + vomiting since 3 weeks) causes the classic metabolic derangement: hypochloremic, hypokalemic metabolic alkalosis from vomiting gastric HCl. Ramstedt pyloromyotomy CANNOT safely proceed until these derangements are fully corrected. The fluid of choice is 5% DNS (0.9% NaCl + 5% dextrose): normal saline corrects chloride deficit and volume; dextrose prevents infant hypoglycemia.
+Added potassium (2–4 mEq/kg/day) replaces the hypokalemia from prolonged vomiting. 10% dextrose risks hyperglycemia in infants. Bicarbonate would worsen the existing metabolic alkalosis — adding alkali to an alkalotic patient is contraindicated.
+Why the Other Options are Incorrect
+10% DNS risks hyperglycemia in infants — 5% dextrose is the appropriate concentration.
+Bicarbonate worsens the existing metabolic alkalosis — absolutely contraindicated in this electrolyte disturbance.
+Hypotonic dextrose alone does not correct the chloride deficit, and bicarbonate worsens alkalosis.
+Educational Objective
+•
+IHPS pre-op fluid: 5% DNS + KCl → correct hypochloremic hypokalemic alkalosis before surgery
+•
+NOT 10% DNS (hyperglycemia risk), NOT bicarbonate (worsens alkalosis)
+•
+Surgery only after metabolic correction confirmed on electrolytes and ABG
+
+
+
+--------------------------------------------------------------------------------

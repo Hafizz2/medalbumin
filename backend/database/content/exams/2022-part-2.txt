@@ -1,0 +1,2483 @@
+2022 PART TWO EXAM
+================================================================================
+
+Answers and explanations written for MedAlbumin (the source file had questions only).
+
+QUESTION 1
+A 55-year-old woman with chronic alcoholism is treated with hypertonic saline for severe hyponatraemia (Na 105 mEq/L). Her sodium rises to 115 mEq/L in 24 hours. On day 3, she develops dysarthria, dysphagia, and quadriparesis. MRI shows lesions in the pons and basal ganglia. What is the most appropriate management?
+
+Choices:
+A. Continue hypertonic saline infusion
+B. Discontinue hypertonic saline and start desmopressin [CORRECT ANSWER]
+C. Discontinue hypertonic saline and start normal saline
+D. Discontinue hypertonic saline and start oral water restriction
+
+Explanation:
+Clinical Analysis
+Osmotic demyelination syndrome after too-rapid correction of chronic hyponatraemia: the sodium must be brought back down, with desmopressin plus free water (D5W).
+Sodium rose 10 mEq/L in 24 h in a high-risk patient (alcoholism, Na 105) who should not exceed 8 mEq/L per day. Dysarthria, dysphagia and quadriparesis days later with pontine lesions are classic central pontine myelinolysis. Stop the hypertonic saline and re-lower the sodium to limit further damage.
+Why the Other Options are Incorrect
+Continuing hypertonic saline raises sodium further and worsens demyelination.
+Normal saline still raises sodium in a patient who needs it lowered.
+Water restriction raises serum sodium; the opposite of what is needed.
+Educational Objective
+•
+High-risk patients (alcoholism, malnutrition, hypokalaemia, Na < 110): limit correction to 8 mEq/L in 24 h
+•
+Overcorrection: stop hypertonic saline, give desmopressin and D5W to re-lower sodium
+•
+ODS appears 2–6 days after correction: dysarthria, dysphagia, quadriparesis, "locked-in"
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 2
+Families of patients with schizophrenia who are overtly hostile and overly controlling affect the patient in which one of the following ways?
+
+Choices:
+A. Increased relapse rate [CORRECT ANSWER]
+B. Decreased rate of compliance
+C. High likelihood that this behaviour led to the patient's first break of the disease
+D. Increased likelihood that the patient's schizophrenia will be of the paranoid type
+
+Explanation:
+Clinical Analysis
+High expressed emotion (hostility, criticism, over-involvement) in the family is a well-proven predictor of relapse in schizophrenia.
+Families with high expressed emotion roughly double the relapse rate compared with low-EE families. Family psychoeducation that lowers expressed emotion reduces relapse.
+Why the Other Options are Incorrect
+Expressed emotion is linked to relapse, not specifically to medication compliance.
+Family behaviour does not cause the first episode; schizophrenia is a neurodevelopmental disorder.
+Family style does not determine the subtype of schizophrenia.
+Educational Objective
+•
+High expressed emotion = hostile, critical, over-involved family
+•
+It predicts relapse; family therapy lowers it
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 3
+A 9-month-old girl is brought to the emergency center by ambulance. The child had been having emesis and diarrhea with decreased urine output for several days, and the parents noted she was hard to wake up this morning. Her weight is 9 kg, down from 11 kg at her 9-month checkup. You note her heart rate and blood pressure to be normal. She is lethargic, and her skin is noted to be "doughy." After confirming that her respiratory status is stable, you send electrolytes which you expect to be abnormal. You start an IV. Which of the following is the best solution for an initial IV bolus?
+
+Choices:
+A. One fourth normal saline (38.5 mEq sodium/L)
+B. D10 water (100 g glucose/L)
+C. Normal saline (154 mEq sodium/L) [CORRECT ANSWER]
+D. 3% saline (513 mEq sodium/L)
+
+Explanation:
+Clinical Analysis
+Hypernatraemic dehydration (doughy skin, lethargy, 18% weight loss) still starts with an isotonic bolus: normal saline.
+Whatever the sodium, a dehydrated child first gets 20 mL/kg of isotonic fluid to restore circulation. The free-water deficit is then corrected slowly over 48 hours to avoid cerebral oedema.
+Why the Other Options are Incorrect
+Hypotonic fluid as a bolus drops sodium quickly and risks cerebral oedema.
+D10 water is hypotonic and not a resuscitation fluid.
+3% saline is for symptomatic hyponatraemia, not dehydration with likely high sodium.
+Educational Objective
+•
+Initial bolus for any dehydration: isotonic saline 20 mL/kg
+•
+"Doughy" skin suggests hypernatraemic dehydration
+•
+Lower sodium slowly (≤ 10–12 mEq/L per day)
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 4
+A full-term infant weighing less than 2500 g has oedema over the dorsum of her hands and feet. Which finding would support a diagnosis of Turner syndrome?
+
+Choices:
+A. A liver palpable 2 cm below costal margin
+B. Tremulous movements and ankle clonus
+C. Redundant skin folds at the nape of the neck [CORRECT ANSWER]
+D. A transient longitudinal division of the body into red and pale halves
+
+Explanation:
+Clinical Analysis
+Turner syndrome in the newborn: lymphoedema of the hands and feet, low birth weight and redundant skin at the nape of the neck (future webbed neck).
+Lymphatic maldevelopment in 45,X causes dorsal hand/foot oedema and loose nuchal skin from resolved cystic hygroma. Other clues: coarctation, shield chest, low hairline.
+Why the Other Options are Incorrect
+A mildly palpable liver is normal in newborns.
+Tremulous movements and clonus suggest hypoglycaemia, hypocalcaemia or withdrawal.
+A transient red/pale division of the body is the harlequin colour change, a benign vasomotor sign.
+Educational Objective
+•
+Newborn Turner: lymphoedema of hands/feet + redundant nuchal skin
+•
+Check for coarctation of the aorta
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 5
+A 2-year-old girl swallowed a button battery from a toy. She is breathing comfortably without stridor. Radiograph shows the battery lodged in the oesophagus. What is the correct next step?
+
+Choices:
+A. Induce emesis with syrup of ipecac
+B. Admit for observation with serial radiographs
+C. Discharge home to monitor stool for the battery
+D. Immediate removal via endoscopy [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+A button battery in the oesophagus is an emergency: remove it endoscopically at once, even if the child is well.
+The battery causes liquefactive necrosis within 2 hours, leading to perforation, tracheo-oesophageal fistula or aorto-oesophageal fistula. Oesophageal position on X-ray means immediate endoscopic removal.
+Why the Other Options are Incorrect
+Ipecac is never used; vomiting risks aspiration and further injury.
+Observation is acceptable only once the battery is beyond the oesophagus.
+Discharge home ignores the risk of rapid oesophageal burns.
+Educational Objective
+•
+Button battery in the oesophagus = emergency endoscopy
+•
+Double-ring ("halo") sign on X-ray
+•
+Honey or sucralfate may be given on the way if the ingestion was < 12 h ago
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 6
+A patient with small cell carcinoma of the lung develops increasing fatigue. The patient is otherwise alert and oriented. Serum electrolytes show a serum sodium of 118 mEq/L. There is no evidence of edema, orthostatic hypotension, or dehydration. Urine is concentrated with an osmolality of 550 mmol/L. Serum BUN, creatinine, and glucose are within normal range. Which of the following is the next appropriate step?
+
+Choices:
+A. Normal saline infusion
+B. Diuresis
+C. Fluid restriction [CORRECT ANSWER]
+D. Demeclocycline
+
+Explanation:
+Clinical Analysis
+Euvolaemic hyponatraemia with concentrated urine in small cell lung cancer is SIADH; the first step in a patient without severe symptoms is fluid restriction.
+Small cell carcinoma secretes ADH ectopically. Na 118 with only fatigue (no seizures or coma) is treated with fluid restriction first; hypertonic saline is kept for severe neurological symptoms.
+Why the Other Options are Incorrect
+Normal saline can worsen hyponatraemia in SIADH, because the water is kept and the salt excreted.
+Diuresis alone does not correct euvolaemic hyponatraemia.
+Demeclocycline is a second-line option when fluid restriction fails.
+Educational Objective
+•
+SIADH: euvolaemia, urine osmolality > 100, urine Na > 40
+•
+First-line: fluid restriction
+•
+Severe symptoms: 3% saline
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 7
+A 2-year-old has an abdominal mass. Evaluation reveals aniridia, hypospadias, horseshoe kidney, and hemihypertrophy. What is the most likely diagnosis?
+
+Choices:
+A. Neuroblastoma
+B. Wilms tumour [CORRECT ANSWER]
+C. Hepatoblastoma
+D. Rhabdomyosarcoma
+
+Explanation:
+Clinical Analysis
+Wilms tumour with aniridia, genitourinary anomalies (hypospadias, horseshoe kidney) and hemihypertrophy — WAGR / Beckwith–Wiedemann associations.
+WAGR (Wilms, Aniridia, Genitourinary anomalies, Retardation) is a WT1 deletion; hemihypertrophy is seen in Beckwith–Wiedemann, also linked to Wilms. A smooth flank mass that doesn't cross the midline in a 2–5-year-old is typical.
+Why the Other Options are Incorrect
+Neuroblastoma crosses the midline, is calcified and has no link to aniridia.
+Hepatoblastoma is a liver mass (Beckwith–Wiedemann link) but not linked to aniridia.
+Rhabdomyosarcoma is a soft-tissue tumour without these anomalies.
+Educational Objective
+•
+Aniridia + GU anomalies → Wilms (WT1)
+•
+Hemihypertrophy → Beckwith–Wiedemann → Wilms, hepatoblastoma
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 8
+Pelvic examination is performed in a 34-year-old P0101 at 34 weeks gestation who is in labor. The patient is noted to be 6 cm dilated and completely effaced, with the fetal nose and mouth palpable. The chin is pointing toward the maternal left hip. This is an example of which of the following?
+
+Choices:
+A. Transverse lie
+B. Mentum transverse position [CORRECT ANSWER]
+C. Occiput transverse position
+D. Brow presentation
+
+Explanation:
+Clinical Analysis
+Palpable nose and mouth means a face presentation; with the chin (mentum) towards the maternal hip the position is mentum transverse.
+In face presentation the chin is the reference point. Chin to the left hip = left mentum transverse. Mentum anterior can deliver vaginally; persistent mentum posterior cannot.
+Why the Other Options are Incorrect
+Transverse lie means the fetal long axis is across the uterus (shoulder presentation).
+Occiput positions describe a vertex presentation.
+Brow presentation has the forehead presenting, with the nose and mouth out of reach.
+Educational Objective
+•
+Face presentation: reference point = chin (mentum)
+•
+Mentum anterior can deliver vaginally; persistent mentum posterior needs C-section
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 9
+A 30-year-old primigravida at 34 weeks has BP 170/100, headache, visual abnormalities, and epigastric pain. BPP is 8/8. What is the immediate response required?
+
+Choices:
+A. Recommend a Caesarean delivery
+B. Give dexamethasone IM loading dose
+C. Give a magnesium sulphate loading dose [CORRECT ANSWER]
+D. Perform amniocentesis for lung maturity
+
+Explanation:
+Clinical Analysis
+Preeclampsia with severe features (BP 170/100, headache, visual symptoms, epigastric pain): the immediate step is magnesium sulphate to prevent eclampsia.
+Magnesium sulphate loading (4–6 g IV) plus antihypertensives come first. At 34 weeks with severe features, delivery follows once the mother is stabilised.
+Why the Other Options are Incorrect
+Mode of delivery is decided after stabilisation; C-section is not automatic.
+Steroids are given before 34 weeks; seizure prophylaxis is more urgent.
+Amniocentesis for lung maturity has no role in severe preeclampsia.
+Educational Objective
+•
+Severe features: BP ≥ 160/110, headache, visual change, RUQ/epigastric pain, low platelets, raised LFTs
+•
+First: magnesium sulphate + BP control
+•
+Deliver at ≥ 34 weeks once stable
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 10
+A 38-year-old G2P1 at 10 weeks is Rh-negative with a positive antibody screen. Anti-D titer is 1:4. What is the most appropriate next step?
+
+Choices:
+A. Schedule amniocentesis for amniotic fluid bilirubin at 16 weeks
+B. Repeat the titer in 4 weeks [CORRECT ANSWER]
+C. Repeat the titer at 28 weeks
+D. Schedule PUBS to determine fetal haematocrit at 20 weeks
+
+Explanation:
+Clinical Analysis
+In an Rh-sensitised pregnancy, a titre below the critical level (usually 1:16–1:32) is repeated every 4 weeks.
+A titre of 1:4 carries little risk of severe fetal anaemia. Repeat the titre monthly; once it reaches the critical value, monitor with middle cerebral artery Doppler.
+Why the Other Options are Incorrect
+Amniocentesis is not needed while the titre is below the critical level.
+Waiting until 28 weeks is too long in a sensitised patient.
+Cordocentesis (PUBS) is for suspected fetal anaemia (high MCA Doppler), not a low titre.
+Educational Objective
+•
+Critical anti-D titre 1:16–1:32
+•
+Below it: repeat every 4 weeks
+•
+Above it: MCA Doppler every 1–2 weeks
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 11
+A 58-year-old woman with a chronic mental disorder has irregular choreoathetoid movements of her hands and trunk that worsen under stress. Which medication most likely caused this?
+
+Choices:
+A. Fluoxetine
+B. Clozapine
+C. Perphenazine [CORRECT ANSWER]
+D. Diazepam
+
+Explanation:
+Clinical Analysis
+Tardive dyskinesia (choreoathetoid movements) after long-term treatment with a typical high-potency antipsychotic such as perphenazine.
+Long-term D2 blockade causes dopamine receptor supersensitivity, producing involuntary face, hand and trunk movements that worsen with stress. Typical antipsychotics carry the highest risk.
+Why the Other Options are Incorrect
+Fluoxetine rarely causes movement disorders.
+Clozapine has the lowest risk of tardive dyskinesia and is used to treat it.
+Diazepam does not cause tardive dyskinesia.
+Educational Objective
+•
+Tardive dyskinesia: months to years of antipsychotic use
+•
+Highest risk with typical antipsychotics
+•
+Switch to clozapine; valbenazine/deutetrabenazine
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 12
+A 70-year-old diabetic patient has pain in the left ear with purulent drainage, tender pinna, and swollen/oedematous external auditory canal. WBC is normal. What organism is most likely to grow from the drainage?
+
+Choices:
+A. Pseudomonas aeruginosa [CORRECT ANSWER]
+B. Streptococcus pneumoniae
+C. Candida albicans
+D. Haemophilus influenzae
+
+Explanation:
+Clinical Analysis
+Malignant (necrotising) otitis externa in an elderly diabetic is caused by Pseudomonas aeruginosa.
+Severe ear pain, purulent discharge and canal oedema in a diabetic suggest malignant otitis externa, which can spread to the skull base. The WBC is often normal. Treat with anti-pseudomonal antibiotics (e.g. ciprofloxacin).
+Why the Other Options are Incorrect
+Pneumococcus causes otitis media, not malignant otitis externa.
+Candida causes otomycosis (itching, white debris), not this picture.
+H. influenzae causes otitis media in children.
+Educational Objective
+•
+Elderly diabetic + severe otitis externa → Pseudomonas
+•
+Complication: skull-base osteomyelitis, cranial nerve palsies (VII)
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 13
+An awake and alert infant with 2-day diarrhoea has a depressed fontanelle, tachycardia, sunken eyes, and loss of skin elasticity. What is the correct percentage of dehydration?
+
+Choices:
+A. Less than 1%
+B. 1% to 5%
+C. 5% to 9% [CORRECT ANSWER]
+D. 10% to 15%
+
+Explanation:
+Clinical Analysis
+Sunken eyes, depressed fontanelle, tachycardia and reduced skin turgor in an alert infant is moderate dehydration (about 5–9%).
+Mild (< 5%) has few signs. Moderate (5–9%) has tachycardia, sunken eyes/fontanelle, dry mucosa and reduced turgor. Severe (≥ 10%) adds lethargy, poor perfusion and hypotension.
+Why the Other Options are Incorrect
+Less than 1% would show no clinical signs.
+1–5% has minimal signs, no reduced skin turgor.
+10–15% would show lethargy, poor perfusion or shock; this infant is alert.
+Educational Objective
+•
+Mild < 5%, moderate 5–9%, severe ≥ 10%
+•
+Lethargy and poor perfusion = severe
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 14
+A woman with no prenatal care delivers after active labour. BPP showed severe oligohydramnios with no history of membrane rupture. What should you carefully evaluate the infant for?
+
+Choices:
+A. Anencephaly
+B. Trisomy 18
+C. Renal agenesis [CORRECT ANSWER]
+D. Duodenal atresia
+
+Explanation:
+Clinical Analysis
+Severe oligohydramnios without ruptured membranes points to absent fetal urine production: renal agenesis (Potter sequence).
+After 16 weeks, amniotic fluid is mostly fetal urine. Renal agenesis or obstructive uropathy leads to oligohydramnios, pulmonary hypoplasia, Potter facies and limb deformities.
+Why the Other Options are Incorrect
+Anencephaly is associated with polyhydramnios (impaired swallowing).
+Trisomy 18 is more often associated with polyhydramnios and growth restriction.
+Duodenal atresia causes polyhydramnios.
+Educational Objective
+•
+Oligohydramnios → renal agenesis, obstructive uropathy, PROM, placental insufficiency
+•
+Polyhydramnios → GI atresia, anencephaly, maternal diabetes
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 15
+A 16-year-old girl has a late apical systolic murmur preceded by a click on sports physical exam. Her mother also has a heart murmur. What is the most likely diagnosis?
+
+Choices:
+A. ASD
+B. Aortic stenosis
+C. Tricuspid regurgitation
+D. Mitral valve prolapse [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+A mid-to-late systolic click followed by a late systolic murmur at the apex is mitral valve prolapse, which is often familial.
+MVP is common in young women, frequently runs in families, and may be linked to connective tissue disorders. Standing (Valsalva) brings the click earlier; squatting delays it.
+Why the Other Options are Incorrect
+ASD gives a fixed split S2 with a pulmonary flow murmur, no click.
+Aortic stenosis gives an ejection click and a crescendo-decrescendo murmur at the right upper sternal border.
+Tricuspid regurgitation is holosystolic at the left lower sternal border and increases with inspiration.
+Educational Objective
+•
+Midsystolic click + late systolic murmur = MVP
+•
+Standing/Valsalva → earlier click
+•
+Usually benign
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 16
+A 6-week-old child has tachypnoea (RR 65), O2 sat 94%, rales and rhonchi, and no fever. At 3 weeks she had eye discharge treated with topical antibiotics. What is the most likely causative organism?
+
+Choices:
+A. Neisseria gonorrhoeae
+B. Staphylococcus aureus
+C. Group B streptococcus
+D. Chlamydia trachomatis [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+Afebrile pneumonia at 4–12 weeks with tachypnoea after neonatal conjunctivitis is typical of Chlamydia trachomatis.
+Chlamydia acquired at birth causes conjunctivitis at 5–14 days and afebrile "staccato cough" pneumonia at 1–3 months, often with eosinophilia. Topical antibiotics don't clear nasopharyngeal carriage. Treat with oral azithromycin.
+Why the Other Options are Incorrect
+Gonococcal conjunctivitis occurs at 2–5 days and does not cause this pneumonia.
+S. aureus pneumonia is febrile and severe, with pneumatoceles.
+GBS causes early-onset sepsis/pneumonia in the first week, usually with fever or instability.
+Educational Objective
+•
+Neonatal conjunctivitis: gonococcal 2–5 days, chlamydial 5–14 days
+•
+Afebrile pneumonia at 1–3 months → Chlamydia
+•
+Treat with oral azithromycin
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 17
+A 76-year-old woman presents with slowly progressive symmetric distal sensory loss to light touch below the knees and wrists. Joint position and vibratory sensation are normal. Ankle reflexes are absent with mild distal weakness. She takes no medications. Which of the following is the most likely abnormality on laboratory testing?
+
+Choices:
+A. Hyperglycemia [CORRECT ANSWER]
+B. Macrocytic anemia with low vitamin B12
+C. Oligoclonal bands on CSF
+D. Low T4, elevated TSH
+
+Explanation:
+Clinical Analysis
+Distal symmetric sensory loss (stocking-glove), absent ankle reflexes, preserved vibration and position sense — a small-fibre-predominant polyneuropathy, most often from diabetes.
+Diabetes is the commonest cause of length-dependent polyneuropathy. Early disease affects small fibres (pain, temperature, light touch).
+Why the Other Options are Incorrect
+B12 deficiency mainly affects the dorsal columns: vibration and position sense would be lost.
+Oligoclonal bands indicate CNS demyelination (multiple sclerosis), not peripheral neuropathy.
+Hypothyroidism can cause neuropathy but is less common than diabetes.
+Educational Objective
+•
+Commonest cause of distal symmetric polyneuropathy: diabetes
+•
+B12 deficiency: loss of vibration/proprioception (subacute combined degeneration)
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 18
+A woman with ruptured membranes in active labor on oxytocin has the cervix at 5 cm with sustained deep variable decelerations. An emergency Cesarean section is decided. Which is the most appropriate measure needed before C-section?
+
+Choices:
+A. Start nasal oxygen
+B. Put the patient in lateral position
+C. Discontinue oxytocin drip [CORRECT ANSWER]
+D. Resuscitate with IV fluid
+
+Explanation:
+Clinical Analysis
+Sustained deep variable decelerations on oxytocin: stop the oxytocin first (intrauterine resuscitation) while preparing for the emergency C-section.
+Oxytocin increases contraction frequency and reduces placental perfusion. Stopping it is the most important single step; lateral position, IV fluids and oxygen are added supportive measures.
+Why the Other Options are Incorrect
+Oxygen is supportive, but stopping the oxytocin comes first.
+Lateral positioning helps, but the ongoing uterine stimulation must be removed.
+IV fluids are supportive and do not remove the cause.
+Educational Objective
+•
+Fetal distress on oxytocin: stop oxytocin first
+•
+Then left lateral position, IV fluids, oxygen, consider tocolysis
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 19
+A 27-year-old primigravida at 26 weeks presents with RUQ pain for 2 days. BP = 180/90 mmHg with no proteinuria. What is the most likely diagnosis?
+
+Choices:
+A. Severe preeclampsia [CORRECT ANSWER]
+B. Severe gestational hypertension
+C. Severe chronic hypertension
+D. Severe superimposed preeclampsia
+
+Explanation:
+Clinical Analysis
+New hypertension after 20 weeks with a severe feature (RUQ pain, BP ≥ 160/110) is preeclampsia with severe features, even without proteinuria.
+Proteinuria is not required when severe features are present. RUQ/epigastric pain reflects hepatic capsular stretch. Check platelets and liver enzymes (HELLP).
+Why the Other Options are Incorrect
+Gestational hypertension has no severe features; RUQ pain reclassifies it as preeclampsia.
+Chronic hypertension begins before 20 weeks or before pregnancy.
+Superimposed preeclampsia needs pre-existing hypertension.
+Educational Objective
+•
+Preeclampsia can be diagnosed without proteinuria if severe features are present
+•
+RUQ pain → check for HELLP
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 20
+A 16-day-old infant presents with fever, irritability, poor feeding, and a bulging fontanelle. Spinal fluid demonstrates gram-positive cocci. What is the most likely diagnosis?
+
+Choices:
+A. Listeria monocytogenes
+B. Group A streptococci
+C. Group B streptococci [CORRECT ANSWER]
+D. Streptococcus pneumoniae
+
+Explanation:
+Clinical Analysis
+Late-onset neonatal meningitis (day 16) with gram-positive cocci on CSF is group B Streptococcus.
+GBS is the leading cause of neonatal meningitis; late-onset disease (7–90 days) is frequently meningitis. Gram-positive cocci in chains.
+Why the Other Options are Incorrect
+Listeria is a gram-positive rod, not a coccus.
+Group A Streptococcus is an uncommon cause of neonatal meningitis.
+Pneumococcus is more typical after the neonatal period.
+Educational Objective
+•
+Neonatal meningitis: GBS, E. coli, Listeria
+•
+Empiric: ampicillin + cefotaxime/gentamicin
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 21
+Which of the following patients scheduled for a dental procedure would most benefit from antibiotic prophylaxis to prevent infective endocarditis?
+
+Choices:
+A. A 17-year-old with coarctation of the aorta
+B. A 26-year-old with repaired VSD
+C. A 42-year-old with mitral valve prolapse
+D. A 65-year-old with prosthetic aortic valve [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+A prosthetic heart valve is a high-risk condition that needs endocarditis prophylaxis before dental procedures.
+Prophylaxis is limited to: prosthetic valves, previous endocarditis, unrepaired cyanotic congenital heart disease, repaired CHD with prosthetic material in the first 6 months, and cardiac transplant valvulopathy.
+Why the Other Options are Incorrect
+Coarctation of the aorta alone is not an indication.
+A repaired VSD with no residual defect is not an indication (after 6 months).
+Mitral valve prolapse does not need prophylaxis.
+Educational Objective
+•
+Prophylaxis: prosthetic valve, prior IE, unrepaired cyanotic CHD, recent CHD repair with prosthetic material
+•
+Amoxicillin 2 g 30–60 min before
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 22
+A patient on warfarin 15 mg/d for bacterial endocarditis and thrombophlebitis achieves therapeutic INR while also on penicillin and rifampin. After 2 weeks, both antibiotics are discontinued. What is the best next step?
+
+Choices:
+A. Cautiously increase warfarin dosage
+B. Continue warfarin at 15 mg/d for 6 months
+C. Reduce warfarin dosage [CORRECT ANSWER]
+D. Stop warfarin therapy
+
+Explanation:
+Clinical Analysis
+Rifampin is a strong CYP450 inducer; once it is stopped, warfarin metabolism slows and the INR rises, so the warfarin dose must be reduced.
+15 mg/day was needed only because rifampin was speeding up warfarin breakdown. Without rifampin the same dose would cause dangerous over-anticoagulation. Reduce the dose and check the INR closely.
+Why the Other Options are Incorrect
+Increasing the dose would worsen over-anticoagulation.
+Continuing 15 mg/day risks a high INR and bleeding.
+Stopping warfarin is wrong; anticoagulation is still needed for the thrombophlebitis.
+Educational Objective
+•
+Rifampin induces CYP450 → lowers warfarin effect
+•
+After stopping an inducer, reduce warfarin and monitor the INR
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 23
+A patient presents for her first OB visit after a positive home pregnancy test. LMP was about 8 weeks ago but she has a long history of irregular menses. What is the most accurate way to date this pregnancy?
+
+Choices:
+A. Uterine size on pelvic examination
+B. Quantitative serum HCG level
+C. Crown-rump length on ultrasound [CORRECT ANSWER]
+D. Progesterone level along with serum HCG
+
+Explanation:
+Clinical Analysis
+First-trimester crown–rump length on ultrasound is the most accurate way to date a pregnancy (±5–7 days).
+With unreliable dates (irregular menses), an early CRL gives the best estimate of gestational age and becomes the official dating.
+Why the Other Options are Incorrect
+Uterine size on examination is imprecise (fibroids, obesity, multiple pregnancy).
+hCG levels vary widely and cannot date a pregnancy.
+Progesterone levels don't date a pregnancy.
+Educational Objective
+•
+Best dating: first-trimester CRL
+•
+Accuracy falls as pregnancy advances
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 24
+A 22-year-old primigravida at 34 weeks notices an increasing number of spidery veins on her face, upper chest, and arms. How should you counsel this patient?
+
+Choices:
+A. Refer to a vascular surgeon
+B. Order liver function tests for serious liver disease
+C. Refer to a dermatologist for workup
+D. Tell her this is a normal occurrence with pregnancy [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+Spider angiomas on the face, chest and arms are a normal, oestrogen-related change of pregnancy and usually fade after delivery.
+High oestrogen causes spider angiomas and palmar erythema in many pregnant women. Reassurance is enough.
+Why the Other Options are Incorrect
+Vascular surgery is not needed for a physiological change.
+LFTs are not needed without other signs of liver disease.
+Dermatology referral is unnecessary for this benign finding.
+Educational Objective
+•
+Normal skin changes of pregnancy: spider angiomas, palmar erythema, linea nigra, melasma, striae
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 25
+A routine prenatal ultrasound reveals a male fetus with meningomyelocele. Which statement should you tell the mother about this condition?
+
+Choices:
+A. The hereditary pattern is autosomal recessive
+B. Prenatal diagnosis is made by very low AFP in amniotic fluid
+C. Subsequent pregnancies are not at increased risk
+D. Maternal folate supplementation decreases incidence of this condition [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+Neural tube defects (such as meningomyelocele) are reduced by periconceptional folic acid.
+Folic acid 0.4 mg daily (4 mg after a previous NTD) from before conception reduces NTD risk by up to 70%. NTDs are multifactorial, and the recurrence risk is about 2–3%.
+Why the Other Options are Incorrect
+NTDs are multifactorial, not autosomal recessive.
+Open NTDs raise amniotic fluid and maternal serum AFP, not lower it.
+Recurrence risk is increased (about 2–3% after one affected child).
+Educational Objective
+•
+Folate 0.4 mg/day; 4 mg/day after a previous NTD
+•
+Open NTD → raised AFP
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 26
+A 32-year-old at 36 weeks has a history of placenta previa and vasa previa. FHR monitoring shows a sinusoidal pattern. What is the most appropriate mode of delivery?
+
+Choices:
+A. Vaginal delivery
+B. Cesarean section [CORRECT ANSWER]
+C. Vacuum extraction
+D. Forceps delivery
+
+Explanation:
+Clinical Analysis
+A sinusoidal FHR pattern with vasa previa suggests fetal anaemia from bleeding fetal vessels; deliver by caesarean section at once.
+Vasa previa means fetal vessels run over the cervix, and rupture causes rapid fetal exsanguination. A sinusoidal pattern means severe fetal anaemia. Vaginal or operative vaginal delivery is contraindicated.
+Why the Other Options are Incorrect
+Vaginal delivery risks rupturing the vessels and fatal fetal bleeding.
+Vacuum extraction is an operative vaginal delivery, also contraindicated.
+Forceps delivery is an operative vaginal delivery, also contraindicated.
+Educational Objective
+•
+Vasa previa → caesarean delivery (planned 34–37 weeks)
+•
+Sinusoidal pattern = severe fetal anaemia
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 27
+A 72-year-old man with CHF (EF 30%) is on aspirin, metoprolol, and furosemide. He is ready for discharge after a CHF exacerbation. Which medication added to his regimen would most decrease subsequent mortality?
+
+Choices:
+A. Digoxin
+B. Enalapril [CORRECT ANSWER]
+C. Hydrochlorothiazide
+D. Propranolol
+
+Explanation:
+Clinical Analysis
+In heart failure with reduced EF, ACE inhibitors (enalapril) lower mortality; he is already on a beta-blocker.
+Mortality-reducing drugs in HFrEF: ACE inhibitor/ARB/ARNI, evidence-based beta-blockers, mineralocorticoid antagonists and SGLT2 inhibitors. Adding enalapril is the next step.
+Why the Other Options are Incorrect
+Digoxin reduces hospitalisations, not mortality.
+Thiazides relieve symptoms but don't improve survival in HFrEF.
+Propranolol is not an evidence-based HF beta-blocker, and he is already on metoprolol.
+Educational Objective
+•
+HFrEF mortality benefit: ACEi/ARB/ARNI, beta-blocker, MRA, SGLT2i
+•
+Digoxin and diuretics relieve symptoms only
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 28
+The mother of a 6-month-old is concerned about teething. The first teeth to erupt in most children are which of the following?
+
+Choices:
+A. Mandibular central incisors [CORRECT ANSWER]
+B. Maxillary lateral incisors
+C. Maxillary first molars
+D. Mandibular cuspids (canines)
+
+Explanation:
+Clinical Analysis
+The mandibular (lower) central incisors are usually the first teeth to erupt, at about 6 months.
+Usual order: lower central incisors (6–10 months), upper central incisors, lateral incisors, first molars, canines, second molars.
+Why the Other Options are Incorrect
+Maxillary lateral incisors erupt later, at about 9–13 months.
+First molars erupt at about 13–19 months.
+Canines erupt at about 16–23 months.
+Educational Objective
+•
+First tooth: mandibular central incisor at about 6 months
+•
+No teeth by 13 months → evaluate
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 29
+A 23-year-old G3P0 at 42 weeks with accurate dating has had a twice-weekly NST for the last week. Underdevelopment of which fetal structure contributed to prolonged gestation?
+
+Choices:
+A. Adrenal cortex [CORRECT ANSWER]
+B. Cerebral cortex
+C. Thalamus
+D. Thymus
+
+Explanation:
+Clinical Analysis
+Post-term pregnancy is linked to fetal adrenal hypoplasia: the fetal adrenal cortex makes the DHEA-S that drives placental oestrogen and the onset of labour.
+The fetal hypothalamic–pituitary–adrenal axis helps start labour. Anencephaly (no pituitary) and adrenal hypoplasia are classic causes of prolonged pregnancy.
+Why the Other Options are Incorrect
+The cerebral cortex does not control the timing of labour.
+The thalamus is not involved in starting labour.
+The thymus has no role in the timing of labour.
+Educational Objective
+•
+Prolonged pregnancy causes: wrong dates (commonest), anencephaly, fetal adrenal hypoplasia, placental sulfatase deficiency
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 30
+A 36-year-old obese Hispanic G2P1 at 36 weeks had a prior C-section for fetal distress during induction. She wants to know if she can have TOLAC. What is the best response?
+
+Choices:
+A. No, since she has never had a vaginal delivery
+B. Yes, but only if she had a low transverse uterine incision [CORRECT ANSWER]
+C. No, once a C-section always a C-section
+D. Yes, but only if her skin incision was Pfannenstiel
+
+Explanation:
+Clinical Analysis
+TOLAC after one caesarean is reasonable when the previous uterine incision was low transverse.
+The risk of uterine rupture is about 0.5–1% with a low transverse incision. A classical or T-shaped incision is a contraindication. The skin incision says nothing about the uterine incision.
+Why the Other Options are Incorrect
+Never having had a vaginal delivery lowers success but does not rule out TOLAC.
+"Once a caesarean, always a caesarean" is outdated.
+The skin incision (Pfannenstiel) does not show the type of uterine incision.
+Educational Objective
+•
+TOLAC needs a low transverse uterine scar
+•
+Contraindicated: classical/T incision, previous rupture
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 31
+A 64-year-old 40-pack-year smoker presents with facial plethora, JVD to the jaw angle, prominent anterior chest veins, and a hard right supraclavicular lymph node. What is the most likely cause?
+
+Choices:
+A. Long-standing hypertension
+B. Gastric carcinoma
+C. Emphysema
+D. Lung cancer [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+SVC syndrome (facial plethora, distended neck and chest veins) in a heavy smoker with a hard supraclavicular node is caused by lung cancer.
+Most SVC syndrome is malignant: lung cancer (especially small cell) and lymphoma. A hard supraclavicular node suggests metastasis. Confirm with CT and tissue diagnosis.
+Why the Other Options are Incorrect
+Hypertension does not cause SVC obstruction.
+Gastric cancer spreads to the left supraclavicular node (Virchow), not causing SVC syndrome.
+Emphysema does not obstruct the SVC.
+Educational Objective
+•
+SVC syndrome: lung cancer > lymphoma
+•
+Get a tissue diagnosis before steroids/radiotherapy when possible
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 32
+A 55-year-old diabetic woman suddenly develops left-sided facial weakness plus right arm and leg weakness, and diplopia on left lateral gaze. Where is the responsible lesion?
+
+Choices:
+A. Right cerebral hemisphere
+B. Left cerebral hemisphere
+C. Right side of the brainstem
+D. Left side of the brainstem [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+Crossed findings — left facial (LMN) weakness and left abducens palsy with right hemiparesis — place the lesion in the left pons (Millard–Gubler syndrome).
+Cranial nerve deficits are on the side of the lesion and limb weakness is on the opposite side. CN VI and VII nuclei/fascicles are in the pons, and the corticospinal tract there crosses lower down.
+Why the Other Options are Incorrect
+A right hemisphere lesion gives left-sided weakness and no ipsilateral cranial nerve palsies.
+A left hemisphere lesion gives right face and body weakness, not left CN VI/VII palsies.
+A right brainstem lesion gives right cranial nerve palsies and left hemiparesis.
+Educational Objective
+•
+Crossed signs (ipsilateral CN, contralateral body) = brainstem
+•
+CN VI + VII + contralateral hemiparesis = pons
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 33
+A 2-month-old child of an HIV-positive mother is followed in your practice. Which therapy should be considered?
+
+Choices:
+A. Monthly evaluation for Kaposi sarcoma
+B. PCP prophylaxis with TMP-SMX [CORRECT ANSWER]
+C. Vitamin C supplementation
+D. Oral polio virus vaccine
+
+Explanation:
+Clinical Analysis
+HIV-exposed infants start cotrimoxazole (TMP-SMX) prophylaxis for Pneumocystis from 4–6 weeks of age until HIV infection is excluded.
+PCP peaks at 3–6 months in HIV-infected infants and is often fatal. Cotrimoxazole also lowers other bacterial infections.
+Why the Other Options are Incorrect
+Kaposi sarcoma screening is not routine in infants.
+Vitamin C is not indicated.
+Live oral polio vaccine is avoided in possible immunodeficiency; IPV is preferred.
+Educational Objective
+•
+HIV-exposed infant: cotrimoxazole from 6 weeks
+•
+Continue until HIV is excluded and breastfeeding has stopped
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 34
+A healthy 18-month-old African American child presents with unilateral nasal obstruction and foul-smelling discharge. What is the most likely diagnosis?
+
+Choices:
+A. Foreign body [CORRECT ANSWER]
+B. Nasal polyps
+C. Frontal sinusitis
+D. Deviated septum
+
+Explanation:
+Clinical Analysis
+Unilateral foul-smelling nasal discharge in a toddler is a nasal foreign body until proven otherwise.
+Toddlers put objects in their noses; the retained object causes unilateral obstruction and purulent, foul discharge.
+Why the Other Options are Incorrect
+Nasal polyps are rare in toddlers; think of cystic fibrosis if present.
+Frontal sinuses are not developed at 18 months.
+A deviated septum does not cause foul discharge.
+Educational Objective
+•
+Unilateral foul nasal discharge in a child = foreign body
+•
+Nasal polyps in a child → test for cystic fibrosis
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 35
+A 24-year-old woman has a history of one first-trimester spontaneous abortion. What is the single most common specific chromosome abnormality associated with first-trimester miscarriage?
+
+Choices:
+A. 45,X (Turner syndrome) [CORRECT ANSWER]
+B. Trisomy 21 (Down syndrome)
+C. Trisomy 18
+D. Trisomy 16
+
+Explanation:
+Clinical Analysis
+The single most common specific chromosomal abnormality in first-trimester miscarriage is 45,X (monosomy X).
+About half of first-trimester losses are aneuploid. Autosomal trisomies as a group are commonest (trisomy 16 the commonest trisomy), but the single most frequent specific karyotype is 45,X.
+Why the Other Options are Incorrect
+Trisomy 21 is less common in miscarriages and often survives to term.
+Trisomy 18 is less common than 45,X.
+Trisomy 16 is the commonest trisomy but less frequent than 45,X as a single karyotype.
+Educational Objective
+•
+About 50% of first-trimester miscarriages are chromosomal
+•
+Trisomies are commonest as a group; 45,X is the commonest single karyotype
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 36
+A 45-year-old man with hypertension and CAD presents with severe chest pain, muffled heart sounds, elevated JVP, pulsus paradoxus, low-voltage ECG, and electrical alternans. What is the most appropriate immediate intervention?
+
+Choices:
+A. Intravenous nitroglycerin
+B. Coronary angiography
+C. Fibrinolytic therapy
+D. Pericardiocentesis [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+Cardiac tamponade (Beck's triad, pulsus paradoxus, low voltage, electrical alternans) needs urgent pericardiocentesis.
+The effusion compresses the heart and limits filling, causing obstructive shock. Drainage is lifesaving.
+Why the Other Options are Incorrect
+Nitroglycerin reduces preload and worsens tamponade.
+Angiography delays treatment of a mechanical problem.
+Fibrinolysis is contraindicated and may worsen haemopericardium.
+Educational Objective
+•
+Beck's triad: hypotension, raised JVP, muffled heart sounds
+•
+Electrical alternans + low voltage = large effusion
+•
+Avoid preload reducers
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 37
+Three weeks after an upper respiratory illness, a 25-year-old develops ascending leg weakness over several days, progressing to arms. No sensory deficit. Knee and ankle reflexes absent. CSF workup is most likely to show which of the following?
+
+Choices:
+A. Acellular spinal fluid with high protein [CORRECT ANSWER]
+B. Abnormal EMG with normal nerve conduction
+C. Decreased serum complement levels
+D. Positive ANA with anti-dsDNA antibodies
+
+Explanation:
+Clinical Analysis
+Guillain–Barré syndrome after a viral illness: CSF shows albuminocytologic dissociation (high protein, normal cell count).
+Ascending symmetric weakness with areflexia after an infection is classic GBS. CSF protein rises after the first week with few cells. Nerve conduction shows demyelination. Treat with IVIG or plasmapheresis and monitor vital capacity.
+Why the Other Options are Incorrect
+In GBS nerve conduction is abnormal (slowed, conduction block).
+Complement levels are not typical of GBS.
+ANA/anti-dsDNA point to lupus, not GBS.
+Educational Objective
+•
+GBS: ascending weakness, areflexia, albuminocytologic dissociation
+•
+Monitor FVC; treat with IVIG or plasmapheresis
+•
+No steroids
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 38
+A 70-year-old nursing home resident treated with levofloxacin for 10 days develops diarrhoea 1 week after discharge. PCR for C. difficile toxin is positive. After 10 days of oral metronidazole with no improvement, diarrhoea has worsened and fever continues. What is the best next step?
+
+Choices:
+A. Obtain C. difficile enzyme immunoassay
+B. Continue metronidazole for 2 more weeks
+C. Switch to oral vancomycin [CORRECT ANSWER]
+D. Hospitalise for fulminant CDI
+
+Explanation:
+Clinical Analysis
+C. difficile infection not responding to metronidazole: switch to oral vancomycin.
+Oral vancomycin (or fidaxomicin) is now first-line for C. difficile, and metronidazole failure makes the switch clear. Fulminant CDI means hypotension, shock, ileus or megacolon, which are not described here.
+Why the Other Options are Incorrect
+Repeat testing adds nothing; the diagnosis is already made.
+More metronidazole prolongs a failed therapy.
+Nothing here suggests fulminant disease (no hypotension, ileus or megacolon).
+Educational Objective
+•
+First-line CDI: oral vancomycin or fidaxomicin
+•
+Fulminant: oral/rectal vancomycin + IV metronidazole, surgical review
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 39
+A 29-year-old man wakes up with paralysis of his right arm after an intense emotional conflict with his mother the day before. He has no neurological disease history. What is the best diagnosis?
+
+Choices:
+A. Major depression
+B. Conversion disorder [CORRECT ANSWER]
+C. Histrionic personality disorder
+D. Fugue state
+
+Explanation:
+Clinical Analysis
+Sudden loss of motor function after emotional stress, with no neurological cause, is conversion disorder (functional neurological symptom disorder).
+Symptoms aren't intentionally produced, often follow a stressor, and don't fit anatomy. Exclude organic disease, then reassure and offer psychotherapy or physiotherapy.
+Why the Other Options are Incorrect
+Major depression does not cause paralysis.
+Histrionic personality disorder is a long-standing pattern of attention-seeking, not acute paralysis.
+A fugue state is sudden travel with amnesia for identity.
+Educational Objective
+•
+Conversion: neurological symptom, no organic cause, often after stress
+•
+Not faked (unlike factitious disorder or malingering)
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 40
+After one first-trimester miscarriage, what is the risk of recurrence in the next pregnancy?
+
+Choices:
+A. Depends on genetic makeup of prior abortus
+B. It is no different than prior to the miscarriage [CORRECT ANSWER]
+C. It has increased to approximately 50%
+D. It does not increase regardless of number of prior miscarriages
+
+Explanation:
+Clinical Analysis
+After a single first-trimester miscarriage, the chance of another is essentially unchanged (about 15–20%).
+Sporadic miscarriage is common, usually caused by random chromosomal errors. The risk rises meaningfully only after two or three consecutive losses.
+Why the Other Options are Incorrect
+The karyotype of one sporadic loss doesn't usually change the counselling.
+50% is far too high after one loss.
+Risk does rise after several losses, so "regardless of number" is wrong.
+Educational Objective
+•
+One miscarriage: risk stays around 15–20%
+•
+Investigate after 2–3 consecutive losses
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 41
+Twins are born at 38 weeks. First twin weighs 2800 g with hematocrit 70%; second twin weighs 2100 g with hematocrit 40%. Which statement is correct?
+
+Choices:
+A. The second twin is at risk for respiratory distress and congestive heart failure
+B. The first twin is more likely to have hyperbilirubinemia and convulsions [CORRECT ANSWER]
+C. The second twin is at risk for renal vein thrombosis
+D. The second twin probably has hydramnios
+
+Explanation:
+Clinical Analysis
+Twin–twin transfusion: the larger twin with haematocrit 70% is the polycythaemic recipient, at risk of hyperbilirubinaemia and seizures from hyperviscosity.
+The recipient has polycythaemia, hypervolaemia, polyhydramnios and heart failure. The donor (smaller, anaemic) has growth restriction and oligohydramnios.
+Why the Other Options are Incorrect
+Heart failure and hyperviscosity complications belong to the recipient, not the anaemic donor.
+Renal vein thrombosis is a complication of polycythaemia (the recipient).
+The donor usually has oligohydramnios, not hydramnios.
+Educational Objective
+•
+TTTS recipient: larger, polycythaemic, polyhydramnios, heart failure, hyperbilirubinaemia
+•
+Donor: smaller, anaemic, oligohydramnios
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 42
+A 28-year-old woman has a 1.5-cm palpable thyroid nodule. TSH is normal. What is the best next step?
+
+Choices:
+A. Thyroid ultrasonography [CORRECT ANSWER]
+B. Thyroid scan
+C. Surgical resection
+D. Suppression with exogenous thyroxine
+
+Explanation:
+Clinical Analysis
+A palpable thyroid nodule with normal TSH: next step is thyroid ultrasound, then fine-needle aspiration if it meets size and appearance criteria.
+A low TSH would suggest a hot nodule (scan first). With normal TSH, ultrasound looks for suspicious features and guides FNA.
+Why the Other Options are Incorrect
+A radionuclide scan is for nodules with a suppressed TSH.
+Surgery is premature before cytology.
+Thyroxine suppression is no longer recommended.
+Educational Objective
+•
+Thyroid nodule: TSH first
+•
+Normal/high TSH → ultrasound ± FNA
+•
+Low TSH → scan
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 43
+A 50-year-old woman has hypertension (BP 130/98), polyuria, muscle weakness, Na 147, K 2.6, Cl 112, HCO3 27. No diuretic use. What is the most useful initial diagnostic test?
+
+Choices:
+A. 24-hour urine for cortisol
+B. Urinary metanephrine
+C. Plasma renin activity
+D. Plasma aldosterone-to-renin ratio [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+Hypertension with hypokalaemia, high-normal sodium and metabolic alkalosis suggests primary aldosteronism; the screening test is the plasma aldosterone-to-renin ratio.
+Excess aldosterone retains sodium and wastes potassium and hydrogen ion. A high ratio (with a raised aldosterone) is followed by a confirmatory suppression test and then adrenal CT/adrenal vein sampling.
+Why the Other Options are Incorrect
+24-hour urine cortisol screens for Cushing's syndrome.
+Metanephrines screen for phaeochromocytoma (episodic symptoms).
+Renin alone is less useful than the aldosterone-to-renin ratio.
+Educational Objective
+•
+Hypertension + hypokalaemia → primary aldosteronism
+•
+Screen: aldosterone/renin ratio
+•
+Confirm with salt loading or saline suppression
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 44
+A 35-year-old healthy man has bacterial meningitis (CSF: 8000 WBC, 90% PMN, glucose 30, protein 200). Positive Kernig's sign. No papilledema, no focal deficit. What is the correct treatment?
+
+Choices:
+A. Begin acyclovir for HSV encephalitis
+B. Obtain emergency MRI before treatment
+C. Begin dexamethasone, then ceftriaxone and vancomycin for pneumococcal meningitis [CORRECT ANSWER]
+D. Begin ceftriaxone, vancomycin, and ampicillin to cover Listeria
+
+Explanation:
+Clinical Analysis
+Bacterial meningitis in a healthy adult under 50: dexamethasone just before or with the first dose of ceftriaxone + vancomycin.
+Age < 50 and immunocompetent means no Listeria cover (ampicillin) is needed. Dexamethasone reduces deaths and neurological complications in pneumococcal meningitis. No focal signs or papilloedema means no CT is needed before the lumbar puncture or antibiotics.
+Why the Other Options are Incorrect
+Acyclovir is for HSV encephalitis; this CSF is purulent and bacterial.
+Imaging must not delay antibiotics, and there are no focal signs.
+Ampicillin for Listeria is added only for age > 50, pregnancy or immunosuppression.
+Educational Objective
+•
+Adults < 50: ceftriaxone + vancomycin + dexamethasone
+•
+Add ampicillin if > 50, pregnant or immunocompromised
+•
+Don't delay antibiotics for imaging
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 45
+An 8-year-old boy has 3 weeks of low-grade fever, fatigue, weight loss, myalgia, headaches, and has developed a new heart murmur, petechiae, and mild splenomegaly. What is the most likely diagnosis?
+
+Choices:
+A. Rheumatic fever
+B. Kawasaki disease
+C. Scarlet fever
+D. Endocarditis [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+Subacute fever, fatigue, weight loss, a new murmur, petechiae and splenomegaly is infective endocarditis.
+Subacute endocarditis (often viridans streptococci on an abnormal valve) presents over weeks. Take at least 3 blood cultures and do an echocardiogram (modified Duke criteria).
+Why the Other Options are Incorrect
+Rheumatic fever has arthritis, carditis and chorea, but not splenomegaly and petechiae with weeks of constitutional symptoms.
+Kawasaki affects younger children with conjunctivitis, lip changes and coronary aneurysms.
+Scarlet fever has a sandpaper rash and strawberry tongue after strep pharyngitis.
+Educational Objective
+•
+Fever + new murmur = endocarditis until proven otherwise
+•
+3 sets of blood cultures before antibiotics
+•
+Echo: TTE then TEE
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 46
+A 72-year-old man has dyspnoea, palpitations, and haemoptysis. A low-pitched diastolic rumbling murmur is heard at the apex. What is the most likely cause?
+
+Choices:
+A. Rheumatic fever as a youth [CORRECT ANSWER]
+B. Long-standing hypertension
+C. A silent MI within the past year
+D. A congenital anomaly
+
+Explanation:
+Clinical Analysis
+A low-pitched diastolic rumble at the apex is mitral stenosis, almost always due to rheumatic fever in youth.
+Rheumatic mitral stenosis appears decades after the acute illness: dyspnoea, atrial fibrillation (palpitations) and haemoptysis from pulmonary venous hypertension.
+Why the Other Options are Incorrect
+Hypertension does not cause mitral stenosis.
+Myocardial infarction causes mitral regurgitation, not stenosis.
+Congenital mitral stenosis is rare and presents in childhood.
+Educational Objective
+•
+Apical diastolic rumble + opening snap = mitral stenosis
+•
+Cause: rheumatic heart disease
+•
+Complications: AF, stroke, haemoptysis
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 47
+An 11-year-old girl presents with curdy vaginal discharge, itching, and burning. Vulva and vagina are erythematous. Wet mount shows budding yeast and pseudohyphae. What is the most likely diagnosis?
+
+Choices:
+A. Bacterial vaginosis
+B. Candidiasis [CORRECT ANSWER]
+C. Chlamydia
+D. Trichomoniasis
+
+Explanation:
+Clinical Analysis
+Curdy white discharge, itching, burning and budding yeast with pseudohyphae on wet mount is vulvovaginal candidiasis.
+Candida is confirmed by KOH/wet mount showing yeast and pseudohyphae with normal vaginal pH (< 4.5). Treat with azole antifungals.
+Why the Other Options are Incorrect
+Bacterial vaginosis gives a thin grey fishy discharge with clue cells.
+Chlamydia causes cervicitis, not yeast on microscopy.
+Trichomoniasis gives a frothy green discharge with motile trichomonads.
+Educational Objective
+•
+Candida: curdy discharge, pH < 4.5, pseudohyphae
+•
+BV: clue cells, pH > 4.5, whiff test
+•
+Trichomonas: motile flagellates
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 48
+A postpartum woman on magnesium sulphate for seizure prophylaxis has BP 154/98, is somnolent, slurred speech, absent deep tendon reflexes. What is the most likely cause?
+
+Choices:
+A. Adverse reaction to hydralazine
+B. Hypertensive stroke
+C. Magnesium toxicity [CORRECT ANSWER]
+D. Sinus venous thrombosis
+
+Explanation:
+Clinical Analysis
+Somnolence, slurred speech and loss of deep tendon reflexes on magnesium sulphate mean magnesium toxicity.
+Loss of reflexes is the first sign (about 7–10 mEq/L), then respiratory depression, then cardiac arrest. Stop the infusion, check the magnesium level and give calcium gluconate.
+Why the Other Options are Incorrect
+Hydralazine causes headache and tachycardia, not areflexia.
+Stroke gives focal deficits; areflexia points to magnesium.
+Venous sinus thrombosis gives headache and seizures, not areflexia.
+Educational Objective
+•
+Monitor reflexes, respiratory rate and urine output on magnesium
+•
+Toxicity: stop infusion, give 10% calcium gluconate 10 mL IV
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 49
+A patient with small cell lung carcinoma has serum sodium 118 mEq/L, euvolemic, concentrated urine (osmolality 550), normal BUN/creatinine/glucose. What is the next appropriate step?
+
+Choices:
+A. Normal saline infusion
+B. Diuresis
+C. Fluid restriction [CORRECT ANSWER]
+D. Demeclocycline
+
+Explanation:
+Clinical Analysis
+Euvolaemic hyponatraemia with concentrated urine in small cell lung cancer is SIADH; first-line treatment without severe symptoms is fluid restriction.
+Small cell carcinoma secretes ADH ectopically. Treat with fluid restriction first; use hypertonic saline for seizures or coma; demeclocycline or vaptans are second-line.
+Why the Other Options are Incorrect
+Normal saline can worsen hyponatraemia in SIADH.
+Diuresis alone is not the first step.
+Demeclocycline is second-line after fluid restriction.
+Educational Objective
+•
+SIADH: euvolaemic, urine osmolality > 100, urine Na > 40
+•
+First-line: fluid restriction
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 50
+A 29-year-old G3P0 with all pregnancies lost in first trimester presents for preconception counselling. Without treatment, her chance of having a live birth is which of the following?
+
+Choices:
+A. < 20%
+B. 20% to 35%
+C. 40% to 50%
+D. 70% to 85% [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+Even after three unexplained first-trimester losses, most women eventually have a live birth without treatment; the quoted chance is about 60–70% or more.
+Most recurrent pregnancy loss is unexplained, and the prognosis is good with supportive care. The workup includes parental karyotypes, antiphospholipid antibodies, uterine cavity assessment and thyroid/diabetes screening.
+Why the Other Options are Incorrect
+Below 20% is far too pessimistic.
+20–35% underestimates the good prognosis.
+40–50% also underestimates the usual 60–70%+ live-birth rate.
+Educational Objective
+•
+Recurrent loss = 2–3 or more consecutive losses
+•
+Workup: karyotypes, antiphospholipid antibodies, uterine anatomy
+•
+Prognosis for unexplained loss is good
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 51
+A 23-year-old at 26 weeks has fever (39°C), abdominal pain, foul-smelling discharge, uterine contractions, positive nitrazine, oligohydramnios, and a single live fetus in vertex. What is the best management?
+
+Choices:
+A. Induction of labor [CORRECT ANSWER]
+B. Expectant management
+C. Cesarean section
+D. Antibiotic prophylaxis
+
+Explanation:
+Clinical Analysis
+Chorioamnionitis (fever, uterine tenderness, foul discharge) with ruptured membranes at 26 weeks needs broad-spectrum antibiotics and delivery, by induction of labour since the fetus is vertex.
+Infection overrides the benefit of prolonging pregnancy. Vaginal delivery is preferred; caesarean section is only for the usual obstetric indications.
+Why the Other Options are Incorrect
+Expectant management is contraindicated when there is intra-amniotic infection.
+Caesarean section is not needed for chorioamnionitis alone with a vertex fetus.
+Antibiotics alone don't treat intra-amniotic infection; delivery is required.
+Educational Objective
+•
+Chorioamnionitis: fever + uterine tenderness/foul fluid/fetal tachycardia
+•
+Treat: ampicillin + gentamicin, and deliver
+•
+Caesarean only for obstetric indications
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 52
+A 40-year-old woman cuts her finger while cooking. Two days later she has rapid progression of erythema, bullae, dusky discoloration, and decreased sensation over the hand. What is the most important next step?
+
+Choices:
+A. Surgical consultation and exploration [CORRECT ANSWER]
+B. Clindamycin for mixed aerobic-anaerobic infection
+C. Penicillin for clostridial infection
+D. Vancomycin for CA-MRSA
+
+Explanation:
+Clinical Analysis
+Rapidly spreading erythema, bullae, dusky skin and numbness after a minor wound is necrotising fasciitis: urgent surgical exploration and debridement.
+Numbness and pain out of proportion are red flags. Antibiotics alone fail; early surgery saves lives. Start broad-spectrum antibiotics (e.g. vancomycin + piperacillin-tazobactam + clindamycin) alongside surgery.
+Why the Other Options are Incorrect
+Clindamycin is part of therapy but doesn't replace surgical debridement.
+Penicillin alone is inadequate and delays surgery.
+Vancomycin alone is inadequate without surgery.
+Educational Objective
+•
+Necrotising fasciitis: pain out of proportion, bullae, crepitus, anaesthesia
+•
+Immediate surgical debridement + broad antibiotics
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 53
+A 35-year-old G5P2 on diuretics for hypertension is 8 weeks pregnant. The physician switches to methyldopa. What is the reason for this switch?
+
+Choices:
+A. To avoid uteroplacental insufficiency
+B. To decrease risk of IUGR
+C. To decrease risk of abruptio placentae
+D. To decrease risk of maternal end-organ damage [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+Antihypertensive treatment in pregnancy is given to protect the mother from end-organ damage (stroke, heart failure, renal injury); methyldopa is chosen because it is safe for the fetus.
+Diuretics are avoided because they limit the normal plasma volume expansion of pregnancy, so the patient is switched to an agent with a long safety record (methyldopa, labetalol, nifedipine). Treating chronic hypertension protects the mother; it has not been shown to improve fetal outcomes such as growth restriction or abruption.
+Why the Other Options are Incorrect
+Methyldopa does not improve uteroplacental perfusion; the benefit of treatment is maternal.
+Treating maternal hypertension does not reliably prevent IUGR.
+Antihypertensive choice does not reduce the risk of placental abruption.
+Educational Objective
+•
+Goal of antihypertensives in pregnancy: prevent maternal end-organ damage
+•
+Safe: methyldopa, labetalol, nifedipine
+•
+Contraindicated: ACE inhibitors, ARBs
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 54
+A 41-year-old G1P0 at 39 weeks, fully dilated and pushing for 4 hours, has temp 38.3°C, FHR 190s with decreased variability, membranes ruptured >24 hours. Fetal head is at +3 station, OA position, visible at introitus. What is the most appropriate next step?
+
+Choices:
+A. Perform a cesarean delivery
+B. Encourage the patient to continue pushing after a short rest
+C. Attempt operative vaginal delivery [CORRECT ANSWER]
+D. Rebolus the patient's epidural
+
+Explanation:
+Clinical Analysis
+Prolonged second stage with chorioamnionitis and fetal tachycardia, head at +3 and OA: expedite delivery with an operative vaginal delivery (vacuum or forceps).
+Prerequisites are met: full dilatation, ruptured membranes, engaged head at low station, known position, adequate analgesia. This is faster than a caesarean.
+Why the Other Options are Incorrect
+Caesarean at +3 station is slower and riskier than an operative vaginal delivery.
+More pushing delays delivery while the fetus is compromised.
+Epidural re-dosing does not address fetal compromise.
+Educational Objective
+•
+Operative vaginal delivery: fully dilated, ruptured membranes, head engaged, position known
+•
+Expedite delivery with fetal compromise in the second stage
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 55
+A 50-year-old man has difficulty seeing near objects. Vision 20/20 in both eyes. Refraction: +1.50 diopters in both eyes. What is the best corrective lens?
+
+Choices:
+A. Concave lens
+B. Convex lens [CORRECT ANSWER]
+C. Cylindrical lens
+D. Bifocal lens
+
+Explanation:
+Clinical Analysis
+Difficulty with near vision at 50 with +1.50 D refraction is hyperopia/presbyopia, corrected with convex (plus) lenses.
+Plus (convex) lenses converge light. With good distance vision, simple convex reading glasses are enough.
+Why the Other Options are Incorrect
+Concave lenses correct myopia.
+Cylindrical lenses correct astigmatism.
+Bifocals are for people who also need distance correction.
+Educational Objective
+•
+Myopia → concave (minus)
+•
+Hyperopia/presbyopia → convex (plus)
+•
+Astigmatism → cylindrical
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 56
+A 40-year-old woman has a 2-day history of painful urination and frequency. No fever or flank pain. Urine dipstick: positive nitrites and leukocyte esterase. What is the most appropriate empirical antibiotic?
+
+Choices:
+A. Amoxicillin
+B. Metronidazole
+C. Levofloxacin [CORRECT ANSWER]
+D. Doxycycline
+
+Explanation:
+Clinical Analysis
+Uncomplicated cystitis; of the choices, levofloxacin covers the usual uropathogens (E. coli).
+First-line agents are nitrofurantoin, TMP-SMX or fosfomycin; fluoroquinolones are alternatives. Among these options only levofloxacin is appropriate.
+Why the Other Options are Incorrect
+Amoxicillin has high E. coli resistance and is not recommended empirically.
+Metronidazole has no activity against uropathogens.
+Doxycycline is not used for cystitis.
+Educational Objective
+•
+Cystitis: nitrofurantoin 5 days, TMP-SMX 3 days, fosfomycin single dose
+•
+Fluoroquinolones are reserved alternatives
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 57
+A 62-year-old man with chronic schizophrenia on risperidone has serum Na 123 mEq/L, urine Na 5 mEq/L. His roommate reports the patient complains of feeling thirsty. What is the most likely cause?
+
+Choices:
+A. Renal failure
+B. Inappropriate ADH secretion
+C. Addison disease
+D. Psychogenic polydipsia [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+Hyponatraemia with very low urine sodium (5 mEq/L) and thirst in a schizophrenic patient is psychogenic polydipsia.
+Drinking more water than the kidney can excrete gives dilute urine (low osmolality, low sodium). Fluid restriction corrects it.
+Why the Other Options are Incorrect
+Renal failure doesn't give such a low urine sodium with hyponatraemia.
+SIADH gives concentrated urine with urine Na > 40.
+Addison's disease causes renal sodium wasting (high urine Na) and hyperkalaemia.
+Educational Objective
+•
+Psychogenic polydipsia: urine osmolality < 100, low urine Na
+•
+SIADH: urine osmolality > 100, urine Na > 40
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 58
+A 21-year-old man presents with slurred speech and right hemiparesis. On auscultation: systolic murmur at pulmonic region, diastolic rumble along left sternal border, fixed and widely split S2. What is the likely cause?
+
+Choices:
+A. Ventricular septal defect
+B. Atrial septal defect (ASD) [CORRECT ANSWER]
+C. Patent ductus arteriosus
+D. Aortic insufficiency
+
+Explanation:
+Clinical Analysis
+Fixed wide splitting of S2 with a pulmonary flow murmur is atrial septal defect; stroke in a young man suggests paradoxical embolism through it.
+ASD causes left-to-right shunting with increased right heart flow (pulmonic systolic and tricuspid diastolic flow murmurs). Venous thrombi can cross to the systemic circulation.
+Why the Other Options are Incorrect
+VSD gives a harsh holosystolic murmur at the left lower sternal border without fixed splitting.
+PDA gives a continuous machinery murmur.
+Aortic regurgitation gives an early diastolic decrescendo murmur.
+Educational Objective
+•
+Fixed split S2 = ASD
+•
+Young stroke → look for PFO/ASD (paradoxical embolus)
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 59
+A 2-year-old has noisy inspiratory breathing, chest wall retractions, nostril flaring, and a barking cough after a 2-day URI. What treatment is indicated?
+
+Choices:
+A. Short-acting bronchodilators and a 5-day steroid course
+B. Intubation and antibiotics
+C. Observation for hypoxia and dehydration alone
+D. Inhaled epinephrine and a dose of steroids [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+Croup with stridor at rest and retractions (moderate–severe): nebulised epinephrine and a dose of dexamethasone.
+Parainfluenza causes subglottic oedema. Dexamethasone (0.15–0.6 mg/kg once) works for all grades; nebulised epinephrine gives quick relief in moderate–severe cases.
+Why the Other Options are Incorrect
+Bronchodilators don't help upper airway croup, and a 5-day steroid course isn't needed.
+Intubation is rarely needed, and antibiotics don't treat viral croup.
+Observation alone is not enough with stridor at rest and retractions.
+Educational Objective
+•
+Croup: barking cough, inspiratory stridor, steeple sign
+•
+Dexamethasone single dose for all
+•
+Add nebulised epinephrine when stridor is at rest
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 60
+A 65-year-old hospitalised for pneumonia suddenly screams about people trying to get him. He alternates between agitation and somnolence. BP 80/58, temp 39.2°C, pulse 126. Not oriented to time or place. What diagnosis best fits?
+
+Choices:
+A. Dementia
+B. Schizophreniform disorder
+C. Fugue state
+D. Delirium [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+Acute fluctuating confusion, disorientation and agitation alternating with somnolence during sepsis (fever, hypotension) is delirium.
+Delirium has an acute onset, a fluctuating course and inattention, with an underlying medical cause (pneumonia, sepsis). Treat the cause.
+Why the Other Options are Incorrect
+Dementia is chronic and progressive, not acute and fluctuating.
+Schizophreniform disorder doesn't cause disorientation or fluctuating consciousness.
+A fugue state is travel with amnesia, not a confusional state.
+Educational Objective
+•
+Delirium: acute, fluctuating, inattention, a medical cause
+•
+Dementia: chronic, consciousness intact
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 61
+A 47-year-old woman has fatigue, weight loss, itching after hot showers, plethoric facies, spleen 6 cm below left costal margin. WBC 17,000, platelets 560,000, Hgb 18.7. Mildly elevated uric acid. What is the most likely underlying process?
+
+Choices:
+A. Myelodysplastic syndrome
+B. Myeloproliferative syndrome [CORRECT ANSWER]
+C. Paraneoplastic syndrome
+D. Cushing syndrome
+
+Explanation:
+Clinical Analysis
+Raised haemoglobin, white cells and platelets with splenomegaly, aquagenic pruritus and plethora: polycythaemia vera, a myeloproliferative neoplasm.
+Over 95% have JAK2 V617F. Treat with phlebotomy to haematocrit < 45%, aspirin, and hydroxyurea for high risk.
+Why the Other Options are Incorrect
+Myelodysplasia causes cytopenias, not raised counts.
+Paraneoplastic erythrocytosis raises only red cells.
+Cushing syndrome doesn't cause this triple rise with splenomegaly.
+Educational Objective
+•
+PV: raised Hb, pruritus after hot showers, splenomegaly, JAK2
+•
+Phlebotomy + aspirin
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 62
+A 50-year-old diabetic man with hypertension and CAD (70% LAD stenosis 6 months ago, no symptoms) is scheduled for laparoscopic cholecystectomy. He takes aspirin, metformin, and atenolol. What is the most appropriate perioperative management?
+
+Choices:
+A. Continue aspirin, metformin, and atenolol
+B. Continue aspirin, stop metformin, and continue atenolol [CORRECT ANSWER]
+C. Continue aspirin, stop metformin, and stop atenolol
+D. Stop aspirin, stop metformin, and continue atenolol
+
+Explanation:
+Clinical Analysis
+Before surgery: continue aspirin (established CAD), hold metformin (lactic acidosis risk), and continue the beta-blocker.
+Stopping a beta-blocker abruptly risks rebound tachycardia and ischaemia. Metformin is held on the day of surgery and restarted once eating with normal renal function.
+Why the Other Options are Incorrect
+Metformin should be held around surgery.
+Stopping atenolol abruptly increases perioperative ischaemia.
+Aspirin should be continued in CAD for laparoscopic cholecystectomy; bleeding risk is low.
+Educational Objective
+•
+Continue beta-blockers and statins perioperatively
+•
+Hold metformin on the day of surgery
+•
+Continue aspirin in established CAD
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 63
+A 20-year-old woman is completely unresponsive verbally and nonverbally, actively resists movement, and has refused to eat or drink for 2 days. She had 7 months of social withdrawal and speaking to people no one else could see. What is the most likely diagnosis?
+
+Choices:
+A. Schizoaffective disorder
+B. Delusional disorder
+C. Schizophreniform disorder
+D. Catatonia [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+Mutism, negativism (resisting movement) and refusal to eat after months of psychotic symptoms is catatonia.
+Catatonia here occurs in psychotic illness (7 months, i.e. schizophrenia with catatonia). Refusing food and fluids is an emergency: give IV benzodiazepines (lorazepam test) and consider ECT.
+Why the Other Options are Incorrect
+Schizoaffective disorder needs a major mood episode.
+Delusional disorder has no hallucinations or catatonia.
+Schizophreniform lasts 1–6 months; this is 7 months.
+Educational Objective
+•
+Catatonia: mutism, stupor, negativism, posturing, waxy flexibility
+•
+Treat with lorazepam; ECT if it fails
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 64
+A 32-year-old woman gives very long, complicated explanations with unnecessary details before finally answering questions. Which psychiatric finding best describes this thought pattern?
+
+Choices:
+A. Loose association
+B. Circumstantiality [CORRECT ANSWER]
+C. Neologism
+D. Perseveration
+
+Explanation:
+Clinical Analysis
+Long, over-detailed answers that finally reach the point are circumstantiality.
+In circumstantiality the goal is reached; in tangentiality it never is.
+Why the Other Options are Incorrect
+Loose associations are unrelated jumps without reaching the goal.
+Neologisms are newly invented words.
+Perseveration is repeating the same response.
+Educational Objective
+•
+Circumstantial: gets to the point eventually
+•
+Tangential: never gets to the point
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 65
+A 42-year-old woman has increasingly severe morning headaches and right arm weakness. CT shows a 3×4 cm left parietal lobe lesion. Which statement is true?
+
+Choices:
+A. CSF analysis is often helpful in establishing the cell type of brain tumours
+B. If GBM is identified, her life expectancy is about 1 year [CORRECT ANSWER]
+C. In metastatic brain lesions, the primary site can almost always be identified
+D. Most meningiomas are aggressive with poor prognosis
+
+Explanation:
+Clinical Analysis
+Glioblastoma has a median survival of about 12–15 months even with surgery, radiotherapy and temozolomide.
+GBM is the commonest malignant primary brain tumour in adults. CSF cytology rarely identifies type; metastases often come from an unknown primary; most meningiomas are benign.
+Why the Other Options are Incorrect
+Lumbar puncture is usually avoided with a mass lesion, and CSF rarely shows the cell type.
+The primary site of brain metastases is not always found.
+Most meningiomas are benign with a good prognosis.
+Educational Objective
+•
+GBM: median survival about 1 year
+•
+Treat: maximal resection + radiotherapy + temozolomide
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 66
+A 5-year-old boy with recurrent otitis media and multiple antibiotic courses has a perforated tympanic membrane with purulent discharge. Culture shows gram-negative rods. What is the most likely organism?
+
+Choices:
+A. Streptococcus pneumoniae
+B. Pseudomonas aeruginosa [CORRECT ANSWER]
+C. Haemophilus influenzae
+D. Staphylococcus aureus
+
+Explanation:
+Clinical Analysis
+Chronic suppurative otitis media with a perforated drum after many antibiotic courses; gram-negative rods point to Pseudomonas aeruginosa.
+Pseudomonas (with S. aureus) dominates chronic otorrhoea. Treat with topical quinolone drops after aural toilet.
+Why the Other Options are Incorrect
+Pneumococcus is a gram-positive coccus causing acute otitis media.
+H. influenzae is a small gram-negative coccobacillus of acute otitis media, less typical here.
+S. aureus is a gram-positive coccus.
+Educational Objective
+•
+CSOM: Pseudomonas, S. aureus
+•
+Treat: aural toilet + topical ciprofloxacin
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 67
+A 55-year-old breast cancer patient tells her physician she does not want her controlling and abusive husband to know about her diagnosis. What should the physician do?
+
+Choices:
+A. Respect patient's confidentiality and not inform her husband [CORRECT ANSWER]
+B. Inform the husband as he has a right to know
+C. Encourage the patient to tell her husband and offer counselling
+D. Report to social services as she is a domestic violence victim
+
+Explanation:
+Clinical Analysis
+A competent adult's medical information is confidential; the physician must not tell the husband against her wishes.
+Confidentiality can only be broken for serious risk to others, legal duties or with consent. The physician can still support her safety (discuss the abuse, offer resources) without disclosing.
+Why the Other Options are Incorrect
+The husband has no right to her information without her consent.
+Encouraging disclosure ignores her explicit refusal and her safety concerns with an abusive partner.
+Reporting adult domestic violence without consent isn't generally required; offer resources.
+Educational Objective
+•
+Confidentiality belongs to the patient
+•
+Exceptions: harm to others, legal reporting duties
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 68
+A primiparous woman delivered a dead fetus by craniotomy 3 days ago. She has puerperal sepsis on triple antibiotics and now complains of urinary incontinence after Foley removal. Speculum exam shows a 1×1 cm anterior vaginal wall defect. What is the most recommended management?
+
+Choices:
+A. Catheterise for at least 14 days [CORRECT ANSWER]
+B. Cauterise for 7 days
+C. Encourage drinking water and follow up in 3rd month
+D. Repair under spinal anaesthesia
+
+Explanation:
+Clinical Analysis
+A small fresh vesicovaginal fistula after obstructed labour may heal with continuous bladder drainage: catheterise for at least 14 days (often 2–4 weeks).
+Early small fistulae (< 2 cm) can close spontaneously with prolonged catheterisation. Surgical repair is delayed about 3 months, once the tissue is healthy, if it doesn't heal.
+Why the Other Options are Incorrect
+Cautery is not the treatment for a fresh obstetric fistula.
+Waiting 3 months without catheter drainage misses the chance of spontaneous healing.
+Immediate repair in fresh, infected, necrotic tissue is likely to fail.
+Educational Objective
+•
+Fresh small VVF: catheter drainage 2–4 weeks
+•
+Failed healing: repair after about 3 months
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 69
+A 3-month-old infant has recurrent infections, feeding difficulties, dysmorphic face, cleft palate, and an absent thymic shadow on chest X-ray. What is the single most likely diagnosis?
+
+Choices:
+A. Down's syndrome
+B. Fragile X syndrome
+C. DiGeorge syndrome [CORRECT ANSWER]
+D. Marfan's syndrome
+
+Explanation:
+Clinical Analysis
+Recurrent infections, facial dysmorphism, cleft palate, feeding problems and an absent thymic shadow are DiGeorge syndrome (22q11.2 deletion).
+The 3rd/4th pharyngeal pouches fail to develop: thymic aplasia (T-cell deficiency), hypocalcaemia (absent parathyroids), conotruncal heart defects and cleft palate.
+Why the Other Options are Incorrect
+Down syndrome doesn't cause an absent thymus with immunodeficiency.
+Fragile X has intellectual disability, long face and macro-orchidism.
+Marfan syndrome is a connective tissue disorder.
+Educational Objective
+•
+CATCH-22: Cardiac, Abnormal face, Thymic aplasia, Cleft palate, Hypocalcaemia
+•
+Check calcium and T cells
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 70
+A 20-year-old woman on minocycline, isotretinoin (Accutane), valproic acid, and combined OCP is worried about teratogenic effects. Which substance has the lowest teratogenic potential?
+
+Choices:
+A. Alcohol
+B. Isotretinoin (Accutane)
+C. Tetracyclines
+D. Progesterone [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+Of these, progesterone has the lowest teratogenic potential; it is used to support early pregnancy.
+Isotretinoin (craniofacial, CNS, cardiac defects), tetracyclines (teeth and bone) and alcohol (fetal alcohol syndrome) are known teratogens.
+Why the Other Options are Incorrect
+Alcohol causes fetal alcohol syndrome.
+Isotretinoin is a potent teratogen.
+Tetracyclines stain teeth and affect bone growth.
+Educational Objective
+•
+Strong teratogens: isotretinoin, valproate, warfarin, ACEi, alcohol
+•
+Progesterone is not a significant teratogen
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 71
+An infant is born to an HBsAg-positive mother. What is the most appropriate action?
+
+Choices:
+A. Screen the infant for HBsAg
+B. Isolate the infant with enteric precautions
+C. Screen the mother for HBeAg
+D. Administer HBIG and hepatitis B vaccine to the infant [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+Babies of HBsAg-positive mothers get hepatitis B immunoglobulin and the first hepatitis B vaccine within 12 hours of birth.
+This combination prevents over 90% of perinatal transmission. Test the infant for HBsAg and anti-HBs at 9–12 months. Breastfeeding is allowed.
+Why the Other Options are Incorrect
+Screening at birth is unhelpful; give prophylaxis first.
+Isolation is not needed.
+Maternal HBeAg affects risk, but the infant gets HBIG + vaccine either way.
+Educational Objective
+•
+HBsAg-positive mother → HBIG + vaccine within 12 h
+•
+Test the infant at 9–12 months
+•
+Breastfeeding is fine
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 72
+An 18-year-old woman has a 2-day sore throat. Which constellation is most consistent with Group A Streptococcal pharyngitis?
+
+Choices:
+A. Fever, anorexia, dysphagia, and hoarseness
+B. Fever, runny nose, cough, myalgia, and poor appetite
+C. Fever, no cough, tonsillar exudates, and tender anterior cervical lymphadenopathy [CORRECT ANSWER]
+D. Fever, cough, pharyngeal erythema, and dysphagia
+
+Explanation:
+Clinical Analysis
+Fever, no cough, tonsillar exudate and tender anterior cervical nodes are the Centor criteria for group A strep pharyngitis.
+More criteria mean higher likelihood; confirm with a rapid antigen test or culture before antibiotics (penicillin/amoxicillin).
+Why the Other Options are Incorrect
+Hoarseness suggests a viral cause.
+Runny nose, cough and myalgia point to a viral infection.
+Cough argues against strep.
+Educational Objective
+•
+Centor: fever, exudate, tender anterior nodes, no cough (+ age)
+•
+Treat confirmed GAS with penicillin/amoxicillin
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 73
+A 17-year-old has open and closed comedones, papules, pustules, and nodules on face, chest, and back for one year. Skin culture is negative. What is the most typical feature of this condition?
+
+Choices:
+A. Cysts
+B. Papules
+C. Comedones [CORRECT ANSWER]
+D. Scars
+
+Explanation:
+Clinical Analysis
+The hallmark lesion of acne vulgaris is the comedone (open = blackhead, closed = whitehead).
+Acne starts with follicular keratinisation (comedones), then C. acnes inflammation (papules, pustules, nodules). Comedones are what define the disease.
+Why the Other Options are Incorrect
+Cysts appear only in severe nodulocystic acne.
+Papules are inflammatory lesions but are not specific.
+Scars are a complication, not a defining feature.
+Educational Objective
+•
+Acne hallmark: comedones
+•
+Mild: topical retinoid ± benzoyl peroxide
+•
+Severe nodular: isotretinoin
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 74
+A 23-year-old man has persistent headache, increased ring and shoe size over years, deep hollow voice, prognathic jaw, and bitemporal hemianopsia. What initial studies are indicated?
+
+Choices:
+A. Serum IGF-1 and prolactin levels [CORRECT ANSWER]
+B. Morning growth hormone levels
+C. Overnight dexamethasone-suppressed cortisol
+D. Lateral skull film for sella turcica size
+
+Explanation:
+Clinical Analysis
+Acromegaly (growing hands/feet, coarse features, prognathism) with bitemporal hemianopia: screen with serum IGF-1, and check prolactin because pituitary macroadenomas often raise it.
+IGF-1 is stable and the best screening test. Confirm with failure of GH suppression after an oral glucose load, then pituitary MRI.
+Why the Other Options are Incorrect
+Random GH is pulsatile and unreliable.
+Dexamethasone suppression tests for Cushing's syndrome.
+Skull films are outdated; MRI is the imaging of choice.
+Educational Objective
+•
+Acromegaly screen: IGF-1
+•
+Confirm: oral glucose GH suppression test
+•
+Image: pituitary MRI
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 75
+A 32-year-old woman develops fever, lower abdominal pain, and vaginal discharge 2 weeks after IUCD insertion. She has cervical motion tenderness and a right adnexal mass. Pregnancy test negative. What is the most likely complication?
+
+Choices:
+A. Pelvic inflammatory disease [CORRECT ANSWER]
+B. Ovarian torsion
+C. Ectopic pregnancy
+D. Uterine perforation
+
+Explanation:
+Clinical Analysis
+Fever, lower abdominal pain, discharge, cervical motion tenderness and an adnexal mass within weeks of IUD insertion is pelvic inflammatory disease (possibly a tubo-ovarian abscess).
+The PID risk with an IUD is highest in the first 3 weeks after insertion. A negative pregnancy test excludes ectopic. Treat with antibiotics (ceftriaxone + doxycycline + metronidazole); ultrasound for abscess.
+Why the Other Options are Incorrect
+Ovarian torsion gives sudden severe pain without discharge or fever early on.
+Ectopic pregnancy is excluded by the negative test.
+Perforation gives pain at insertion and a missing string, not this picture.
+Educational Objective
+•
+PID risk with IUD highest in first 20 days
+•
+CMT + adnexal tenderness = PID
+•
+Adnexal mass → rule out TOA
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 76
+A 10-year-old boy has bleeding. Labs: Platelets 50,000, PT 15s (control 11.5), aPTT 51s (control 36), TT 13.7s, Factor VIII 14% (normal 38–178%). What is the most likely cause?
+
+Choices:
+A. ITP
+B. Vitamin K deficiency
+C. DIC [CORRECT ANSWER]
+D. Haemophilia A
+
+Explanation:
+Clinical Analysis
+Low platelets with prolonged PT and aPTT and a low factor VIII point to consumptive coagulopathy: DIC.
+In DIC, all clotting factors (including factor VIII) and platelets are used up. In liver disease or vitamin K deficiency factor VIII is normal.
+Why the Other Options are Incorrect
+ITP affects platelets only; PT and aPTT are normal.
+Vitamin K deficiency spares factor VIII and platelets.
+Haemophilia A has normal platelets and normal PT.
+Educational Objective
+•
+DIC: low platelets, prolonged PT/aPTT, low fibrinogen, raised D-dimer, low factor VIII
+•
+Liver disease: factor VIII normal
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 77
+A term infant is born to an HIV-positive mother on antiretrovirals. Routine management of the healthy infant should include which of the following?
+
+Choices:
+A. NICU admission for cardiovascular monitoring
+B. HIV ELISA to determine congenital infection
+C. A course of zidovudine for the infant [CORRECT ANSWER]
+D. Chest radiographs for congenital PCP
+
+Explanation:
+Clinical Analysis
+HIV-exposed newborns get antiretroviral prophylaxis (zidovudine ± others, depending on risk) started within 6–12 hours of birth.
+Prophylaxis lowers transmission further. Diagnose the infant with HIV DNA/RNA PCR (antibody tests show maternal antibodies).
+Why the Other Options are Incorrect
+A healthy term infant doesn't need NICU.
+ELISA detects maternal antibodies for up to 18 months; use PCR.
+Congenital PCP isn't a thing; routine chest X-rays aren't indicated.
+Educational Objective
+•
+HIV-exposed newborn: ARV prophylaxis within 6–12 h
+•
+Diagnose by PCR, not antibody
+•
+Cotrimoxazole from 6 weeks
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 78
+A 25-year-old male has a maculopapular rash on abdomen, trunk, palms, and soles. He has inguinal, occipital, and cervical lymphadenopathy and hypertrophic flat anal lesions (condylomata lata). What is the most useful laboratory test?
+
+Choices:
+A. HPV serology
+B. Rapid Plasma Reagin (RPR) test [CORRECT ANSWER]
+C. NAAT for Chlamydia
+D. Blood cultures
+
+Explanation:
+Clinical Analysis
+Rash on palms and soles, generalised lymphadenopathy and condylomata lata are secondary syphilis; screen with RPR/VDRL and confirm with a treponemal test.
+Secondary syphilis occurs weeks after the chancre. Treat with benzathine penicillin G 2.4 million units IM once.
+Why the Other Options are Incorrect
+HPV causes condylomata acuminata, not condylomata lata.
+Chlamydia doesn't cause this rash.
+Blood cultures don't grow Treponema.
+Educational Objective
+•
+Secondary syphilis: palm/sole rash, condylomata lata, lymphadenopathy
+•
+RPR/VDRL then treponemal confirmation
+•
+Benzathine penicillin
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 79
+A healthy 18-month-old has sudden onset coughing in a separate room, which resolves. Subsequently he has increased drooling and refuses food orally. What is the most likely explanation?
+
+Choices:
+A. Severe gastro-oesophageal reflux
+B. Foreign body in the airway
+C. Croup
+D. Foreign body in the oesophagus [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+A choking episode followed by drooling and refusing food in a toddler suggests an oesophageal foreign body.
+Once the cough settles, the object has passed into the oesophagus, causing dysphagia and drooling. Confirm with X-ray and remove endoscopically.
+Why the Other Options are Incorrect
+GERD doesn't start suddenly with drooling after choking.
+An airway foreign body causes ongoing cough, wheeze or stridor.
+Croup gives a barking cough and stridor after a URI.
+Educational Objective
+•
+Drooling + refusing food after choking → oesophageal foreign body
+•
+Persistent cough/wheeze → airway foreign body
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 80
+A 25-year-old at 36 weeks with severe preeclampsia has BP 180/110, 3+ proteinuria, thrombocytopenia, elevated liver enzymes, and suddenly develops a tonic-clonic seizure (eclampsia). What is the most likely ocular complication?
+
+Choices:
+A. Papilloedema
+B. Retinal detachment [CORRECT ANSWER]
+C. Optic neuritis
+D. Subconjunctival haemorrhage
+
+Explanation:
+Clinical Analysis
+Eclampsia and severe preeclampsia can cause serous retinal detachment (and cortical blindness); it usually resolves after delivery.
+Vasospasm and choroidal ischaemia cause exudative retinal detachment. Visual symptoms are a severe feature of preeclampsia.
+Why the Other Options are Incorrect
+Papilloedema is less typical than serous detachment in eclampsia.
+Optic neuritis is a demyelinating condition unrelated to eclampsia.
+Subconjunctival haemorrhage is trivial and not the characteristic complication.
+Educational Objective
+•
+Eclampsia eye complications: serous retinal detachment, cortical blindness
+•
+Usually resolve after delivery
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 81
+A 25-year-old woman is sad, anxious, and crying for the past 2 weeks, 4 weeks after delivering a healthy baby girl. She loves her baby but feels overwhelmed and inadequate. No psychiatric history. No suicidal ideation. What is the most likely diagnosis?
+
+Choices:
+A. Postpartum blues
+B. Postpartum depression [CORRECT ANSWER]
+C. Postpartum psychosis
+D. Adjustment disorder
+
+Explanation:
+Clinical Analysis
+Low mood, anxiety and feelings of inadequacy lasting 2 weeks and starting weeks after delivery are postpartum depression.
+Postpartum blues begin 2–3 days after birth and settle by 2 weeks. Symptoms lasting ≥ 2 weeks or appearing later are depression. Screen with the Edinburgh scale; treat with psychotherapy ± SSRI (sertraline).
+Why the Other Options are Incorrect
+Blues start in the first days and resolve within 2 weeks.
+Psychosis involves delusions, hallucinations and confusion.
+Adjustment disorder isn't used when criteria for depression are met.
+Educational Objective
+•
+Blues: days 2–3, resolve by 2 weeks
+•
+Depression: ≥ 2 weeks, within 12 months
+•
+Psychosis: emergency
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 82
+A 38-year-old woman has repeated sore throats, Hgb 9.0, MCV 85 (normal), WBC 2000, Platelets 30,000. No medications. What is the best approach to diagnosis?
+
+Choices:
+A. Erythropoietin level
+B. Serum B12
+C. Bone marrow biopsy [CORRECT ANSWER]
+D. Liver spleen scan
+
+Explanation:
+Clinical Analysis
+Pancytopenia (anaemia, leukopenia, thrombocytopenia) with normal MCV and infections needs a bone marrow biopsy.
+Causes include aplastic anaemia, leukaemia, myelodysplasia and marrow infiltration; only marrow examination separates them.
+Why the Other Options are Incorrect
+Erythropoietin doesn't explain all three cell lines falling.
+B12 deficiency gives macrocytosis; the MCV is normal here.
+A liver–spleen scan is outdated and non-diagnostic.
+Educational Objective
+•
+Unexplained pancytopenia → bone marrow biopsy
+•
+Aplastic anaemia: hypocellular marrow
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 83
+An 8-year-old child has a loud S1 with fixed and widely split S2 at the upper left sternal border that does not change with respirations. What heart lesion explains these findings?
+
+Choices:
+A. Atrial septal defect (ASD) [CORRECT ANSWER]
+B. Ventricular septal defect (VSD)
+C. Isolated tricuspid regurgitation
+D. Tetralogy of Fallot
+
+Explanation:
+Clinical Analysis
+Fixed, widely split S2 that doesn't change with breathing is the hallmark of an atrial septal defect.
+Increased right-sided flow delays pulmonic valve closure, and equal pressures in both atria keep the split fixed. A pulmonary flow murmur is heard at the upper left sternal border.
+Why the Other Options are Incorrect
+VSD gives a holosystolic murmur at the left lower sternal border.
+Isolated TR gives a holosystolic murmur that increases with inspiration.
+Tetralogy gives cyanosis and a single S2.
+Educational Objective
+•
+Fixed split S2 = ASD
+•
+Secundum ASD is the commonest
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 84
+A 25-year-old Rh-negative woman at 25 weeks is in a rear-end collision. Fetal heart tracing reactive, no contractions. Light vaginal bleeding confirmed on speculum. What is the best test to determine fetal-to-maternal haemorrhage?
+
+Choices:
+A. Type and screen
+B. Apt test
+C. Kleihauer-Betke (K-B) test [CORRECT ANSWER]
+D. Complete blood count
+
+Explanation:
+Clinical Analysis
+The Kleihauer–Betke test measures fetal red cells in maternal blood to size fetomaternal haemorrhage and calculate the anti-D dose.
+Rh-negative women after trauma need anti-D immunoglobulin. A standard 300 µg dose covers 30 mL of fetal blood; KB shows whether more is needed.
+Why the Other Options are Incorrect
+Type and screen shows Rh status and antibodies, not the volume of haemorrhage.
+The Apt test tells fetal from maternal blood in a sample, not how much entered the maternal circulation.
+A CBC doesn't measure fetal cells.
+Educational Objective
+•
+Rh-negative + trauma/bleeding → KB test + anti-D
+•
+300 µg covers 30 mL fetal whole blood
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 85
+A 20-year-old woman at 10 weeks has severe nausea/vomiting for 6 weeks unresponsive to treatment. She lost 5 kg, is dehydrated (specific gravity 1.030), Na 130, K 3.0, Cl 90. What is the most likely diagnosis?
+
+Choices:
+A. Hyperemesis gravidarum [CORRECT ANSWER]
+B. Preeclampsia
+C. Gestational diabetes
+D. Acute fatty liver of pregnancy
+
+Explanation:
+Clinical Analysis
+Persistent severe vomiting in the first trimester with weight loss, dehydration, hypokalaemia and hypochloraemic alkalosis is hyperemesis gravidarum.
+Hyperemesis is linked to high hCG (multiple or molar pregnancy; check by ultrasound). Treat with IV fluids, electrolytes, thiamine and antiemetics.
+Why the Other Options are Incorrect
+Preeclampsia appears after 20 weeks.
+Gestational diabetes doesn't cause intractable vomiting.
+Acute fatty liver occurs in the third trimester.
+Educational Objective
+•
+Hyperemesis: > 5% weight loss, ketosis, electrolyte disturbance
+•
+Rule out molar/multiple pregnancy
+•
+Give thiamine before glucose
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 86
+A 65-year-old man with CKD and hypertension not compliant with dialysis presents with fatigue, dyspnoea, chest pain, BP 200/120, pericardial friction rub, creatinine 8 mg/dL, BUN 120 mg/dL. What is the most likely diagnosis?
+
+Choices:
+A. Constrictive pericarditis
+B. Pericardial effusion
+C. Uremic pericarditis [CORRECT ANSWER]
+D. Acute myocardial infarction
+
+Explanation:
+Clinical Analysis
+Chest pain, a pericardial friction rub and very high BUN in a patient missing dialysis: uraemic pericarditis.
+Uraemic pericarditis develops in untreated or under-dialysed patients (BUN usually > 60). Treat with intensive dialysis.
+Why the Other Options are Incorrect
+Constrictive pericarditis is chronic, with Kussmaul's sign and a pericardial knock, not an acute rub.
+Effusion can follow, but the rub with uraemia points to pericarditis.
+MI is possible in CKD, but the rub and uraemia make pericarditis more likely.
+Educational Objective
+•
+Uraemic pericarditis → urgent intensive dialysis
+•
+Usually no diffuse ST elevation (no epicardial inflammation)
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 87
+A 65-year-old diabetic man has blurred vision and difficulty seeing at night. VA 20/40, normal IOP. Funduscopy shows hard exudates, microaneurysms, and macular oedema in both eyes. What is the most likely diagnosis?
+
+Choices:
+A. Age-related macular degeneration
+B. Cataract
+C. Diabetic retinopathy [CORRECT ANSWER]
+D. Glaucoma
+
+Explanation:
+Clinical Analysis
+Hard exudates, microaneurysms and macular oedema in a diabetic are diabetic retinopathy with diabetic macular oedema.
+Microaneurysms are the earliest sign; macular oedema is the commonest cause of vision loss. Treat with glycaemic control, anti-VEGF injections and laser.
+Why the Other Options are Incorrect
+AMD shows drusen in the elderly, without diabetic microaneurysms.
+Cataract is lens opacity; the fundus findings point to retinopathy.
+Glaucoma has high IOP (usually) and optic disc cupping.
+Educational Objective
+•
+Diabetic retinopathy: microaneurysms, haemorrhages, hard exudates, neovascularisation
+•
+Annual dilated eye exams in diabetes
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 88
+A family of four has sudden onset abdominal cramps, nausea, and vomiting 4 hours after eating at a restaurant. No fever or diarrhoea. What is the most likely mechanism?
+
+Choices:
+A. Ingestion of preformed toxins [CORRECT ANSWER]
+B. Bacterial invasion of stomach and small intestine
+C. Proliferation of bacteria with subsequent toxin production
+D. Bacterial invasion of large intestine
+
+Explanation:
+Clinical Analysis
+Vomiting within 1–6 hours of a shared meal, without fever, is food poisoning from preformed toxins (S. aureus or B. cereus).
+The toxin is already in the food, so symptoms start quickly. It is self-limited and needs supportive care.
+Why the Other Options are Incorrect
+Invasion of the stomach and small intestine takes longer and causes fever.
+Growth with toxin production in the gut takes 8–16 hours or more.
+Invasion of the colon causes fever and bloody diarrhoea (Shigella, Campylobacter).
+Educational Objective
+•
+Onset 1–6 h with vomiting → preformed toxin (S. aureus, B. cereus)
+•
+Fried rice → B. cereus
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 89
+An 8-year-old girl with moderate persistent asthma on inhaled steroids and leukotriene inhibitor presents with white patches on her buccal mucosa. What do you recommend?
+
+Choices:
+A. HIV testing
+B. Tuberculosis skin testing
+C. Measurement of serum immunoglobulins
+D. Rinse mouth after use of inhaled medications [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+White buccal patches in a child on inhaled corticosteroids are oral candidiasis from the steroid; rinse the mouth after each dose and use a spacer.
+ICS cause local immunosuppression in the oropharynx. Rinsing and spitting reduces deposition. Nystatin treats established thrush.
+Why the Other Options are Incorrect
+HIV testing isn't indicated; an obvious local cause is present.
+TB skin testing is unrelated.
+Measuring immunoglobulins isn't needed for steroid-related thrush.
+Educational Objective
+•
+ICS side effects: oral thrush, dysphonia
+•
+Prevent: spacer + rinse and spit
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 90
+Regarding factors that impact the probability of success in TOLAC, which statement is correct?
+
+Choices:
+A. Probability of success is increased because she is Hispanic
+B. She is likely to succeed because she has never had a vaginal delivery
+C. Her weight does not impact her chance for successful TOLAC
+D. If she goes into spontaneous labour before 40 weeks, her chance for successful TOLAC will be increased [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+Spontaneous labour improves the chance of successful TOLAC; induction lowers it.
+Factors that raise success: previous vaginal delivery, spontaneous labour, a non-recurring indication for the first caesarean. Factors that lower it: obesity, Hispanic/Black race, no previous vaginal birth, induction, macrosomia.
+Why the Other Options are Incorrect
+Hispanic ethnicity is associated with lower success.
+No previous vaginal delivery lowers success.
+Obesity lowers the chance of successful TOLAC.
+Educational Objective
+•
+TOLAC success is increased by previous vaginal delivery and spontaneous labour
+•
+It is decreased by obesity, induction and macrosomia
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 91
+A 13-month-old girl presents with difficulty breathing, intercostal recessions, and bilateral widespread wheeze. Temp 37.9°C, RR 35. What is the single most likely diagnosis?
+
+Choices:
+A. Bacterial upper respiratory tract infection
+B. Pneumonia
+C. Bronchiolitis [CORRECT ANSWER]
+D. Respiratory distress syndrome
+
+Explanation:
+Clinical Analysis
+A wheezy infant under 2 with low-grade fever, tachypnoea and recessions is bronchiolitis (usually RSV).
+Bronchiolitis peaks at 3–6 months and affects children under 2. Care is supportive (oxygen if SpO2 < 90–92%, feeds, hydration). Bronchodilators and steroids are not recommended.
+Why the Other Options are Incorrect
+Bacterial URTI doesn't cause widespread wheeze.
+Pneumonia gives focal crackles and higher fever, not widespread wheeze.
+Respiratory distress syndrome occurs in preterm newborns.
+Educational Objective
+•
+Bronchiolitis: < 2 years, RSV, wheeze + crackles
+•
+Supportive care only
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 92
+A 65-year-old man with an anterior STEMI (V1–V4 elevation) has been treated with aspirin, nitroglycerin, morphine, oxygen, heparin, and beta-blocker. The nearest cath lab is 90 minutes away, and PCI cannot be done within 120 minutes of first medical contact. What is the most appropriate next step?
+
+Choices:
+A. Transfer to nearest cath lab
+B. Administer thrombolytic therapy [CORRECT ANSWER]
+C. Perform PCI
+D. Perform CABG
+
+Explanation:
+Clinical Analysis
+STEMI where PCI can't be done within 120 minutes of first medical contact: give fibrinolytic therapy (ideally within 30 minutes), then transfer.
+Primary PCI is preferred only if it can happen within 120 minutes. Otherwise fibrinolysis, followed by transfer for angiography (rescue PCI if it fails, routine angiography within 2–24 h if it works).
+Why the Other Options are Incorrect
+Transfer for PCI delays reperfusion beyond the 120-minute window.
+PCI isn't available here in time.
+CABG isn't the emergency reperfusion for STEMI.
+Educational Objective
+•
+Door-to-balloon ≤ 90 min (≤ 120 min if transferring)
+•
+Otherwise fibrinolysis within 30 min, then transfer
+
+
+--------------------------------------------------------------------------------
+
+QUESTION 93
+A 15-year-old girl has difficulty seeing distant objects (blackboard). VA 20/40. Refraction: −2.00 diopters in both eyes. What is the best corrective lens?
+
+Choices:
+A. Bifocal lens
+B. Convex lens
+C. Cylindrical lens
+D. Concave lens [CORRECT ANSWER]
+
+Explanation:
+Clinical Analysis
+Poor distance vision with −2.00 D refraction is myopia, corrected with concave (minus) lenses.
+Concave lenses diverge light so the image falls on the retina. Myopia often progresses in adolescence.
+Why the Other Options are Incorrect
+Bifocals are for presbyopia.
+Convex lenses correct hyperopia.
+Cylindrical lenses correct astigmatism.
+Educational Objective
+•
+Myopia (−) → concave
+•
+Hyperopia (+) → convex
+•
+Astigmatism → cylindrical
+
+
+--------------------------------------------------------------------------------
+
