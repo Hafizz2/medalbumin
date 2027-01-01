@@ -30,7 +30,7 @@ class Quiz extends Component
         $this->sessionId = $session;
         $payload = $this->payload();
         if ($payload['session']['status'] !== 'in_progress') {
-            $this->result = ApiBridge::call(QuizController::class, 'result', args: ['session' => $session]);
+            $this->result = ApiBridge::call(QuizController::class, 'result', args: ['session' => $session])['result'] ?? null;
         } else {
             // Continue at the first question not answered yet.
             $first = collect($payload['questions'])->search(fn ($q) => ! $q['answered']);
@@ -57,7 +57,7 @@ class Quiz extends Component
         if (! $res['ok']) {
             $this->error = $res['message'];
             if (str_contains((string) $res['message'], 'Time is up')) {
-                $this->result = ApiBridge::call(QuizController::class, 'result', args: ['session' => $this->sessionId]);
+                $this->result = ApiBridge::call(QuizController::class, 'result', args: ['session' => $this->sessionId])['result'] ?? null;
             }
 
             return null;

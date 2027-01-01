@@ -116,7 +116,7 @@ class QuizService
     {
         $subs = \App\Models\Subcategory::query()->whereIn('id', $p['subcategory_ids'] ?? [])->get()->pluck('name');
         $depts = \App\Models\Department::query()->whereIn('id', $p['department_ids'] ?? [])->get()->map(fn ($d) => $d->short_name ?: $d->name);
-        $names = $depts->merge($subs)->filter()->values();
+        $names = $depts->toBase()->merge($subs)->filter()->values();
 
         return match (true) {
             $names->isEmpty() => 'Mixed practice',
