@@ -14,9 +14,11 @@ import { useModeChoice } from '../../components/quiz/ModeSheet';
 import { useQuizLauncher } from '../../hooks/useQuizLauncher';
 import { fmtAgo } from '../../lib/format';
 import { fonts, useTheme } from '../../theme';
+import { useProtectedContent } from '../../hooks/useProtectedContent';
 
 /** 14 · Official note + my notes */
 export default function NoteDetail() {
+  useProtectedContent('note');
   const { id } = useLocalSearchParams<{ id: string }>();
   const noteId = Number(id);
   const { t } = useTranslation();

@@ -1,4 +1,4 @@
-<div class="flex flex-col gap-5">
+<div class="protect flex flex-col gap-5">
     <div class="flex items-center justify-between gap-3">
         @if ($review)
             <button type="button" class="text-sm text-teal" wire:click="backToResult">← Result</button>

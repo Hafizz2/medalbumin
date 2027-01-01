@@ -14,9 +14,11 @@ import { useQuizLauncher } from '../../hooks/useQuizLauncher';
 import { useAuth } from '../../store/auth';
 import { fmtDuration } from '../../lib/format';
 import { fonts, useTheme } from '../../theme';
+import { useProtectedContent } from '../../hooks/useProtectedContent';
 
 /** 06 · Mock exam result */
 export default function Result() {
+  useProtectedContent('result');
   const { id } = useLocalSearchParams<{ id: string }>();
   const sessionId = Number(id);
   const { t } = useTranslation();

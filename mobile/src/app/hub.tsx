@@ -1,6 +1,6 @@
 import { useQueryClient } from '@tanstack/react-query';
 import { useRouter } from 'expo-router';
-import type { ReactNode } from 'react';
+import { Image } from 'expo-image';
 import { Pressable, View } from 'react-native';
 import { useTranslation } from 'react-i18next';
 import { api } from '../api/client';
@@ -8,14 +8,13 @@ import { qk } from '../api/hooks';
 import type { Audience, User } from '../api/types';
 import { Brand } from '../components/Brand';
 import { Icon } from '../components/Icon';
-import { DoctorArt, HighSchoolArt, MedStudentArt } from '../components/Illustrations';
 import { Screen } from '../components/Screen';
 import { Text } from '../components/Text';
 import { useAuth } from '../store/auth';
 import { useSettings } from '../store/settings';
 import { fonts, useTheme } from '../theme';
 
-type Category = { key: Audience; title: string; sub: string; bg: string; ink: string; soft: string; art: ReactNode };
+type Category = { key: Audience; title: string; sub: string; bg: string; ink: string; soft: string; art: number };
 
 /**
  * Main category selection — shown right after sign-in, and whenever the student taps
@@ -38,7 +37,7 @@ export default function Hub() {
       bg: '#062A5E',
       ink: '#F3F6FA',
       soft: '#A9BBD8',
-      art: <DoctorArt width={132} />,
+      art: require('../../assets/images/hub-resident.jpg'),
     },
     {
       key: 'medical',
@@ -47,16 +46,16 @@ export default function Hub() {
       bg: '#017F8E',
       ink: '#FFFFFF',
       soft: '#C8ECEF',
-      art: <MedStudentArt width={132} />,
+      art: require('../../assets/images/hub-medical.jpg'),
     },
     {
       key: 'highschool',
       title: t('hub.highschool', 'High school students'),
       sub: t('hub.highschool_sub', 'Grade 9–12 notes and exam questions, by subject.'),
-      bg: '#FFF3D6',
+      bg: '#FFF0C3',
       ink: '#062A5E',
       soft: '#7A5A12',
-      art: <HighSchoolArt width={132} />,
+      art: require('../../assets/images/hub-highschool.jpg'),
     },
   ];
 
@@ -112,7 +111,7 @@ export default function Hub() {
             style={({ pressed }) => ({
               backgroundColor: cat.bg,
               borderRadius: 26,
-              minHeight: 150,
+              minHeight: 168,
               flexDirection: 'row',
               alignItems: 'center',
               overflow: 'hidden',
@@ -126,7 +125,15 @@ export default function Hub() {
               elevation: 4,
             })}
           >
-            <View style={{ flex: 1, paddingVertical: 18, paddingLeft: 18, paddingRight: 4, gap: 6 }}>
+            {/* The art is flattened onto the card colour, so cropping its plain left side doesn't show. */}
+            <Image
+              source={cat.art}
+              contentFit="cover"
+              contentPosition={{ right: 0, bottom: 0 }}
+              style={{ position: 'absolute', top: 0, right: 0, bottom: 0, width: '46%' }}
+              accessible={false}
+            />
+            <View style={{ flex: 1, paddingVertical: 18, paddingLeft: 18, paddingRight: 4, gap: 6, marginRight: '44%' }}>
               <Text style={{ fontFamily: fonts.display, fontSize: 20, lineHeight: 24, letterSpacing: -0.4 }} color={cat.ink}>
                 {cat.title}
               </Text>
@@ -140,7 +147,6 @@ export default function Hub() {
                 <Icon name="arrowRight" size={16} color={cat.ink} strokeWidth={2.2} />
               </View>
             </View>
-            <View style={{ alignSelf: 'flex-end', marginRight: -6 }}>{cat.art}</View>
           </Pressable>
         );
       })}

@@ -18,7 +18,7 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
   name: 'MedAlbumin',
   slug: 'mednexus',
   scheme: 'medalbumin',
-  version: '1.0.1',
+  version: '1.1.0',
   orientation: 'portrait',
   icon: './assets/icon.png',
   userInterfaceStyle: 'automatic',
@@ -51,7 +51,9 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
     },
     // Only what the app needs; Play Console's data-safety form follows from this list.
     permissions: ['android.permission.INTERNET', 'android.permission.ACCESS_NETWORK_STATE', 'android.permission.POST_NOTIFICATIONS', 'android.permission.VIBRATE'],
-    blockedPermissions: ['android.permission.RECORD_AUDIO', 'android.permission.READ_EXTERNAL_STORAGE', 'android.permission.WRITE_EXTERNAL_STORAGE'],
+    // expo-screen-capture lists READ_MEDIA_IMAGES and DETECT_SCREEN_CAPTURE for its screenshot listener; we only
+    // block capture (FLAG_SECURE), which needs no permission.
+    blockedPermissions: ['android.permission.RECORD_AUDIO', 'android.permission.READ_EXTERNAL_STORAGE', 'android.permission.WRITE_EXTERNAL_STORAGE', 'android.permission.READ_MEDIA_IMAGES', 'android.permission.DETECT_SCREEN_CAPTURE'],
   },
   plugins: [
     // Smaller Android download: R8 strips unused code and unused resources from release builds.

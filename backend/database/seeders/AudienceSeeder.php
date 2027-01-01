@@ -27,6 +27,10 @@ class AudienceSeeder extends Seeder
         ['ENT', 'ENT', 'ear', '#DDF3F5', '#015A66', ['Otology', 'Rhinology', 'Laryngology', 'Head & neck']],
         ['Ophthalmology', 'Ophtho', 'eye', '#E6EBF2', '#475569', ['Anterior segment', 'Retina', 'Glaucoma', 'Pediatric ophthalmology']],
         ['Radiology', 'Radiology', 'xray', '#E6EBF2', '#062A5E', ['Chest imaging', 'Abdominal imaging', 'Neuroradiology', 'Musculoskeletal imaging', 'Ultrasound']],
+        // Added 2027-01 with the department question files (database/content/exams/departments).
+        ['Dermatology', 'Derm', 'leaf', '#FFE8D6', '#B4441A', ['Infectious skin', 'Inflammatory skin', 'Skin tumors', 'STIs']],
+        ['Medical Ethics', 'Ethics', 'book', '#E4ECFB', '#2550A8', ['Confidentiality', 'End-of-life care', 'Patient autonomy & consent', 'Professionalism', 'Research ethics']],
+        ['NGAT', 'NGAT', 'calc', '#DDF3F5', '#017F8E', ['Analytical reasoning', 'Quantitative reasoning', 'Verbal reasoning']],
     ];
 
     /** Subjects taught in every grade, Grade 9–12. [name, icon, tile, ink] */

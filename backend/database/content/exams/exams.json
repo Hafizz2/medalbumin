@@ -1,7 +1,696 @@
 {
-    "_help": "Past exam files to load into the question bank. Add a line per file and run `php artisan medalbumin:import-exams` (deploy.sh runs it). Already-imported questions are skipped, so it is safe to run again. category: exit | qualification | block. audience: medical | resident | highschool. free: how many questions of the paper are free.",
+    "_help": "Question files to load into the question bank; `php artisan medalbumin:import-exams` (server-update.sh runs it). Already-imported questions are skipped, so it is safe to run again. papers: one past paper per file (category: exit | qualification | block; audience: medical | resident | highschool; free: how many are free; order: file | number). departments: files for one department (+ subcategory, created when missing) with no paper; paper_place = [medical department slug, subcategory] files the same question in the past papers by topic. Department slugs: see AudienceSeeder. Add --dry-run to check a change first.",
     "papers": [
-        { "file": "2019-part-1.txt", "category": "exit", "name": "Exit Exam", "year": 2019, "description": "Part 1", "audience": "medical", "free": 10 },
-        { "file": "2023-part-1.docx", "category": "exit", "name": "Exit Exam", "year": 2023, "description": "Part 1", "audience": "medical", "free": 10 }
+        {
+            "file": "2018-part-1.docx",
+            "category": "exit",
+            "name": "Exit Exam",
+            "year": 2018,
+            "description": "Part 1",
+            "audience": "medical",
+            "free": 10
+        },
+        {
+            "file": "2018-part-2.docx",
+            "category": "exit",
+            "name": "Exit Exam",
+            "year": 2018,
+            "description": "Part 2",
+            "audience": "medical",
+            "free": 10
+        },
+        {
+            "file": "ermp-2018-part-2.docx",
+            "category": "qualification",
+            "name": "ERMP",
+            "year": 2018,
+            "description": "Part 2",
+            "audience": "medical",
+            "free": 10,
+            "order": "number"
+        },
+        {
+            "file": "2019-part-1.txt",
+            "category": "exit",
+            "name": "Exit Exam",
+            "year": 2019,
+            "description": "Part 1",
+            "audience": "medical",
+            "free": 10
+        },
+        {
+            "file": "2019-part-2.txt",
+            "category": "exit",
+            "name": "Exit Exam",
+            "year": 2019,
+            "description": "Part 2",
+            "audience": "medical",
+            "free": 10
+        },
+        {
+            "file": "2020-part-1.txt",
+            "category": "exit",
+            "name": "Exit Exam",
+            "year": 2020,
+            "description": "Part 1",
+            "audience": "medical",
+            "free": 10
+        },
+        {
+            "file": "2020-part-2.txt",
+            "category": "exit",
+            "name": "Exit Exam",
+            "year": 2020,
+            "description": "Part 2",
+            "audience": "medical",
+            "free": 10
+        },
+        {
+            "file": "2021-part-1.txt",
+            "category": "exit",
+            "name": "Exit Exam",
+            "year": 2021,
+            "description": "Part 1",
+            "audience": "medical",
+            "free": 10
+        },
+        {
+            "file": "2021-part-2.txt",
+            "category": "exit",
+            "name": "Exit Exam",
+            "year": 2021,
+            "description": "Part 2",
+            "audience": "medical",
+            "free": 10
+        },
+        {
+            "file": "2022-part-1.docx",
+            "category": "exit",
+            "name": "Exit Exam",
+            "year": 2022,
+            "description": "Part 1",
+            "audience": "medical",
+            "free": 10,
+            "order": "number"
+        },
+        {
+            "file": "2022-part-2.txt",
+            "category": "exit",
+            "name": "Exit Exam",
+            "year": 2022,
+            "description": "Part 2",
+            "audience": "medical",
+            "free": 10
+        },
+        {
+            "file": "2023-part-1.docx",
+            "category": "exit",
+            "name": "Exit Exam",
+            "year": 2023,
+            "description": "Part 1",
+            "audience": "medical",
+            "free": 10
+        },
+        {
+            "file": "2023-part-2.docx",
+            "category": "exit",
+            "name": "Exit Exam",
+            "year": 2023,
+            "description": "Part 2",
+            "audience": "medical",
+            "free": 10
+        }
+    ],
+    "departments": [
+        {
+            "file": "departments/internal-medicine/cardiovascular.docx",
+            "audience": "resident",
+            "department": "resident-internal-medicine",
+            "subcategory": "Cardiology",
+            "paper_place": [
+                "internal-medicine",
+                "Cardiology"
+            ]
+        },
+        {
+            "file": "departments/internal-medicine/endocrinology.docx",
+            "audience": "resident",
+            "department": "resident-internal-medicine",
+            "subcategory": "Endocrinology",
+            "paper_place": [
+                "internal-medicine",
+                "Endocrinology"
+            ]
+        },
+        {
+            "file": "departments/internal-medicine/gastroenterology.docx",
+            "audience": "resident",
+            "department": "resident-internal-medicine",
+            "subcategory": "Gastroenterology",
+            "paper_place": [
+                "internal-medicine",
+                "Gastroenterology & Hepatology"
+            ]
+        },
+        {
+            "file": "departments/internal-medicine/hematology-and-oncology.docx",
+            "audience": "resident",
+            "department": "resident-internal-medicine",
+            "subcategory": "Hematology & oncology",
+            "paper_place": [
+                "internal-medicine",
+                "Hematology & Oncology"
+            ]
+        },
+        {
+            "file": "departments/internal-medicine/infectious-diseases.docx",
+            "audience": "resident",
+            "department": "resident-internal-medicine",
+            "subcategory": "Infectious diseases",
+            "paper_place": [
+                "internal-medicine",
+                "Infectious Diseases"
+            ]
+        },
+        {
+            "file": "departments/internal-medicine/nephrology.docx",
+            "audience": "resident",
+            "department": "resident-internal-medicine",
+            "subcategory": "Nephrology",
+            "paper_place": [
+                "internal-medicine",
+                "Nephrology"
+            ]
+        },
+        {
+            "file": "departments/internal-medicine/neurology.docx",
+            "audience": "resident",
+            "department": "resident-neurology",
+            "subcategory": null,
+            "paper_place": [
+                "internal-medicine",
+                "Neurology"
+            ]
+        },
+        {
+            "file": "departments/internal-medicine/respiratory.docx",
+            "audience": "resident",
+            "department": "resident-internal-medicine",
+            "subcategory": "Pulmonology",
+            "paper_place": [
+                "internal-medicine",
+                "Pulmonology"
+            ]
+        },
+        {
+            "file": "departments/internal-medicine/rheumatology.docx",
+            "audience": "resident",
+            "department": "resident-internal-medicine",
+            "subcategory": "Rheumatology",
+            "paper_place": [
+                "internal-medicine",
+                "Rheumatology"
+            ]
+        },
+        {
+            "file": "departments/surgery/general-surgery.docx",
+            "audience": "resident",
+            "department": "resident-surgery",
+            "subcategory": "General surgery",
+            "paper_place": [
+                "surgery",
+                "General surgery"
+            ]
+        },
+        {
+            "file": "departments/surgery/trauma.docx",
+            "audience": "resident",
+            "department": "resident-surgery",
+            "subcategory": "Trauma",
+            "paper_place": [
+                "surgery",
+                "Trauma"
+            ]
+        },
+        {
+            "file": "departments/surgery/urology.docx",
+            "audience": "resident",
+            "department": "resident-surgery",
+            "subcategory": "Urology",
+            "paper_place": [
+                "surgery",
+                "Urology"
+            ]
+        },
+        {
+            "file": "departments/surgery/orthopedics.docx",
+            "audience": "resident",
+            "department": "resident-surgery",
+            "subcategory": "Orthopedics",
+            "paper_place": [
+                "surgery",
+                "Orthopedics"
+            ]
+        },
+        {
+            "file": "departments/surgery/neurosurgery.docx",
+            "audience": "resident",
+            "department": "resident-surgery",
+            "subcategory": "Neurosurgery",
+            "paper_place": [
+                "surgery",
+                "Neurosurgery"
+            ]
+        },
+        {
+            "file": "departments/surgery/anesthesia.docx",
+            "audience": "resident",
+            "department": "resident-surgery",
+            "subcategory": "Anesthesia",
+            "paper_place": [
+                "surgery",
+                "Anesthesia"
+            ]
+        },
+        {
+            "file": "departments/pediatrics/neonatology.docx",
+            "audience": "resident",
+            "department": "resident-pediatrics",
+            "subcategory": "Neonatology",
+            "paper_place": [
+                "pediatrics-child-health",
+                "Neonatology"
+            ]
+        },
+        {
+            "file": "departments/pediatrics/pediatric-infectious.docx",
+            "audience": "resident",
+            "department": "resident-pediatrics",
+            "subcategory": "Pediatric infectious diseases",
+            "paper_place": [
+                "pediatrics-child-health",
+                "Pediatric infections"
+            ]
+        },
+        {
+            "file": "departments/pediatrics/growth-and-nutrition.docx",
+            "audience": "resident",
+            "department": "resident-pediatrics",
+            "subcategory": "Growth & nutrition",
+            "paper_place": [
+                "pediatrics-child-health",
+                "Nutrition"
+            ]
+        },
+        {
+            "file": "departments/pediatrics/pediatric-emergency.docx",
+            "audience": "resident",
+            "department": "resident-pediatrics",
+            "subcategory": "Pediatric emergencies",
+            "paper_place": [
+                "pediatrics-child-health",
+                null
+            ]
+        },
+        {
+            "file": "departments/pediatrics/pediatric-cardiology.docx",
+            "audience": "resident",
+            "department": "resident-pediatrics",
+            "subcategory": "Pediatric cardiology",
+            "paper_place": [
+                "pediatrics-child-health",
+                null
+            ]
+        },
+        {
+            "file": "departments/pediatrics/pediatric-gi.docx",
+            "audience": "resident",
+            "department": "resident-pediatrics",
+            "subcategory": "Pediatric GI",
+            "paper_place": [
+                "pediatrics-child-health",
+                null
+            ]
+        },
+        {
+            "file": "departments/pediatrics/pediatric-respiratory.docx",
+            "audience": "resident",
+            "department": "resident-pediatrics",
+            "subcategory": "Pediatric respiratory",
+            "paper_place": [
+                "pediatrics-child-health",
+                null
+            ]
+        },
+        {
+            "file": "departments/ob-gyn/obstetrics.docx",
+            "audience": "resident",
+            "department": "resident-obstetrics-and-gynecology",
+            "subcategory": "Obstetrics",
+            "paper_place": [
+                "obstetrics-gynecology",
+                "Obstetrics"
+            ]
+        },
+        {
+            "file": "departments/ob-gyn/labor-and-delivery.docx",
+            "audience": "resident",
+            "department": "resident-obstetrics-and-gynecology",
+            "subcategory": "Labor & delivery",
+            "paper_place": [
+                "obstetrics-gynecology",
+                "Obstetrics"
+            ]
+        },
+        {
+            "file": "departments/ob-gyn/high-risk-pregnancy.docx",
+            "audience": "resident",
+            "department": "resident-obstetrics-and-gynecology",
+            "subcategory": "High-risk pregnancy",
+            "paper_place": [
+                "obstetrics-gynecology",
+                "Obstetrics"
+            ]
+        },
+        {
+            "file": "departments/ob-gyn/postpartum.docx",
+            "audience": "resident",
+            "department": "resident-obstetrics-and-gynecology",
+            "subcategory": "Postpartum",
+            "paper_place": [
+                "obstetrics-gynecology",
+                "Obstetrics"
+            ]
+        },
+        {
+            "file": "departments/ob-gyn/gynecology.docx",
+            "audience": "resident",
+            "department": "resident-obstetrics-and-gynecology",
+            "subcategory": "Gynecology",
+            "paper_place": [
+                "obstetrics-gynecology",
+                "Gynecology"
+            ]
+        },
+        {
+            "file": "departments/ob-gyn/gynecologic-oncology.docx",
+            "audience": "resident",
+            "department": "resident-obstetrics-and-gynecology",
+            "subcategory": "Gynecologic oncology",
+            "paper_place": [
+                "obstetrics-gynecology",
+                "Gynecology"
+            ]
+        },
+        {
+            "file": "departments/ob-gyn/family-planning.docx",
+            "audience": "resident",
+            "department": "resident-obstetrics-and-gynecology",
+            "subcategory": "Reproductive health",
+            "paper_place": [
+                "obstetrics-gynecology",
+                "Gynecology"
+            ]
+        },
+        {
+            "file": "departments/ent/otology.docx",
+            "audience": "resident",
+            "department": "resident-ent",
+            "subcategory": "Otology",
+            "paper_place": [
+                "minor-clinicals",
+                "ENT"
+            ]
+        },
+        {
+            "file": "departments/ent/rhinology.docx",
+            "audience": "resident",
+            "department": "resident-ent",
+            "subcategory": "Rhinology",
+            "paper_place": [
+                "minor-clinicals",
+                "ENT"
+            ]
+        },
+        {
+            "file": "departments/ent/laryngology.docx",
+            "audience": "resident",
+            "department": "resident-ent",
+            "subcategory": "Laryngology",
+            "paper_place": [
+                "minor-clinicals",
+                "ENT"
+            ]
+        },
+        {
+            "file": "departments/ent/head-and-neck.docx",
+            "audience": "resident",
+            "department": "resident-ent",
+            "subcategory": "Head & neck",
+            "paper_place": [
+                "minor-clinicals",
+                "ENT"
+            ]
+        },
+        {
+            "file": "departments/ophthalmology/anterior-segment.docx",
+            "audience": "resident",
+            "department": "resident-ophthalmology",
+            "subcategory": "Anterior segment",
+            "paper_place": [
+                "minor-clinicals",
+                "Ophthalmology"
+            ]
+        },
+        {
+            "file": "departments/ophthalmology/posterior-segment.docx",
+            "audience": "resident",
+            "department": "resident-ophthalmology",
+            "subcategory": "Retina",
+            "paper_place": [
+                "minor-clinicals",
+                "Ophthalmology"
+            ]
+        },
+        {
+            "file": "departments/ophthalmology/glaucoma.docx",
+            "audience": "resident",
+            "department": "resident-ophthalmology",
+            "subcategory": "Glaucoma",
+            "paper_place": [
+                "minor-clinicals",
+                "Ophthalmology"
+            ]
+        },
+        {
+            "file": "departments/ophthalmology/refractive-and-neuro-ophthalmology.docx",
+            "audience": "resident",
+            "department": "resident-ophthalmology",
+            "subcategory": "Refractive & neuro-ophthalmology",
+            "paper_place": [
+                "minor-clinicals",
+                "Ophthalmology"
+            ]
+        },
+        {
+            "file": "departments/psychiatry/mood-disorders.docx",
+            "audience": "resident",
+            "department": "resident-psychiatry",
+            "subcategory": "Mood disorders",
+            "paper_place": [
+                "minor-clinicals",
+                "Psychiatry"
+            ]
+        },
+        {
+            "file": "departments/psychiatry/psychotic-disorders.docx",
+            "audience": "resident",
+            "department": "resident-psychiatry",
+            "subcategory": "Psychotic disorders",
+            "paper_place": [
+                "minor-clinicals",
+                "Psychiatry"
+            ]
+        },
+        {
+            "file": "departments/psychiatry/anxiety-and-related.docx",
+            "audience": "resident",
+            "department": "resident-psychiatry",
+            "subcategory": "Anxiety disorders",
+            "paper_place": [
+                "minor-clinicals",
+                "Psychiatry"
+            ]
+        },
+        {
+            "file": "departments/psychiatry/substance-use.docx",
+            "audience": "resident",
+            "department": "resident-psychiatry",
+            "subcategory": "Substance use",
+            "paper_place": [
+                "minor-clinicals",
+                "Psychiatry"
+            ]
+        },
+        {
+            "file": "departments/psychiatry/child-psychiatry.docx",
+            "audience": "resident",
+            "department": "resident-psychiatry",
+            "subcategory": "Child psychiatry",
+            "paper_place": [
+                "minor-clinicals",
+                "Psychiatry"
+            ]
+        },
+        {
+            "file": "departments/dermatology/infectious-skin.docx",
+            "audience": "resident",
+            "department": "resident-dermatology",
+            "subcategory": "Infectious skin",
+            "paper_place": [
+                "minor-clinicals",
+                "Dermatology"
+            ]
+        },
+        {
+            "file": "departments/dermatology/inflammatory-skin.docx",
+            "audience": "resident",
+            "department": "resident-dermatology",
+            "subcategory": "Inflammatory skin",
+            "paper_place": [
+                "minor-clinicals",
+                "Dermatology"
+            ]
+        },
+        {
+            "file": "departments/dermatology/skin-tumors.docx",
+            "audience": "resident",
+            "department": "resident-dermatology",
+            "subcategory": "Skin tumors",
+            "paper_place": [
+                "minor-clinicals",
+                "Dermatology"
+            ]
+        },
+        {
+            "file": "departments/dermatology/stis.docx",
+            "audience": "resident",
+            "department": "resident-dermatology",
+            "subcategory": "STIs",
+            "paper_place": [
+                "minor-clinicals",
+                "Dermatology"
+            ]
+        },
+        {
+            "file": "departments/medical-ethics/confidentiality.docx",
+            "audience": "resident",
+            "department": "resident-medical-ethics",
+            "subcategory": "Confidentiality",
+            "paper_place": [
+                "public-health",
+                "Medical ethics"
+            ]
+        },
+        {
+            "file": "departments/medical-ethics/end-of-life-care.docx",
+            "audience": "resident",
+            "department": "resident-medical-ethics",
+            "subcategory": "End-of-life care",
+            "paper_place": [
+                "public-health",
+                "Medical ethics"
+            ]
+        },
+        {
+            "file": "departments/medical-ethics/patient-autonomy-and-consent.docx",
+            "audience": "resident",
+            "department": "resident-medical-ethics",
+            "subcategory": "Patient autonomy & consent",
+            "paper_place": [
+                "public-health",
+                "Medical ethics"
+            ]
+        },
+        {
+            "file": "departments/medical-ethics/professionalism.docx",
+            "audience": "resident",
+            "department": "resident-medical-ethics",
+            "subcategory": "Professionalism",
+            "paper_place": [
+                "public-health",
+                "Medical ethics"
+            ]
+        },
+        {
+            "file": "departments/medical-ethics/research-ethics.docx",
+            "audience": "resident",
+            "department": "resident-medical-ethics",
+            "subcategory": "Research ethics",
+            "paper_place": [
+                "public-health",
+                "Medical ethics"
+            ]
+        },
+        {
+            "file": "ngat/analytical-reasoning-set-1.docx",
+            "audience": "resident",
+            "department": "resident-ngat",
+            "subcategory": "Analytical reasoning"
+        },
+        {
+            "file": "ngat/analytical-reasoning-set-2.docx",
+            "audience": "resident",
+            "department": "resident-ngat",
+            "subcategory": "Analytical reasoning"
+        },
+        {
+            "file": "ngat/analytical-reasoning-set-3.docx",
+            "audience": "resident",
+            "department": "resident-ngat",
+            "subcategory": "Analytical reasoning"
+        },
+        {
+            "file": "ngat/analytical-reasoning-set-4.docx",
+            "audience": "resident",
+            "department": "resident-ngat",
+            "subcategory": "Analytical reasoning"
+        },
+        {
+            "file": "ngat/analytical-reasoning-set-5.docx",
+            "audience": "resident",
+            "department": "resident-ngat",
+            "subcategory": "Analytical reasoning"
+        },
+        {
+            "file": "ngat/analytical-reasoning-set-6.docx",
+            "audience": "resident",
+            "department": "resident-ngat",
+            "subcategory": "Analytical reasoning"
+        },
+        {
+            "file": "ngat/quantitative-reasoning-set-1.docx",
+            "audience": "resident",
+            "department": "resident-ngat",
+            "subcategory": "Quantitative reasoning"
+        },
+        {
+            "file": "ngat/quantitative-reasoning-set-2.docx",
+            "audience": "resident",
+            "department": "resident-ngat",
+            "subcategory": "Quantitative reasoning"
+        },
+        {
+            "file": "ngat/verbal-reasoning-set-1.docx",
+            "audience": "resident",
+            "department": "resident-ngat",
+            "subcategory": "Verbal reasoning"
+        },
+        {
+            "file": "ngat/verbal-reasoning-set-2.docx",
+            "audience": "resident",
+            "department": "resident-ngat",
+            "subcategory": "Verbal reasoning"
+        }
     ]
 }

@@ -154,6 +154,13 @@ fi
 
 # ---- 6. Content ------------------------------------------------------------------------------
 step "7/10 Past exam imports (database/content/exams/exams.json)"
+# The files themselves are not in git: deploy.sh uploads them to ~/question-files (or upload that
+# folder by hand in cPanel, keeping its departments/ and ngat/ subfolders).
+if [[ -d "$HOME/question-files" ]]; then
+  cp -R "$HOME/question-files/." "$BACKEND/database/content/exams/"
+else
+  warn "No ~/question-files folder: only questions already in the bank are available."
+fi
 # Questions already in the bank are skipped, so only new files add anything.
 artisan medalbumin:import-exams || warn "Some exam files did not import; see the messages above."
 # Question / note / flashcard library (database/content/library/*.json); only new items are added.

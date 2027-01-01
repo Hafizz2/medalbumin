@@ -34,6 +34,20 @@ class Department extends Component
         $this->askMode(['source' => 'builder', 'department_ids' => [$this->departmentId], 'pools' => ['all'], 'size' => 20, 'title' => $title], $title, max(1, min(20, $available)));
     }
 
+    /** The department page's two choices: study mode (20, answers as you go) or exam mode (50, timed). */
+    public function startMode(string $mode): void
+    {
+        $timed = $mode === 'timed';
+        $res = ApiBridge::attempt(\App\Http\Controllers\Api\V1\QuizController::class, 'start', [
+            'source' => 'builder', 'department_ids' => [$this->departmentId], 'pools' => ['all'],
+            'size' => $timed ? 50 : 20, 'mode' => $timed ? 'timed' : 'practice',
+            'title' => DepartmentModel::query()->findOrFail($this->departmentId)->name,
+        ], verb: 'POST');
+        $res['ok']
+            ? $this->redirectRoute('webapp.quiz', ['session' => $res['data']['session']['id']], navigate: true)
+            : $this->error = $res['message'];
+    }
+
     public function render()
     {
         $d = ApiBridge::call(StudyController::class, 'department', args: ['department' => DepartmentModel::query()->findOrFail($this->departmentId)]);

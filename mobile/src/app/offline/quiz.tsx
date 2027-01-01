@@ -11,6 +11,7 @@ import { Badge, Card, ProgressBar, Ring } from '../../components/ui';
 import { loadPack, OfflineQuestion, recordAttempt, useOffline } from '../../offline/store';
 import { useSettings } from '../../store/settings';
 import { fonts, useTheme } from '../../theme';
+import { useProtectedContent } from '../../hooks/useProtectedContent';
 
 /** Fisher–Yates shuffle. */
 function shuffle<T>(list: T[]): T[] {
@@ -24,6 +25,7 @@ function shuffle<T>(list: T[]): T[] {
 
 /** Practice from a downloaded pack. Works with no connection; answers sync later. */
 export default function OfflineQuiz() {
+  useProtectedContent('offline-quiz');
   const params = useLocalSearchParams<{ pack: string; sub?: string; size?: string; only?: string }>();
   const { t } = useTranslation();
   const { c } = useTheme();

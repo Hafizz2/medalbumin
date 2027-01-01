@@ -75,9 +75,17 @@ class AppServiceProvider extends ServiceProvider
             Limit::perMinute(5)->by('guest-min:'.$r->ip()),
             Limit::perHour(30)->by('guest-hour:'.$r->ip()),
         ]);
+        // Question endpoints. The hour and day caps sit far above real study pace (a student answers a
+        // few questions a minute) but stop scripts from copying the whole bank; hitting one alerts staff.
         RateLimiter::for('quiz', fn (Request $r) => $r->user()?->is_guest
             ? [Limit::perMinute(30)->by('quiz-guest:'.$r->user()->id), Limit::perMinute(60)->by('quiz-guest-ip:'.$r->ip())]
-            : Limit::perMinute(120)->by('quiz:'.($r->user()?->id ?: $r->ip())));
+            : [
+                Limit::perMinute(60)->by('quiz:'.($r->user()?->id ?: $r->ip())),
+                Limit::perHour(900)->by('quiz-hour:'.($r->user()?->id ?: $r->ip()))->response(fn () => $this->scrapeAlert($r, 'hour')),
+                Limit::perDay(3000)->by('quiz-day:'.($r->user()?->id ?: $r->ip()))->response(fn () => $this->scrapeAlert($r, 'day')),
+            ]);
+        // Offline packs carry whole departments with their answers.
+        RateLimiter::for('packs', fn (Request $r) => Limit::perDay(6)->by('packs:'.($r->user()?->id ?: $r->ip()))->response(fn () => $this->scrapeAlert($r, 'offline packs')));
         // Payment submissions and "send me a new link".
         RateLimiter::for('payments', fn (Request $r) => [
             Limit::perMinutes(10, 5)->by('pay:'.(session('pay_user_id') ?: $r->user()?->id ?: $r->ip())),
@@ -88,6 +96,24 @@ class AppServiceProvider extends ServiceProvider
             Limit::perHour(10)->by('pay-link-ip:'.$r->ip()),
         ]);
 
+        $this->bootScramble();
+    }
+
+    /** 429 for a question cap; staff hear about it once per account per day (Telegram error alerts). */
+    private function scrapeAlert(Request $r, string $cap): \Illuminate\Http\JsonResponse
+    {
+        $id = $r->user()?->id;
+        if (\Illuminate\Support\Facades\Cache::add('scrape-alert:'.($id ?: $r->ip()).':'.now()->toDateString(), true, now()->endOfDay())) {
+            \Illuminate\Support\Facades\Log::error('Possible question scraping: an account hit the '.$cap.' question limit', [
+                'user_id' => $id, 'ip' => $r->ip(), 'path' => $r->path(), 'agent' => mb_substr((string) $r->userAgent(), 0, 120),
+            ]);
+        }
+
+        return response()->json(['message' => 'You’ve practised a lot today. Take a break and continue later.'], 429);
+    }
+
+    private function bootScramble(): void
+    {
         Scramble::configure()
             ->routes(fn ($route) => str_starts_with($route->uri, 'api/v1'))
             ->withDocumentTransformers(function (OpenApi $openApi) {

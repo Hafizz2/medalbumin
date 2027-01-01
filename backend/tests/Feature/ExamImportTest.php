@@ -18,7 +18,26 @@ class ExamImportTest extends TestCase
     protected function setUp(): void
     {
         parent::setUp();
+        // The exam files are paid content and kept out of git; these tests run where they exist.
+        foreach (['2019-part-1.txt', '2023-part-1.docx'] as $file) {
+            if (! is_file(database_path('content/exams/'.$file))) {
+                $this->markTestSkipped('Exam files are not in this checkout (they are kept out of git).');
+            }
+        }
         $this->seedContent();
+    }
+
+    /** A manifest with just the two reference papers, so the test doesn't import the whole library. */
+    private function smallManifest(): string
+    {
+        $path = database_path('content/exams/test-manifest.json');
+        file_put_contents($path, json_encode(['papers' => [
+            ['file' => '2019-part-1.txt', 'category' => 'exit', 'name' => 'Exit Exam', 'year' => 2019, 'description' => 'Part 1', 'audience' => 'medical', 'free' => 10],
+            ['file' => '2023-part-1.docx', 'category' => 'exit', 'name' => 'Exit Exam', 'year' => 2023, 'description' => 'Part 1', 'audience' => 'medical', 'free' => 10],
+        ]]));
+        $this->beforeApplicationDestroyed(fn () => @unlink($path));
+
+        return $path;
     }
 
     public function test_both_export_layouts_parse_cleanly(): void
@@ -47,14 +66,15 @@ class ExamImportTest extends TestCase
 
     public function test_manifest_import_is_safe_to_run_twice(): void
     {
-        $this->artisan('medalbumin:import-exams')->assertSuccessful();
+        $manifest = $this->smallManifest();
+        $this->artisan('medalbumin:import-exams', ['--manifest' => $manifest])->assertSuccessful();
         $paper = Paper::query()->where(['name' => 'Exit Exam', 'year' => 2019])->sole();
         $this->assertSame(93, $paper->questions()->count());
         $this->assertSame(10, $paper->questions()->where('is_free', true)->count());
         $this->assertSame('published', $paper->questions()->first()->status);
         $total = Question::query()->count();
 
-        $this->artisan('medalbumin:import-exams')->assertSuccessful();
+        $this->artisan('medalbumin:import-exams', ['--manifest' => $manifest])->assertSuccessful();
         $this->assertSame($total, Question::query()->count());
     }
 

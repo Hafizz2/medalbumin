@@ -140,3 +140,8 @@
     .prose-note img { @apply max-w-full rounded-xl my-2; }
     .ProseMirror { @apply outline-none min-h-[220px]; }
 }
+
+/* Questions and notes (paid content): not selectable, not printable. See the layout script. */
+.protect { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+.protect input, .protect textarea, .protect [contenteditable] { -webkit-user-select: text; user-select: text; }
+@media print { .protect { display: none !important; } }

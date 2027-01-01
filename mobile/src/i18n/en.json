@@ -120,19 +120,15 @@
   },
   "department": {
     "accuracy": "accuracy",
-    "by_year": "By year",
+    "choose_mode": "How do you want to study?",
     "crumb": "Study › Department",
     "done": "done",
+    "exam_mode": "Exam mode",
+    "exam_mode_body": "{count} questions with a timer, like the real exam. Your score and the answers come at the end.",
     "notes": "Department notes",
-    "notes_count": "Notes · {count}",
-    "practise": "Practise {count}",
-    "practise_all": "Practise {count} questions",
     "questions": "questions",
-    "read_notes": "Notes",
-    "subcategories": "{count} subcategories",
-    "tap_to_open": "Tap to open",
-    "topic_hint": "Practise this topic",
-    "videos": "{count} videos"
+    "study_mode": "Study mode",
+    "study_mode_body": "{count} questions. See the right answer and the explanation after each one. No timer."
   },
   "devices": {
     "body_v1": "Your account works on 1 phone and 1 computer. Sign out a device you no longer use.",

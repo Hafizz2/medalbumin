@@ -90,7 +90,7 @@ class QuizTest extends TestCase
         $this->getJson('/api/v1/departments')->assertOk()->assertJsonStructure(['total_questions', 'data' => [['id', 'name', 'done_pct', 'topics_total']]]);
         // Each category from the hub sees only its own departments / subjects.
         $this->seed(\Database\Seeders\AudienceSeeder::class);
-        $this->getJson('/api/v1/departments?audience=resident')->assertOk()->assertJsonCount(10, 'data')->assertJsonPath('data.0.audience', 'resident');
+        $this->getJson('/api/v1/departments?audience=resident')->assertOk()->assertJsonCount(13, 'data')->assertJsonPath('data.0.audience', 'resident');
         $this->getJson('/api/v1/departments?audience=highschool&grade=11')->assertOk()->assertJsonCount(5, 'data')->assertJsonPath('data.0.grade', 11);
         $this->getJson('/api/v1/departments?audience=medical')->assertOk()->assertJsonPath('data.0.audience', 'medical');
         $this->getJson('/api/v1/departments?audience=nurses')->assertUnprocessable();

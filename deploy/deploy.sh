@@ -72,6 +72,17 @@ else
   step "Skipping local checks and push (--server-only)"
 fi
 
+step "    Uploading question files"
+# Question files are kept out of git (they are paid content). They go to ~/question-files on the
+# server, outside the checkout, and server-update.sh copies them in before importing.
+EXAMS_DIR="$BACKEND/database/content/exams"
+if compgen -G "$EXAMS_DIR/*.docx" >/dev/null || compgen -G "$EXAMS_DIR/*.txt" >/dev/null; then
+  tar -C "$EXAMS_DIR" --exclude=exams.json -cf - . | ssh "${SSH_OPTS[@]}" "$REMOTE" "mkdir -p \"\$HOME/question-files\" && tar -C \"\$HOME/question-files\" -xf -" \
+    || fail "Could not upload the question files."
+else
+  echo "    No question files in $EXAMS_DIR; the server keeps the ones it has."
+fi
+
 step "5/5 Updating the server ($REMOTE)"
 ssh "${SSH_OPTS[@]}" "$REMOTE" \
   "APP_DIR=\"\$HOME/$REMOTE_REPO\" WEB_DIR=\"\$HOME/$REMOTE_WEB\" BRANCH=$BRANCH bash \"\$HOME/$REMOTE_REPO/deploy/server-update.sh\" ${REMOTE_ARGS[*]:-}"

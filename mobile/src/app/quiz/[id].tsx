@@ -18,9 +18,11 @@ import { fmtDuration } from '../../lib/format';
 import { useAuth } from '../../store/auth';
 import { useSettings } from '../../store/settings';
 import { fonts, useTheme } from '../../theme';
+import { useProtectedContent } from '../../hooks/useProtectedContent';
 
 /** 05 · Question & explanation — practice, timed exam and review in one screen. */
 export default function Quiz() {
+  useProtectedContent('quiz');
   const { id } = useLocalSearchParams<{ id: string }>();
   const sessionId = Number(id);
   const { t } = useTranslation();

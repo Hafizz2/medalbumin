@@ -7,9 +7,11 @@ import { EmptyState, Header, Screen, Skeleton } from '../../components/Screen';
 import { Text } from '../../components/Text';
 import { Badge } from '../../components/ui';
 import { loadPack, OfflineNote } from '../../offline/store';
+import { useProtectedContent } from '../../hooks/useProtectedContent';
 
 /** An official note read from a downloaded pack. */
 export default function OfflineNoteScreen() {
+  useProtectedContent('offline-note');
   const { pack, note } = useLocalSearchParams<{ pack: string; note: string }>();
   const { t } = useTranslation();
   const [n, setN] = useState<OfflineNote | null | undefined>(undefined);

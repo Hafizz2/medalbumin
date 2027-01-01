@@ -1,4 +1,4 @@
-<div class="flex flex-col gap-5">
+<div class="protect flex flex-col gap-5">
     <a href="{{ route('webapp.notes') }}" wire:navigate class="text-sm text-teal no-underline">← Notes</a>
     @if ($note)
         <div>

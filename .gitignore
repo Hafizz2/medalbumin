@@ -2,3 +2,8 @@
 .DS_Store
 Thumbs.db
 *.log
+
+# Question files are paid content: kept out of git, uploaded to the server by deploy/deploy.sh.
+/Importing Questions/
+/backend/database/content/exams/*
+!/backend/database/content/exams/exams.json

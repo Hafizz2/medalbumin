@@ -1,5 +1,5 @@
 {{-- Flashcards: same decks and spaced-repetition reviews as the phone app. --}}
-<div class="flex flex-col gap-5 max-w-3xl">
+<div class="protect flex flex-col gap-5 max-w-3xl">
     @if (! $study)
         <div class="flex flex-wrap items-end justify-between gap-3">
             <div>

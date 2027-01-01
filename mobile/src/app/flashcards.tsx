@@ -11,9 +11,11 @@ import { EmptyState, ErrorState, Header, Screen, Skeleton } from '../components/
 import { Text } from '../components/Text';
 import { Badge } from '../components/ui';
 import { fonts, useTheme } from '../theme';
+import { useProtectedContent } from '../hooks/useProtectedContent';
 
 /** 08 · Flashcards — spaced repetition */
 export default function Flashcards() {
+  useProtectedContent('flashcards');
   const { deck } = useLocalSearchParams<{ deck?: string }>();
   const deckId = deck ? Number(deck) : undefined;
   const { t } = useTranslation();

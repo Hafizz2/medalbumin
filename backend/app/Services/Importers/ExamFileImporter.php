@@ -33,16 +33,31 @@ class ExamFileImporter
     public function __construct(private readonly ExamFileParser $parser) {}
 
     /**
-     * @param  array{status?:string, free?:int, department?:string|null}  $options
+     * Imports one file. With a paper, the questions become that paper (in file order, or by their
+     * number with order=number). Without one, they go to `department` (+ `subcategory`) of `audience`.
+     *
+     * Options: status, free (first N are free), department (slug), subcategory (name; created when
+     * missing), audience (no paper), order (file|number), hints (see hintKey(): where questions with
+     * the same stem are filed in the department files).
+     *
+     * Skips questions already in the bank: the same fingerprint anywhere, or, outside papers, the
+     * same stem and choices in any order within the audience (the department files repeat the
+     * papers with shuffled choices).
+     *
      * @return array{created:int, skipped:int, warnings:list<string>, departments:array<string,int>}
      */
-    public function import(string $path, Paper $paper, User|null $author, array $options = [], ?string $extension = null): array
+    public function import(string $path, ?Paper $paper, User|null $author, array $options = [], ?string $extension = null): array
     {
         $status = $options['status'] ?? 'published';
         $free = (int) ($options['free'] ?? 0);
+        $audience = $paper?->audience ?: ($options['audience'] ?? 'medical');
+        $hints = $options['hints'] ?? [];
         $parsed = $this->parser->parse($path, $extension);
+        if (($options['order'] ?? 'file') === 'number') {
+            usort($parsed['questions'], fn ($a, $b) => ($a['number'] ?? 0) <=> ($b['number'] ?? 0));
+        }
 
-        $depts = Department::query()->where('audience', $paper->audience ?: 'medical')->get()->keyBy('slug');
+        $depts = Department::query()->where('audience', $audience)->get()->keyBy('slug');
         if ($depts->isEmpty()) {
             throw new RuntimeException('No departments for this paper’s audience. Run the seeders first.');
         }
@@ -50,35 +65,51 @@ class ExamFileImporter
         if (($options['department'] ?? null) && ! $fixed) {
             throw new RuntimeException('Unknown department “'.$options['department'].'”.');
         }
+        if (! $paper && ! $fixed) {
+            throw new RuntimeException('A file without a paper needs a department.');
+        }
+        // Created on the first question that lands in it, so a file of repeats leaves no empty section.
+        $subName = $fixed ? ($options['subcategory'] ?? null) : null;
+        $fixedSub = null;
+        $loose = $paper ? null : $this->looseKeys($audience);
 
         $created = 0;
         $skipped = 0;
         $byDept = [];
-        $position = (int) $paper->questions()->max('paper_position');
+        $position = $paper ? (int) $paper->questions()->max('paper_position') : 0;
+        $made = 0;
 
-        DB::transaction(function () use ($parsed, $paper, $author, $status, $free, $depts, $fixed, &$created, &$skipped, &$byDept, &$position) {
+        DB::transaction(function () use ($parsed, $paper, $author, $status, $free, $depts, $fixed, $subName, &$fixedSub, $hints, $audience, &$loose, &$created, &$skipped, &$byDept, &$position, &$made) {
             foreach ($parsed['questions'] as $q) {
                 $hash = ExamFileParser::hash($q['stem'], $q['options']);
-                if (Question::query()->withTrashed()->where('import_hash', $hash)->exists()) {
+                // Outside papers the fingerprint is per audience: residents get their own copy of a question
+                // that is also in a medical-students paper.
+                $paper || $hash = hash('sha256', 'audience:'.$audience.'|'.$hash);
+                $looseKey = self::looseKey($q['stem'], $q['options']);
+                if (Question::query()->withTrashed()->where('import_hash', $hash)->exists() || ($loose !== null && isset($loose[$looseKey]))) {
                     $skipped++;
 
                     continue;
                 }
-                $dept = $fixed ?? $depts->get($this->guessDepartment($q['stem'], $q['explanation'])) ?? $depts->first();
+                if ($fixed && $subName !== null && $fixedSub === null) {
+                    $fixedSub = $this->subcategory($fixed, $subName);
+                }
+                [$dept, $sub] = $fixed ? [$fixed, $fixedSub] : $this->placeFor($q, $depts, $hints);
                 $byDept[$dept->slug] = ($byDept[$dept->slug] ?? 0) + 1;
 
                 $question = Question::query()->create([
                     'import_hash' => $hash,
                     'department_id' => $dept->id,
-                    'paper_id' => $paper->id,
-                    'paper_position' => ++$position,
-                    'exam_year' => $paper->year,
+                    'subcategory_id' => $sub?->id,
+                    'paper_id' => $paper?->id,
+                    'paper_position' => $paper ? ++$position : null,
+                    'exam_year' => $paper?->year,
                     'difficulty' => 'moderate',
                     'stem' => ['en' => $q['stem']],
                     'explanation' => $q['explanation'] !== '' ? ['en' => $q['explanation']] : null,
                     'correct_option' => $q['correct'],
                     'status' => $status,
-                    'is_free' => $position <= $free,
+                    'is_free' => ++$made <= $free,
                     'author_id' => $author?->id,
                     'updated_by' => $author?->id,
                     'published_at' => $status === 'published' ? now() : null,
@@ -86,11 +117,114 @@ class ExamFileImporter
                 foreach ($q['options'] as $key => $text) {
                     $question->options()->create(['key' => $key, 'text' => ['en' => $text]]);
                 }
+                $loose !== null && $loose[$looseKey] = true;
                 $created++;
             }
         });
 
         return ['created' => $created, 'skipped' => $skipped, 'warnings' => $parsed['warnings'], 'departments' => $byDept];
+    }
+
+    /**
+     * Where the department files put each stem: hintKey(stem) → [department slug, subcategory name|null].
+     * Entries map each department file to a department of another audience (e.g. the medical one).
+     *
+     * @param  list<array{path:string, department:string, subcategory?:string|null}>  $files
+     * @return array<string, array{0:string, 1:?string}>
+     */
+    public function hintsFrom(array $files): array
+    {
+        $hints = [];
+        foreach ($files as $f) {
+            foreach ($this->parser->parse($f['path'])['questions'] as $q) {
+                $hints[self::hintKey($q['stem'])] ??= [$f['department'], $f['subcategory'] ?? null];
+            }
+        }
+
+        return $hints;
+    }
+
+    /**
+     * Files questions of past papers again from the hints, when nobody has edited them since they
+     * were imported (their guessed department may be wrong). Returns how many moved.
+     */
+    public function reclassify(string $audience, array $hints): int
+    {
+        if (! $hints) {
+            return 0;
+        }
+        $depts = Department::query()->where('audience', $audience)->get()->keyBy('slug');
+        $moved = 0;
+        Question::query()->whereNotNull('paper_id')->whereNotNull('import_hash')->whereIn('department_id', $depts->pluck('id'))
+            ->whereColumn('updated_at', 'created_at')
+            ->chunkById(200, function ($questions) use ($depts, $hints, &$moved) {
+                foreach ($questions as $question) {
+                    $hint = $hints[self::hintKey($question->getTranslation('stem', 'en'))] ?? null;
+                    $dept = $hint ? $depts->get($hint[0]) : null;
+                    if (! $dept) {
+                        continue;
+                    }
+                    $sub = $hint[1] ? $this->subcategory($dept, $hint[1]) : null;
+                    if ($question->department_id !== $dept->id || $question->subcategory_id !== $sub?->id) {
+                        // Keep updated_at = created_at so a later run still sees it as unedited.
+                        Question::query()->whereKey($question->id)->update(['department_id' => $dept->id, 'subcategory_id' => $sub?->id]);
+                        $moved++;
+                    }
+                }
+            });
+
+        return $moved;
+    }
+
+    /** Same stem and choices, in any order. */
+    public static function looseKey(string $stem, array $options): string
+    {
+        $norm = fn (string $s) => preg_replace('/[^a-z0-9]+/', '', mb_strtolower($s));
+        $opts = array_map($norm, array_values($options));
+        sort($opts);
+
+        return hash('sha256', $norm($stem).'|'.implode('|', $opts));
+    }
+
+    /** A stem, whatever its spacing and punctuation. */
+    public static function hintKey(string $stem): string
+    {
+        return hash('sha256', preg_replace('/[^a-z0-9]+/', '', mb_strtolower($stem)));
+    }
+
+    /** @return array{0: Department, 1: ?\App\Models\Subcategory} */
+    private function placeFor(array $q, $depts, array $hints): array
+    {
+        $hint = $hints[self::hintKey($q['stem'])] ?? null;
+        if ($hint && ($dept = $depts->get($hint[0]))) {
+            return [$dept, $hint[1] ? $this->subcategory($dept, $hint[1]) : null];
+        }
+
+        return [$depts->get($this->guessDepartment($q['stem'], $q['explanation'])) ?? $depts->first(), null];
+    }
+
+    /** The department's subcategory with this name (any case), created when missing. */
+    private function subcategory(Department $dept, string $name): \App\Models\Subcategory
+    {
+        $existing = $dept->subcategories()->get()->first(fn ($s) => mb_strtolower($s->getTranslation('name', 'en')) === mb_strtolower($name));
+
+        return $existing ?? $dept->subcategories()->firstOrCreate(['slug' => Str::slug($name)], [
+            'name' => ['en' => $name], 'sort' => (int) $dept->subcategories()->max('sort') + 1,
+        ]);
+    }
+
+    /** looseKey → true for every question of the audience. @return array<string, bool> */
+    private function looseKeys(string $audience): array
+    {
+        $keys = [];
+        Question::query()->withTrashed()->whereIn('department_id', Department::query()->where('audience', $audience)->select('id'))
+            ->with('options')->chunkById(500, function ($questions) use (&$keys) {
+                foreach ($questions as $q) {
+                    $keys[self::looseKey($q->getTranslation('stem', 'en'), $q->options->mapWithKeys(fn ($o) => [$o->key => $o->getTranslation('text', 'en')])->all())] = true;
+                }
+            });
+
+        return $keys;
     }
 
     /** Best-guess department slug for a question. */

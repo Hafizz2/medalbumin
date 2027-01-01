@@ -90,6 +90,12 @@
 @endif
 
 @livewireScripts
+<script>
+    // Questions and notes are paid content: no selecting, copying, dragging or right-click menu on them.
+    ["copy", "cut", "contextmenu", "dragstart", "selectstart"].forEach((type) => document.addEventListener(type, (e) => {
+        if (e.target instanceof Element && e.target.closest(".protect") && !e.target.closest("input, textarea, [contenteditable]")) e.preventDefault();
+    }));
+</script>
 <script src="{{ asset('app-push.js') }}" defer></script>
 <script>
     if ('serviceWorker' in navigator) {

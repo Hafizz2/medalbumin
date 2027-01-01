@@ -32,6 +32,12 @@ class ExamFileParser
         [$questions, $warnings] = preg_match('/^QUESTION\s+\d+\s*$/m', $joined)
             ? $this->parseTextLayout($lines)
             : $this->parseWordLayout($lines);
+        // Files from other tools (numbered "1." / "Q1" / "Question 1" blocks, choices before or after the
+        // explanation, ✔ marks, "Correct Answer: B — …"). Only when the layouts above find nothing, so
+        // papers already imported keep exactly the same questions (and fingerprints).
+        if (! $questions) {
+            [$questions, $warnings] = (new LooseExamLayout)->parse($lines);
+        }
 
         // Same question twice in one file (the exports repeat some): keep the first.
         $seen = [];

@@ -53,7 +53,7 @@ Route::prefix('v1')->middleware('throttle:api')->group(function () {
 
         // Offline packs and syncing answers given without internet
         Route::get('offline/packs', [V1\OfflineController::class, 'packs']);
-        Route::get('offline/packs/{department}', [V1\OfflineController::class, 'pack'])->whereNumber('department')->middleware('throttle:quiz');
+        Route::get('offline/packs/{department}', [V1\OfflineController::class, 'pack'])->whereNumber('department')->middleware(['throttle:quiz', 'throttle:packs']);
         Route::post('offline/sync', [V1\OfflineController::class, 'sync']);
 
         // Study
